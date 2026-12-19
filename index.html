@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORX Ecosystem | ORXcoin ($ORX) Royal Protocol on TON</title>
+  <meta name="description" content="ORX Ecosystem — Official hub for ORXcoin ($ORX) on TON Blockchain, upcoming strategy games, and decentralized Web3 applications." />
+  <style>
+    :root {
+      --bg-deep: #060b19;
+      --bg-card: #0d162c;
+      --bg-card-hover: #121e3b;
+      --gold-primary: #f5c542;
+      --gold-light: #ffe082;
+      --gold-dark: #c79318;
+      --text-main: #f4f6fb;
+      --text-muted: #9aa8c7;
+      --border-gold: rgba(245, 197, 66, 0.25);
+      --accent-ton: #0098ea;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #111f42 0%, var(--bg-deep) 65%);
+      color: var(--text-main);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border-gold);
+      background: rgba(6, 11, 25, 0.85);
+      position: sticky; top: 0; z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+    .nav-bar { display: flex; justify-content: space-between; align-items: center; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.3rem; color: var(--gold-primary); letter-spacing: 0.5px; }
+    .brand-crown { font-size: 1.5rem; }
+    .lang-btn {
+      background: rgba(245, 197, 66, 0.12);
+      color: var(--gold-primary);
+      border: 1px solid var(--border-gold);
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .hero { text-align: center; padding: 64px 0 48px; }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 152, 234, 0.15);
+      color: #4cc2ff;
+      border: 1px solid rgba(0, 152, 234, 0.35);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      font-weight: 900;
+      background: linear-gradient(135deg, #fff6d6 0%, var(--gold-primary) 50%, var(--gold-dark) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+    }
+    .hero p { max-width: 680px; margin: 0 auto 30px; color: var(--text-muted); font-size: 1.05rem; }
+    .cta-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
+      color: #080d1a;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 1rem;
+      box-shadow: 0 8px 24px rgba(245, 197, 66, 0.25);
+    }
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-main);
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      border: 1px solid var(--border-gold);
+    }
+    .section { padding: 42px 0; }
+    .section-title { font-size: 1.55rem; font-weight: 800; color: var(--gold-light); margin-bottom: 10px; text-align: center; }
+    .section-sub { text-align: center; color: var(--text-muted); margin-bottom: 32px; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 24px;
+      position: relative;
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+    .tag-live { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.35); }
+    .tag-soon { background: rgba(245, 197, 66, 0.14); color: var(--gold-primary); border: 1px solid var(--border-gold); }
+    .card h3 { font-size: 1.25rem; margin-bottom: 10px; color: #fff; }
+    .card p { color: var(--text-muted); font-size: 0.94rem; margin-bottom: 18px; }
+    .card-link { color: var(--gold-primary); text-decoration: none; font-weight: 800; font-size: 0.92rem; }
+    .token-box {
+      background: linear-gradient(145deg, #0d1730, #091022);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 28px;
+    }
+    .supply-banner {
+      text-align: center;
+      padding: 18px;
+      background: rgba(245, 197, 66, 0.08);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      margin-bottom: 24px;
+    }
+    .supply-num { font-size: 1.8rem; font-weight: 900; color: var(--gold-primary); display: block; }
+    .token-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .t-item { background: rgba(255, 255, 255, 0.03); padding: 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.06); }
+    .t-pct { font-size: 1.3rem; font-weight: 900; color: var(--gold-primary); }
+    .t-amt { font-size: 0.85rem; color: var(--gold-light); display: block; margin: 2px 0 6px; font-weight: 700; }
+    footer { text-align: center; padding: 36px 20px; border-top: 1px solid var(--border-gold); margin-top: 40px; color: var(--text-muted); font-size: 0.9rem; }
+    footer a { color: var(--gold-primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <div class="brand">
+        <span class="brand-crown">👑</span>
+        <span>ORX ECOSYSTEM</span>
+      </div>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">English</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge" data-i18n="badge">مبني على شبكة TON السريعة</span>
+      <h1 data-i18n="heroTitle">البوابة الملكية لمنظومة ORX الرقمية</h1>
+      <p data-i18n="heroDesc">
+        منظومة متكاملة تجمع بين التعدين السحابي الذكي، الألعاب الاستراتيجية، والتطبيقات اللامركزية المدعومة بعملة $ORX ذات المعروض النادر.
+      </p>
+      <div class="cta-group">
+        <a href="#" target="_blank" rel="noopener" class="btn-primary bot-link" data-i18n="btnMine">
+          🚀 ابدأ تعدين $ORX الآن
+        </a>
+        <a href="#ecosystem" class="btn-secondary" data-i18n="btnExplore">
+          استكشف المشاريع
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="ecosystem">
+      <h2 class="section-title" data-i18n="ecoTitle">مشاريع وتطبيقات المنظومة</h2>
+      <p class="section-sub" data-i18n="ecoSub">بنية واحدة تربط بين التعدين والألعاب والتطبيقات المستقبلية</p>
+      <div class="grid">
+        <article class="card">
+          <span class="card-tag tag-live" data-i18n="tagLive">نشط الآن</span>
+          <h3>ORXcoin ($ORX) Mining</h3>
+          <p data-i18n="card1Desc">
+            تطبيق تيليجرام مصغر للتعدين السحابي بواجهة ملكية فائقة السلاسة، يدعم 11 لغة عالمية ونظام مكافآت وإحالات متطور على شبكة TON.
+          </p>
+          <a href="#" target="_blank" rel="noopener" class="card-link bot-link" data-i18n="card1Link">
+            افتح البوت الرسمي ←
+          </a>
+        </article>
+
+        <article class="card">
+          <span class="card-tag tag-soon" data-i18n="tagDev">قيد التطوير</span>
+          <h3 data-i18n="card2Title">اللعبة الاستراتيجية الملكية</h3>
+          <p data-i18n="card2Desc">
+            تجربة لعب استراتيجية متكاملة قيد التطوير حالياً، مصممة لدمج مهارات التخطيط والمنافسة مع اقتصاد عملة $ORX داخل المنظومة.
+          </p>
+          <span class="card-link" data-i18n="card2Link">قريباً ضمن المنظومة...</span>
+        </article>
+
+        <article class="card">
+          <span class="card-tag tag-soon" data-i18n="tagSoon">المرحلة القادمة</span>
+          <h3 data-i18n="card3Title">تطبيقات وأدوات Web3</h3>
+          <p data-i18n="card3Desc">
+            حزمة من التطبيقات والخدمات اللامركزية المستقبلية التي توسّع استخدامات عملة $ORX وتخدم مجتمع المنظومة العالمي.
+          </p>
+          <span class="card-link" data-i18n="card3Link">قيد التخطيط والتوسع...</span>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="tokenomics">
+      <h2 class="section-title" data-i18n="tokTitle">اقتصاديات عملة $ORX (Tokenomics)</h2>
+      <p class="section-sub" data-i18n="tokSub">توزيع متوازن وشفاف مصمم لدعم نمو المنظومة واستقرارها</p>
+      <div class="token-box">
+        <div class="supply-banner">
+          <span data-i18n="supplyLabel">إجمالي المعروض الكلي (Total Supply)</span>
+          <span class="supply-num">99,000,000 $ORX</span>
+        </div>
+        <div class="token-grid">
+          <div class="t-item">
+            <div class="t-pct">70%</div>
+            <span class="t-amt">69,300,000 $ORX</span>
+            <div data-i18n="t1">التعدين المجتمعي</div>
+          </div>
+          <div class="t-item">
+            <div class="t-pct">15%</div>
+            <span class="t-amt">14,850,000 $ORX</span>
+            <div data-i18n="t2">السيولة والأسواق</div>
+          </div>
+          <div class="t-item">
+            <div class="t-pct">10%</div>
+            <span class="t-amt">9,900,000 $ORX</span>
+            <div data-i18n="t3">التطوير والأمن</div>
+          </div>
+          <div class="t-item">
+            <div class="t-pct">5%</div>
+            <span class="t-amt">4,950,000 $ORX</span>
+            <div data-i18n="t4">التسويق والشراكات</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footerCopy">© 2026 ORX Ecosystem — Royal Protocol on TON. جميع الحقوق محفوظة.</p>
+    <p style="margin-top:8px;">
+      <span data-i18n="supportLabel">الدعم الرسمي والتطوير:</span>
+      <a href="mailto:alicemplea.eu@gmail.com">alicemplea.eu@gmail.com</a>
+    </p>
+  </footer>
+
+  <script>
+    const botUrl = ["https:/", "t.me", "ORXcoin_mine_bot"].join("/");
+    document.querySelectorAll(".bot-link").forEach(link => {
+      link.href = botUrl;
+    });
+    const dict = {
+      en: {
+        badge: "Powered by TON Blockchain",
+        heroTitle: "The Royal Gateway to ORX Digital Ecosystem",
+        heroDesc: "An integrated ecosystem uniting smart cloud mining, strategy games, and decentralized Web3 applications powered by the ultra-scarce $ORX token.",
+        btnMine: "🚀 Start Mining $ORX Now",
+        btnExplore: "Explore Projects",
+        ecoTitle: "Ecosystem Projects & Apps",
+        ecoSub: "One unified infrastructure connecting mining, gaming, and future apps",
+        tagLive: "LIVE NOW",
+        card1Desc: "A Telegram Mini App for seamless cloud mining with a sleek royal interface, 11 global languages, and an advanced reward & referral system on TON.",
+        card1Link: "Open Official Bot →",
+        tagDev: "IN DEVELOPMENT",
+        card2Title: "Royal Strategy Game",
+        card2Desc: "A full-featured strategy gaming experience currently in development, crafted to unite tactical gameplay with the $ORX ecosystem economy.",
+        card2Link: "Coming soon to the ecosystem...",
+        tagSoon: "NEXT PHASE",
+        card3Title: "Web3 Apps & Utilities",
+        card3Desc: "Upcoming suite of decentralized applications and services expanding $ORX utility for our global community.",
+        card3Link: "Planned & Expanding...",
+        tokTitle: "$ORX Tokenomics",
+        tokSub: "Balanced and transparent allocation built for long-term ecosystem strength",
+        supplyLabel: "Maximum Total Supply",
+        t1: "Community Mining",
+        t2: "Liquidity & Markets",
+        t3: "Development & Security",
+        t4: "Marketing & Partnerships",
+        footerCopy: "© 2026 ORX Ecosystem — Royal Protocol on TON. All rights reserved.",
+        supportLabel: "Official Support & Dev:"
+      },
+      ar: {
+        badge: "مبني على شبكة TON السريعة",
+        heroTitle: "البوابة الملكية لمنظومة ORX الرقمية",
+        heroDesc: "منظومة متكاملة تجمع بين التعدين السحابي الذكي، الألعاب الاستراتيجية، والتطبيقات اللامركزية المدعومة بعملة $ORX ذات المعروض النادر.",
+        btnMine: "🚀 ابدأ تعدين $ORX الآن",
+        btnExplore: "استكشف المشاريع",
+        ecoTitle: "مشاريع وتطبيقات المنظومة",
+        ecoSub: "بنية واحدة تربط بين التعدين والألعاب والتطبيقات المستقبلية",
+        tagLive: "نشط الآن",
+        card1Desc: "تطبيق تيليجرام مصغر للتعدين السحابي بواجهة ملكية فائقة السلاسة، يدعم 11 لغة عالمية ونظام مكافآت وإحالات متطور على شبكة TON.",
+        card1Link: "افتح البوت الرسمي ←",
+        tagDev: "قيد التطوير",
+        card2Title: "اللعبة الاستراتيجية الملكية",
+        card2Desc: "تجربة لعب استراتيجية متكاملة قيد التطوير حالياً، مصممة لدمج مهارات التخطيط والمنافسة مع اقتصاد عملة $ORX داخل المنظومة.",
+        card2Link: "قريباً ضمن المنظومة...",
+        tagSoon: "المرحلة القادمة",
+        card3Title: "تطبيقات وأدوات Web3",
+        card3Desc: "حزمة من التطبيقات والخدمات اللامركزية المستقبلية التي توسّع استخدامات عملة $ORX وتخدم مجتمع المنظومة العالمي.",
+        card3Link: "قيد التخطيط والتوسع...",
+        tokTitle: "اقتصاديات عملة $ORX (Tokenomics)",
+        tokSub: "توزيع متوازن وشفاف مصمم لدعم نمو المنظومة واستقرارها",
+        supplyLabel: "إجمالي المعروض الكلي (Total Supply)",
+        t1: "التعدين المجتمعي",
+        t2: "السيولة والأسواق",
+        t3: "التطوير والأمن",
+        t4: "التسويق والشراكات",
+        footerCopy: "© 2026 ORX Ecosystem — Royal Protocol on TON. جميع الحقوق محفوظة.",
+        supportLabel: "الدعم الرسمي والتطوير:"
+      }
+    };
+    let currentLang = "ar";
+    function toggleLang() {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.getElementById("langToggle").textContent = currentLang === "ar" ? "English" : "العربية";
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[currentLang][key]) el.textContent = dict[currentLang][key];
+      });
+    }
+  </script>
+</body>
+</html>
