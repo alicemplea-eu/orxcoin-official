@@ -975,6 +975,103 @@
     }
 
 
+
+    /* Canonical homepage grid: exactly two equal columns and three paired rows at every viewport. */
+    html body .live-hero .ecosystem-home {
+      width: min(100% - 36px, 1080px) !important;
+      max-width: 1080px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding-top: clamp(68px, 9vh, 108px) !important;
+      padding-bottom: 64px !important;
+    }
+    html body .live-hero .ecosystem-home .home-intro {
+      max-width: 760px !important;
+      margin: 0 auto !important;
+      line-height: 1.8 !important;
+      text-align: center !important;
+    }
+    html body .live-hero .ecosystem-sector-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      grid-template-rows: repeat(3, minmax(150px, auto)) !important;
+      grid-auto-flow: row !important;
+      gap: 18px !important;
+      width: 100% !important;
+      max-width: 920px !important;
+      margin: 56px auto 0 !important;
+      align-items: stretch !important;
+    }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card {
+      grid-column: auto !important;
+      grid-row: auto !important;
+      display: flex !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+      min-width: 0 !important;
+      min-height: 150px !important;
+      height: 100% !important;
+      margin: 0 !important;
+      padding: 22px 18px !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 10px !important;
+      text-align: center !important;
+    }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(1) { grid-column: 1 !important; grid-row: 1 !important; }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(2) { grid-column: 2 !important; grid-row: 1 !important; }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(3) { grid-column: 1 !important; grid-row: 2 !important; }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(4) { grid-column: 2 !important; grid-row: 2 !important; }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(5) { grid-column: 1 !important; grid-row: 3 !important; }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(6) { grid-column: 2 !important; grid-row: 3 !important; }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card strong {
+      max-width: 100% !important;
+      font-size: clamp(.86rem, 1.25vw, 1.06rem) !important;
+      line-height: 1.35 !important;
+      overflow-wrap: anywhere !important;
+    }
+    html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card small {
+      max-width: 34ch !important;
+      font-size: .8rem !important;
+      line-height: 1.5 !important;
+    }
+    @media (max-width: 760px) {
+      html body .live-hero .ecosystem-home {
+        width: calc(100% - 28px) !important;
+        padding-top: 54px !important;
+        padding-bottom: 42px !important;
+      }
+      html body .live-hero .ecosystem-sector-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        grid-template-rows: repeat(3, minmax(126px, auto)) !important;
+        gap: 12px !important;
+        margin-top: 40px !important;
+      }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card {
+        grid-column: auto !important;
+        grid-row: auto !important;
+        min-height: 126px !important;
+        padding: 16px 10px !important;
+      }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(1) { grid-column: 1 !important; grid-row: 1 !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(2) { grid-column: 2 !important; grid-row: 1 !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(3) { grid-column: 1 !important; grid-row: 2 !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(4) { grid-column: 2 !important; grid-row: 2 !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(5) { grid-column: 1 !important; grid-row: 3 !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(6) { grid-column: 2 !important; grid-row: 3 !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card small { font-size: .72rem !important; }
+    }
+    @media (max-width: 390px) {
+      html body .live-hero .ecosystem-sector-grid { gap: 9px !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card {
+        min-height: 120px !important;
+        padding: 14px 7px !important;
+      }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card strong { font-size: .78rem !important; }
+      html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card small { font-size: .66rem !important; }
+    }
+
   </style>
 </head>
 <body>
