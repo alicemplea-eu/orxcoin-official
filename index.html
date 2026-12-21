@@ -1644,6 +1644,155 @@
       html body .ecosystem-directory .ecosystem-sector-card small { font-size: .64rem !important; }
     }
 
+
+    /* Homepage cards: return all six sectors to the hero, in normal document flow. */
+    html body .hero.live-hero {
+      min-height: 0 !important;
+      height: auto !important;
+      overflow: visible !important;
+      margin: 0 auto !important;
+      padding: 0 !important;
+      max-width: none !important;
+      background: #090A0E !important;
+    }
+    html body .hero.live-hero::before {
+      inset: 0 !important;
+      opacity: .94 !important;
+      background:
+        linear-gradient(180deg,rgba(9,10,14,.12) 0%,rgba(9,10,14,.26) 34%,rgba(9,10,14,.70) 68%,rgba(9,10,14,.96) 100%),
+        url("orx-brand.png.jpg") center top / min(100%, 980px) auto no-repeat !important;
+    }
+    html body .hero.live-hero > .ecosystem-home {
+      position: relative !important;
+      z-index: 2 !important;
+      width: min(100% - 40px, 1080px) !important;
+      max-width: 1080px !important;
+      padding: clamp(72px, 9vh, 108px) 0 64px !important;
+      margin: 0 auto !important;
+    }
+    html body .hero.live-hero .ecosystem-home h1 {
+      margin: 0 auto 12px !important;
+      line-height: 1.12 !important;
+    }
+    html body .hero.live-hero .ecosystem-home .hero-slogan {
+      margin: 0 auto 20px !important;
+      line-height: 1.5 !important;
+    }
+    html body .hero.live-hero .ecosystem-home .home-intro {
+      max-width: 720px !important;
+      margin: 0 auto 34px !important;
+      line-height: 1.8 !important;
+    }
+    html body .hero.live-hero .ecosystem-sector-grid {
+      position: relative !important;
+      display: grid !important;
+      grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+      grid-auto-rows: minmax(132px,auto) !important;
+      gap: 16px !important;
+      width: 100% !important;
+      max-width: 1000px !important;
+      margin: 0 auto !important;
+      align-items: stretch !important;
+    }
+    html body .hero.live-hero .ecosystem-sector-card {
+      position: relative !important;
+      isolation: isolate !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 10px !important;
+      min-width: 0 !important;
+      min-height: 132px !important;
+      height: auto !important;
+      margin: 0 !important;
+      padding: 20px 16px !important;
+      border: 1px solid rgba(216,177,92,.46) !important;
+      border-radius: 14px !important;
+      background: rgba(9,10,14,.92) !important;
+      box-shadow: 0 12px 30px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.04) !important;
+      text-align: center !important;
+      text-decoration: none !important;
+      overflow: hidden !important;
+      transition: transform .22s ease,border-color .22s ease,background .22s ease !important;
+    }
+    html body .hero.live-hero .ecosystem-sector-card::before {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: -1 !important;
+      background: linear-gradient(135deg,rgba(216,177,92,.12),transparent 62%) !important;
+      pointer-events: none !important;
+    }
+    html body .hero.live-hero .ecosystem-sector-card strong {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+      color: #F4F1E8 !important;
+      font-size: clamp(.88rem,1.25vw,1.06rem) !important;
+      font-weight: 850 !important;
+      line-height: 1.4 !important;
+      letter-spacing: .45px !important;
+      overflow-wrap: anywhere !important;
+      text-align: center !important;
+    }
+    html body .hero.live-hero .ecosystem-sector-card small {
+      display: block !important;
+      width: 100% !important;
+      max-width: 34ch !important;
+      margin: 0 !important;
+      color: rgba(244,241,232,.82) !important;
+      font-size: .78rem !important;
+      line-height: 1.55 !important;
+      overflow-wrap: anywhere !important;
+      text-align: center !important;
+    }
+    html body .hero.live-hero .ecosystem-sector-card:hover {
+      transform: translateY(-3px) !important;
+      border-color: #D8B15C !important;
+      background: rgba(16,17,22,.98) !important;
+    }
+    @media (max-width:760px) {
+      html body .hero.live-hero::before {
+        background:
+          linear-gradient(180deg,rgba(9,10,14,.12) 0%,rgba(9,10,14,.35) 34%,rgba(9,10,14,.78) 68%,#090A0E 100%),
+          url("orx-brand.png.jpg") center top / 100% auto no-repeat !important;
+      }
+      html body .hero.live-hero > .ecosystem-home {
+        width: calc(100% - 28px) !important;
+        padding: 52px 0 42px !important;
+      }
+      html body .hero.live-hero .ecosystem-home .home-intro {
+        margin-bottom: 26px !important;
+      }
+      html body .hero.live-hero .ecosystem-sector-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+        grid-auto-rows: minmax(132px,auto) !important;
+        gap: 11px !important;
+      }
+      html body .hero.live-hero .ecosystem-sector-card {
+        min-height: 132px !important;
+        padding: 15px 9px !important;
+        gap: 8px !important;
+      }
+      html body .hero.live-hero .ecosystem-sector-card strong {
+        font-size: .76rem !important;
+        line-height: 1.38 !important;
+      }
+      html body .hero.live-hero .ecosystem-sector-card small {
+        font-size: .68rem !important;
+        line-height: 1.45 !important;
+      }
+    }
+    @media (max-width:390px) {
+      html body .hero.live-hero > .ecosystem-home { width: calc(100% - 22px) !important; }
+      html body .hero.live-hero .ecosystem-sector-grid { gap: 8px !important; }
+      html body .hero.live-hero .ecosystem-sector-card { padding: 13px 7px !important; }
+      html body .hero.live-hero .ecosystem-sector-card strong { font-size: .72rem !important; }
+      html body .hero.live-hero .ecosystem-sector-card small { font-size: .64rem !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -1679,23 +1828,14 @@
         <h1>ORX GENERATION</h1>
         <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
         <p class="home-intro" data-i18n="homeIntro">ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.</p>
-
-      </div>
-    </section>
-
-    <section class="ecosystem-directory" aria-label="Explore the ORX ecosystem">
-      <div class="ecosystem-directory-heading">
-        <span class="ecosystem-directory-kicker">EXPLORE THE ECOSYSTEM</span>
-        <h2>Six Pillars. One ORX Vision.</h2>
-        <p>Discover the applications, games, token, technology, learning and projects shaping ORX GENERATION.</p>
-      </div>
-      <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
+        <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
         <a class="ecosystem-sector-card" href="#sector-apps"><strong data-i18n="sectorAppsLabel">ORX APPS</strong><small data-i18n="sectorAppsDesc">Telegram mining bot first; more ORX apps planned.</small></a>
         <a class="ecosystem-sector-card" href="#sector-games"><strong data-i18n="sectorGamesLabel">ORX GAMES</strong><small data-i18n="sectorGamesDesc">ORX: ETERNAL DOMINION — strategy game in development.</small></a>
         <a class="ecosystem-sector-card" href="#sector-token"><strong data-i18n="sectorTokenLabel">ORX TOKEN</strong><small data-i18n="sectorTokenDesc">Fixed 99M maximum supply and defined token allocations.</small></a>
         <a class="ecosystem-sector-card" href="#sector-tech"><strong data-i18n="sectorTechLabel">ORX TECHNOLOGY &amp; AI</strong><small data-i18n="sectorTechDesc">Software systems, AI research, automation and security.</small></a>
         <a class="ecosystem-sector-card" href="#sector-academy"><strong data-i18n="sectorAcademyLabel">ORX ACADEMY</strong><small data-i18n="sectorAcademyDesc">Digital skills, practical guides and learning resources.</small></a>
         <a class="ecosystem-sector-card" href="#sector-projects"><strong data-i18n="sectorProjectsLabel">ORX PROJECTS</strong><small data-i18n="sectorProjectsDesc">Independent initiatives and future ORX ventures.</small></a>
+        </div>
       </div>
     </section>
 
