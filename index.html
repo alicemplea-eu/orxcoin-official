@@ -378,6 +378,48 @@
       .reference-hero-actions a { width: min(100%, 340px); text-align: center; }
     }
 
+ 
+    /* Compact navigation and real, responsive ecosystem entry points. */
+    .nav-toggle { display:none; border:1px solid var(--royal-gold-border); background:var(--obsidian-surface); border-radius:10px; padding:9px; cursor:pointer; }
+    .nav-toggle span { display:block; width:21px; height:2px; margin:4px 0; background:var(--royal-gold); }
+    .nav-controls { display:flex; align-items:center; justify-content:flex-end; gap:16px; flex:1; min-width:0; }
+    .live-hero { max-width:900px; margin:0 auto; padding:44px 0 42px; }
+    .live-hero h1 { color:var(--royal-gold); margin-bottom:4px; }
+    .live-hero-intro { max-width:650px; margin:0 auto 24px; color:var(--titanium-silver); }
+    .live-sector-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; max-width:760px; margin:26px auto 10px; text-align:left; }
+    .live-sector { min-height:112px; display:flex; flex-direction:column; justify-content:center; gap:5px; padding:17px 18px; border:1px solid var(--royal-gold-border); border-radius:15px; background:linear-gradient(145deg,rgba(24,29,41,.96),rgba(10,12,18,.96)); color:var(--platinum-white); text-decoration:none; box-shadow:0 8px 24px rgba(0,0,0,.2); transition:transform .2s,border-color .2s,background .2s; }
+    .live-sector:hover,.live-sector:focus-visible { transform:translateY(-3px); border-color:var(--royal-gold); background:linear-gradient(145deg,rgba(39,42,49,.98),rgba(13,16,24,.98)); outline:none; }
+    .live-sector span { color:var(--royal-gold); font-size:.72rem; font-weight:900; letter-spacing:1.5px; }
+    .live-sector strong { font-size:.96rem; letter-spacing:.35px; }
+    .live-sector small { color:var(--titanium-silver); font-size:.8rem; line-height:1.4; }
+    .sector-detail { max-width:900px; margin:0 auto; }
+    .sector-detail .card { min-height:190px; }
+    .sector-back { display:inline-block; margin-top:18px; color:var(--royal-gold); text-decoration:none; font-weight:800; }
+    @media (max-width:760px) {
+      header { padding:10px 0; }
+      .nav-bar { display:flex; flex-wrap:wrap; gap:8px 12px; }
+      .brand { flex:1; min-width:0; }
+      .brand-title { font-size:1rem; }
+      .brand-sub { font-size:.58rem; letter-spacing:1px; }
+      .nav-toggle { display:block; order:2; }
+      .nav-controls { display:none; order:3; flex:0 0 100%; width:100%; align-items:stretch; flex-direction:column; gap:10px; padding:8px 0 4px; }
+      .nav-controls.open { display:flex; }
+      .nav-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 10px; width:100%; }
+      .nav-links a { display:block; padding:8px 4px; font-size:.72rem; border-bottom:1px solid rgba(216,177,92,.10); }
+      .lang-select { width:100%; max-width:none; padding:9px 12px; }
+      .live-hero { padding:28px 0 28px; }
+      .live-sector-grid { gap:9px; margin-top:18px; }
+      .live-sector { min-height:106px; padding:12px 11px; border-radius:12px; }
+      .live-sector strong { font-size:.82rem; }
+      .live-sector small { font-size:.72rem; }
+      .reference-hero-actions { gap:10px; }
+      .reference-hero-actions a { width:min(100%,340px); text-align:center; }
+    }
+    @media (max-width:380px) {
+      .live-sector-grid { grid-template-columns:1fr; }
+      .nav-links { grid-template-columns:1fr 1fr; }
+    }
+
   </style>
 </head>
 <body>
@@ -390,6 +432,8 @@
           <span class="brand-sub">OPEN RENAISSANCE XPANSE</span>
         </div>
       </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" onclick="toggleNav(this)" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <div class="nav-controls" id="primaryNav">
       <nav class="nav-links" aria-label="Main Navigation">
         <a href="#home" data-i18n="navHome">HOME</a>
         <a href="#about" data-i18n="navAbout">ABOUT ORX</a>
@@ -417,15 +461,53 @@
         <option value="ko">한국어</option>
         <option value="uk">Українська</option>
       </select>
+      </div>
     </div>
   </header>
   <main class="container">
-    <section class="hero reference-hero" id="home">
-      <img class="reference-hero-artwork" src="orx-brand.png.jpg" alt="ORX GENERATION — Open Renaissance Xpanse — Build the Next Generation — six ecosystem sectors" fetchpriority="high" decoding="async" />
+    <section class="hero live-hero" id="home">
+      <span class="badge">OPEN RENAISSANCE XPANSE</span>
+      <h1>ORX GENERATION</h1>
+      <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
+      <p class="live-hero-intro">The parent ecosystem for innovation, technology and future ventures.</p>
+      <div class="live-sector-grid" aria-label="ORX ecosystem sectors">
+        <a class="live-sector" href="#sector-token"><span>01</span><strong>ORX TOKEN</strong><small>The digital currency of the ORX ecosystem</small></a>
+        <a class="live-sector" href="#sector-games"><span>02</span><strong>ORX GAMES</strong><small>Gaming and strategic entertainment</small></a>
+        <a class="live-sector" href="#sector-apps"><span>03</span><strong>ORX APPS</strong><small>Digital platforms and ecosystem</small></a>
+        <a class="live-sector" href="#sector-tech"><span>04</span><strong>ORX TECHNOLOGY &amp; AI</strong><small>Advanced systems and intelligence</small></a>
+        <a class="live-sector" href="#sector-academy"><span>05</span><strong>ORX ACADEMY</strong><small>Knowledge and digital learning</small></a>
+        <a class="live-sector" href="#sector-projects"><span>06</span><strong>ORX PROJECTS</strong><small>Future ventures and incubation</small></a>
+      </div>
       <div class="reference-hero-actions">
         <a href="#ecosystem" class="btn-primary" data-i18n="btnExplore">Explore Our Ecosystem</a>
-        <a href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" class="bot-link" data-i18n="btnTokenApp">Launch ORX Token Platform</a>
+        <a href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" class="btn-secondary bot-link" data-i18n="btnTokenApp">Launch ORX Token Platform</a>
       </div>
+    </section>
+
+ 
+    <section class="section sector-detail" id="sector-token">
+      <span class="section-kicker">01 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
+      <div class="card"><span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span><p data-i18n="sec1Desc">ORX is designed to become the native digital currency of the ORX ecosystem.</p><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="sec1Link">Open ORX Token App →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+    </section>
+    <section class="section sector-detail" id="sector-games">
+      <span class="section-kicker">02 · ORX GAMES</span><h2 class="section-title">ORX: ETERNAL DOMINION</h2>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span><p data-i18n="sec2Desc">Interactive strategy experiences and next-generation competitive entertainment.</p><p class="card-link">The game is currently in development. A playable public link will be added when a release is available.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+    </section>
+    <section class="section sector-detail" id="sector-apps">
+      <span class="section-kicker">03 · ORX APPS</span><h2 class="section-title" data-i18n="sec3Title">DIGITAL PLATFORMS &amp; ECOSYSTEM</h2>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span><p data-i18n="sec3Desc">Practical digital applications, utilities, and user-centric platforms.</p><p class="card-link" data-i18n="secStatusSoon">Upcoming Sector</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+    </section>
+    <section class="section sector-detail" id="sector-tech">
+      <span class="section-kicker">04 · ORX TECHNOLOGY &amp; AI</span><h2 class="section-title" data-i18n="sec4Title">ADVANCED SYSTEMS &amp; INTELLIGENCE</h2>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec4Desc">Intelligent software architectures, automation engines, and scalable technological frameworks.</p><a class="card-link" href="#technology">Explore technology &amp; innovation →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+    </section>
+    <section class="section sector-detail" id="sector-academy">
+      <span class="section-kicker">05 · ORX ACADEMY</span><h2 class="section-title" data-i18n="sec5Title">KNOWLEDGE &amp; DIGITAL LEARNING</h2>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec5Desc">Educational initiatives, structured learning resources, and digital skill empowerment.</p><p class="card-link" data-i18n="secStatusPlan">Strategic R&amp;D</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+    </section>
+    <section class="section sector-detail" id="sector-projects">
+      <span class="section-kicker">06 · ORX PROJECTS</span><h2 class="section-title" data-i18n="sec6Title">FUTURE VENTURES &amp; INCUBATION</h2>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec6Desc">Venture incubation and independent strategic initiatives.</p><a class="card-link" href="#projects">Explore ORX strategic initiatives →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
 
     <section class="section" id="about">
@@ -2488,6 +2570,28 @@
         supportLabel: "Офіційна підтримка та партнерство:"
       }
     };
+ 
+    function toggleNav(button) {
+      const menu = document.getElementById("primaryNav");
+      const isOpen = menu.classList.toggle("open");
+      button.setAttribute("aria-expanded", String(isOpen));
+    }
+    document.addEventListener("click", function(event) {
+      const menu = document.getElementById("primaryNav");
+      const toggle = document.querySelector(".nav-toggle");
+      if (menu && toggle && !menu.contains(event.target) && !toggle.contains(event.target)) {
+        menu.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        const menu = document.getElementById("primaryNav");
+        const toggle = document.querySelector(".nav-toggle");
+        if (menu && toggle) { menu.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+      });
+    });
+
     function setLang(lang) {
       const target = dict[lang] ? lang : "en";
       document.documentElement.lang = target;
