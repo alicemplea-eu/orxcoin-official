@@ -553,31 +553,37 @@
     }
     .live-hero .ecosystem-sector-grid {
       display:grid !important;
-      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-      grid-template-rows:repeat(2,minmax(118px,auto)) !important;
+      grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+      grid-template-rows:repeat(3,minmax(140px,auto)) !important;
       grid-auto-flow:row !important;
-      gap:clamp(12px,2vw,22px) !important;
-      width:100% !important; align-items:stretch !important;
+      gap:16px !important;
+      width:100% !important;
+      max-width:1000px !important;
+      margin:clamp(48px,7vh,78px) auto 0 !important;
+      align-items:stretch !important;
     }
     .live-hero .ecosystem-sector-card {
-      display:flex !important; min-width:0 !important; min-height:118px !important;
-      width:auto !important; margin:0 !important; padding:18px 12px !important;
-      flex-direction:column !important; justify-content:center !important;
-      align-items:center !important; text-align:center !important;
+      grid-column:span 1 !important;
+      display:flex !important;
+      min-width:0 !important;
+      min-height:140px !important;
+      height:100% !important;
+      margin:0 !important;
+      padding:22px clamp(14px,2vw,24px) !important;
+      flex-direction:column !important;
+      justify-content:center !important;
+      align-items:center !important;
+      gap:10px !important;
+      text-align:center !important;
+      border-radius:12px !important;
+      background:rgba(9,10,14,.68) !important;
+      backdrop-filter:blur(5px);
     }
-    .live-hero .ecosystem-sector-card strong {
-      display:block !important; font-size:clamp(.72rem,1.25vw,1rem) !important;
-      line-height:1.35 !important; overflow-wrap:anywhere !important;
-    }
-    @media(max-width:560px) {
-      .live-hero .ecosystem-home { width:calc(100% - 28px) !important; padding-top:58px !important; }
-      .live-hero .ecosystem-sector-grid {
-        grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-        grid-template-rows:repeat(2,minmax(104px,auto)) !important;
-        gap:8px !important;
-      }
-      .live-hero .ecosystem-sector-card { min-height:104px !important; padding:12px 5px !important; }
-      .live-hero .ecosystem-sector-card span { font-size:.7rem !important; letter-spacing:1px !important; }
+    .live-hero .ecosystem-sector-card:nth-child(-n+2) {
+      min-height:140px !important;
+      border-color:rgba(216,177,92,.88) !important;
+      background:linear-gradient(145deg,rgba(216,177,92,.12),rgba(9,10,14,.78)) !important;
+    }    .live-hero .ecosystem-sector-card span { font-size:.7rem !important; letter-spacing:1px !important; }
       .live-hero .ecosystem-sector-card strong { font-size:clamp(.62rem,2.4vw,.78rem) !important; letter-spacing:0 !important; }
     }
     /* User-approved homepage layout: exactly three columns and two rows on all screens. */
@@ -955,44 +961,19 @@
       }
       .live-hero .ecosystem-sector-grid {
         grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-        grid-template-rows:repeat(4,minmax(120px,auto)) !important;
+        grid-template-rows:repeat(3,minmax(120px,auto)) !important;
         gap:12px !important;
         margin-top:42px !important;
       }
-      .live-hero .ecosystem-sector-card {
+      .live-hero .ecosystem-sector-card,
+      .live-hero .ecosystem-sector-card:nth-child(-n+2) {
         grid-column:span 1 !important;
         min-height:120px !important;
         padding:16px 10px !important;
       }
-      .live-hero .ecosystem-sector-card:nth-child(-n+2) {
-        grid-column:1 / -1 !important;
-        min-height:142px !important;
-      }
-      .live-hero .ecosystem-sector-card:nth-child(1) { grid-row:1 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(2) { grid-row:2 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(3),
-      .live-hero .ecosystem-sector-card:nth-child(4) { grid-row:3 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(5),
-      .live-hero .ecosystem-sector-card:nth-child(6) { grid-row:4 !important; }
       .live-hero .ecosystem-sector-card small { font-size:.74rem !important; }
     }
-    @media(max-width:390px) {
-      .live-hero .ecosystem-sector-grid {
-        grid-template-columns:1fr !important;
-        grid-template-rows:repeat(6,minmax(112px,auto)) !important;
-      }
-      .live-hero .ecosystem-sector-card,
-      .live-hero .ecosystem-sector-card:nth-child(-n+2) {
-        grid-column:1 !important;
-        min-height:112px !important;
-      }
-      .live-hero .ecosystem-sector-card:nth-child(1) { grid-row:1 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(2) { grid-row:2 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(3) { grid-row:3 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(4) { grid-row:4 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(5) { grid-row:5 !important; }
-      .live-hero .ecosystem-sector-card:nth-child(6) { grid-row:6 !important; }
-    }
+
 
   </style>
 </head>
