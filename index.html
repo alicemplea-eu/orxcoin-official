@@ -441,6 +441,33 @@
     html[dir="rtl"] .sector-detail .detail-list { margin: 0 1.2rem 4px 0; }
     html[dir="rtl"] .sector-detail .detail-note { border-left:0; border-right:2px solid var(--royal-gold); }
 
+  
+    /* Six clear, wide entry cards on the homepage. */
+    .ecosystem-home { width:100%; max-width:1080px; margin:0 auto; padding:24px 0 42px; }
+    .ecosystem-home h1 { margin-bottom:4px; }
+    .ecosystem-home .hero-slogan { margin-bottom:28px; }
+    .ecosystem-sector-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; width:100%; }
+    .ecosystem-sector-card {
+      min-height:132px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:10px;
+      padding:22px 16px; text-align:center; text-decoration:none; color:var(--platinum-white);
+      background:linear-gradient(145deg,rgba(24,27,37,.96),rgba(9,10,14,.96));
+      border:1px solid var(--royal-gold-border); border-radius:18px;
+      box-shadow:0 10px 28px rgba(0,0,0,.22); transition:border-color .2s ease, transform .2s ease, background .2s ease;
+    }
+    .ecosystem-sector-card:hover { border-color:var(--royal-gold); background:linear-gradient(145deg,rgba(40,34,24,.98),rgba(9,10,14,.98)); transform:translateY(-3px); }
+    .ecosystem-sector-card span { color:var(--royal-gold); font-size:.86rem; font-weight:900; letter-spacing:2px; }
+    .ecosystem-sector-card strong { font-size:clamp(.94rem,1.5vw,1.12rem); letter-spacing:.5px; }
+    .sector-detail { max-width:1080px; width:100%; margin-left:auto; margin-right:auto; }
+    .sector-profile-image { display:block; width:100%; max-width:680px; height:auto; object-fit:contain; margin:0 auto 30px; }
+    .sector-detail .card { width:100%; }
+    @media (max-width:900px) { .ecosystem-sector-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; } }
+    @media (max-width:560px) {
+      .ecosystem-home { padding:12px 0 26px; }
+      .ecosystem-sector-grid { grid-template-columns:1fr; gap:12px; }
+      .ecosystem-sector-card { min-height:92px; }
+      .sector-profile-image { margin-bottom:22px; }
+    }
+
   </style>
 </head>
 <body>
@@ -487,19 +514,23 @@
   </header>
   <main class="container">
     <section class="hero live-hero" id="home" aria-label="ORX GENERATION ecosystem">
-      <div class="reference-image-wrap">
-        <img src="orx-brand.png.jpg" alt="ORX GENERATION — six ecosystem sectors" width="756" height="1344" />
-        <a class="reference-image-hotspot" href="#sector-token" aria-label="01. ORX TOKEN" style="left:7.7%;top:67.4%;width:41.3%;height:7.8%;"></a>
-        <a class="reference-image-hotspot" href="#sector-games" aria-label="02. ORX GAMES" style="left:51.2%;top:67.4%;width:41.3%;height:7.8%;"></a>
-        <a class="reference-image-hotspot" href="#sector-apps" aria-label="03. ORX APPS" style="left:7.7%;top:76.5%;width:41.3%;height:7.9%;"></a>
-        <a class="reference-image-hotspot" href="#sector-tech" aria-label="04. ORX TECHNOLOGY &amp; AI" style="left:51.2%;top:76.5%;width:41.3%;height:7.9%;"></a>
-        <a class="reference-image-hotspot" href="#sector-academy" aria-label="05. ORX ACADEMY" style="left:7.7%;top:85.6%;width:41.3%;height:7.9%;"></a>
-        <a class="reference-image-hotspot" href="#sector-projects" aria-label="06. ORX PROJECTS" style="left:51.2%;top:85.6%;width:41.3%;height:7.9%;"></a>
+      <div class="ecosystem-home">
+        <h1>ORX GENERATION</h1>
+        <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
+        <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
+          <a class="ecosystem-sector-card" href="#sector-token"><span>01</span><strong>ORX TOKEN</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-games"><span>02</span><strong>ORX GAMES</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-apps"><span>03</span><strong>ORX APPS</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-tech"><span>04</span><strong>ORX TECHNOLOGY &amp; AI</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-academy"><span>05</span><strong>ORX ACADEMY</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-projects"><span>06</span><strong>ORX PROJECTS</strong></a>
+        </div>
       </div>
     </section>
 
  
     <section class="section sector-detail" id="sector-token">
+      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">01 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
       <div class="card">
         <span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span>
@@ -510,6 +541,7 @@
       </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-games">
+      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">02 · ORX GAMES</span><h2 class="section-title">ORX: ETERNAL DOMINION</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span>
         <p class="detail-copy"><strong>ORX: ETERNAL DOMINION</strong> is the flagship strategy game project in the ORX Games sector.</p>
@@ -517,6 +549,7 @@
         <p class="detail-note">Development is ongoing. There is no confirmed public playable release link yet.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-apps">
+      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">03 · ORX APPS</span><h2 class="section-title" data-i18n="sec3Title">DIGITAL PLATFORMS &amp; ECOSYSTEM</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span>
         <p class="detail-copy">ORX Apps is the home for practical digital products that solve everyday needs and make the ecosystem easier to access.</p>
@@ -524,6 +557,7 @@
         <p class="detail-note">Specific applications will be introduced here as they reach confirmed release stages.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-tech">
+      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">04 · ORX TECHNOLOGY &amp; AI</span><h2 class="section-title" data-i18n="sec4Title">ADVANCED SYSTEMS &amp; INTELLIGENCE</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
         <p class="detail-copy">ORX Technology &amp; AI explores the technical foundations that may support future ORX products.</p>
@@ -531,6 +565,7 @@
         <p class="detail-note">These are development directions, not claims that every capability is already deployed.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-academy">
+      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">05 · ORX ACADEMY</span><h2 class="section-title" data-i18n="sec5Title">KNOWLEDGE &amp; DIGITAL LEARNING</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
         <p class="detail-copy">ORX Academy aims to make practical knowledge and digital skills more accessible to learners and builders.</p>
@@ -538,6 +573,7 @@
         <p class="detail-note">Courses and learning materials will be announced when ready.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-projects">
+      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">06 · ORX PROJECTS</span><h2 class="section-title" data-i18n="sec6Title">FUTURE VENTURES &amp; INCUBATION</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
         <p class="detail-copy">ORX Projects is the portfolio space for new ventures and independent initiatives developed under the wider ORX GENERATION identity.</p>
