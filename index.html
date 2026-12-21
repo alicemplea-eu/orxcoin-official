@@ -420,39 +420,6 @@
       .nav-links { grid-template-columns:1fr 1fr; }
     }
 
-
-    /* ORX GENERATION responsive sector hub and focused sector views. */
-    .live-hero { max-width:1100px; padding:24px 0 42px; }
-    .brand-visual { position:relative; width:min(100%,760px); height:clamp(360px,58vw,660px); margin:0 auto 20px; overflow:hidden; border-radius:24px; }
-    .brand-visual img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 12%; }
-    .brand-visual-shade { position:absolute; inset:0; background:linear-gradient(180deg,rgba(9,10,14,.04),rgba(9,10,14,.12) 48%,#090A0E 100%); }
-    .home-intro { max-width:820px; margin:-42px auto 28px; position:relative; z-index:2; text-align:center; }
-    .home-intro h1 { margin:8px 0 0; }
-    .home-intro > p:not(.hero-slogan) { max-width:760px; margin:0 auto 12px; }
-    .ecosystem-mantra { color:var(--royal-gold); font-size:.78rem; font-weight:900; letter-spacing:1.6px; margin-top:14px; }
-    .sector-launch-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; width:100%; margin:28px auto 8px; }
-    .sector-launch-card { min-height:178px; padding:22px; display:flex; flex-direction:column; align-items:flex-start; gap:9px; text-decoration:none; text-align:start; border:1px solid var(--royal-gold-border); border-radius:18px; background:linear-gradient(145deg,rgba(21,24,34,.96),rgba(9,10,14,.94)); box-shadow:0 12px 30px rgba(0,0,0,.24); transition:transform .2s ease,border-color .2s ease,background .2s ease; }
-    .sector-launch-card:hover { transform:translateY(-4px); border-color:var(--royal-gold); background:linear-gradient(145deg,rgba(37,32,22,.96),rgba(9,10,14,.96)); }
-    .sector-launch-card > span { color:var(--royal-gold); font-size:.76rem; font-weight:900; letter-spacing:1.5px; }
-    .sector-launch-card strong { color:var(--platinum-white); font-size:1.02rem; line-height:1.35; }
-    .sector-launch-card small { color:var(--titanium-silver); font-size:.85rem; line-height:1.55; }
-    .sector-launch-card b { margin-top:auto; color:var(--royal-gold); font-size:.8rem; }
-    .sector-detail { display:none; max-width:1080px; min-height:65vh; margin:0 auto; padding:42px 0 60px; }
-    body.sector-view main > section { display:none !important; }
-    body.sector-view main > section.sector-detail.sector-active { display:block !important; }
-    body.sector-view .sector-detail { position:relative; isolation:isolate; }
-    body.sector-view .sector-detail::before { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:url("orx-brand.png.jpg") center 18%/cover no-repeat; transform:scaleX(-1); opacity:.12; filter:blur(1px) saturate(.8); mask-image:linear-gradient(180deg,black,transparent 90%); }
-    .sector-page-lead { max-width:850px; margin:0 auto 24px; padding:22px 26px; border:1px solid var(--royal-gold-border); border-radius:18px; background:rgba(9,10,14,.78); text-align:center; }
-    .sector-page-lead p { color:var(--titanium-silver); font-size:1.02rem; margin-top:8px; }
-    .sector-content-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-    .sector-content-grid .card { min-height:190px; background:rgba(15,17,24,.92); }
-    .allocation-row { display:flex; gap:14px; align-items:baseline; padding:9px 0; border-bottom:1px solid rgba(216,177,92,.13); color:var(--titanium-silver); }
-    .allocation-row b { min-width:42px; color:var(--royal-gold); font-size:1.15rem; }
-    .sector-back { display:inline-flex; margin-top:26px; padding:10px 16px; border:1px solid var(--royal-gold-border); border-radius:10px; background:rgba(9,10,14,.78); }
-    @media(max-width:850px){.sector-launch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.sector-launch-card{min-height:160px;padding:18px}}
-    @media(max-width:600px){.live-hero{padding:10px 0 26px}.brand-visual{height:clamp(330px,105vw,480px);border-radius:16px}.home-intro{margin:-24px auto 20px;padding:0 8px}.home-intro h1{font-size:2rem}.ecosystem-mantra{font-size:.64rem;letter-spacing:.8px}.sector-launch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sector-launch-card{min-height:148px;padding:14px;border-radius:14px}.sector-launch-card strong{font-size:.82rem}.sector-launch-card small{font-size:.73rem}.sector-content-grid{grid-template-columns:1fr}.sector-detail{padding:28px 0 42px}.sector-page-lead{padding:18px 15px}}
-    @media(max-width:360px){.sector-launch-grid{grid-template-columns:1fr}}
-
   </style>
 </head>
 <body>
@@ -499,83 +466,41 @@
   </header>
   <main class="container">
     <section class="hero live-hero" id="home" aria-label="ORX GENERATION ecosystem">
-      <div class="brand-visual" aria-label="ORX GENERATION official Royal Griffin artwork">
-        <img src="orx-brand.png.jpg" alt="ORX GENERATION — official Royal Griffin identity" width="756" height="1344" />
-        <div class="brand-visual-shade"></div>
+      <div class="reference-image-wrap">
+        <img src="orx-brand.png.jpg" alt="ORX GENERATION — six ecosystem sectors" width="756" height="1344" />
+        <a class="reference-image-hotspot" href="#sector-token" aria-label="01. ORX TOKEN" style="left:7.7%;top:67.4%;width:41.3%;height:7.8%;"></a>
+        <a class="reference-image-hotspot" href="#sector-games" aria-label="02. ORX GAMES" style="left:51.2%;top:67.4%;width:41.3%;height:7.8%;"></a>
+        <a class="reference-image-hotspot" href="#sector-apps" aria-label="03. ORX APPS" style="left:7.7%;top:76.5%;width:41.3%;height:7.9%;"></a>
+        <a class="reference-image-hotspot" href="#sector-tech" aria-label="04. ORX TECHNOLOGY &amp; AI" style="left:51.2%;top:76.5%;width:41.3%;height:7.9%;"></a>
+        <a class="reference-image-hotspot" href="#sector-academy" aria-label="05. ORX ACADEMY" style="left:7.7%;top:85.6%;width:41.3%;height:7.9%;"></a>
+        <a class="reference-image-hotspot" href="#sector-projects" aria-label="06. ORX PROJECTS" style="left:51.2%;top:85.6%;width:41.3%;height:7.9%;"></a>
       </div>
-      <div class="home-intro">
-        <span class="badge" data-i18n="heroBadge">GLOBAL TECHNOLOGY &amp; INNOVATION ECOSYSTEM</span>
-        <h1>ORX GENERATION</h1>
-        <p class="hero-slogan" data-i18n="heroSlogan">BUILD THE NEXT GENERATION</p>
-        <p data-i18n="heroDesc">The parent ecosystem for innovation, technology &amp; future ventures.</p>
-        <div class="ecosystem-mantra">ONE ECOSYSTEM. ONE CONNECTED DIGITAL ECONOMY. POWERED BY ORX.</div>
-      </div>
-      <nav class="sector-launch-grid" aria-label="ORX GENERATION sectors">
-        <a class="sector-launch-card" href="#sector-token"><span>01</span><strong data-i18n="sec1Title">ORX TOKEN</strong><small data-i18n="sec1Desc">The digital currency of the ORX ecosystem.</small><b>Explore sector ↗</b></a>
-        <a class="sector-launch-card" href="#sector-games"><span>02</span><strong>ORX GAMES</strong><small data-i18n="sec2Desc">Strategy gaming and interactive entertainment.</small><b>Explore sector ↗</b></a>
-        <a class="sector-launch-card" href="#sector-apps"><span>03</span><strong>ORX APPS</strong><small data-i18n="sec3Desc">Digital applications and platforms.</small><b>Explore sector ↗</b></a>
-        <a class="sector-launch-card" href="#sector-tech"><span>04</span><strong>ORX TECHNOLOGY &amp; AI</strong><small data-i18n="sec4Desc">Technology, intelligent systems and research.</small><b>Explore sector ↗</b></a>
-        <a class="sector-launch-card" href="#sector-academy"><span>05</span><strong>ORX ACADEMY</strong><small data-i18n="sec5Desc">Knowledge and digital learning.</small><b>Explore sector ↗</b></a>
-        <a class="sector-launch-card" href="#sector-projects"><span>06</span><strong>ORX PROJECTS</strong><small data-i18n="sec6Desc">Future ventures and independent initiatives.</small><b>Explore sector ↗</b></a>
-      </nav>
     </section>
 
  
     <section class="section sector-detail" id="sector-token">
       <span class="section-kicker">01 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
-      <div class="sector-page-lead"><span class="card-tag tag-live">ECOSYSTEM TOKEN · FIXED SUPPLY DESIGN</span><p data-i18n="sec1Desc">ORX is designed to become the native digital currency of the ORX ecosystem.</p></div>
-      <div class="sector-content-grid">
-        <article class="card"><span class="card-num">01 · TOKEN VISION</span><h3>One connected digital economy</h3><p>ORX is intended to support useful activity across the ecosystem — including eligible services, products, applications, community rewards and selected game integrations. Adoption is intended to grow gradually as real utility becomes available.</p></article>
-        <article class="card"><span class="card-num">02 · FIXED MAXIMUM SUPPLY</span><h3>99,000,000 ORX</h3><p>The approved economic design sets a permanent maximum supply. No future minting is intended. The smart-contract implementation must enforce this limit without hidden minting, administrative minting or upgrade paths that can bypass it.</p></article>
-        <article class="card"><span class="card-num">03 · APPROVED ALLOCATION</span><div class="allocation-row"><b>70%</b><span>Community Mining · 69,300,000 ORX</span></div><div class="allocation-row"><b>15%</b><span>Liquidity &amp; Markets · 14,850,000 ORX</span></div><div class="allocation-row"><b>10%</b><span>Development &amp; Security · 9,900,000 ORX</span></div><div class="allocation-row"><b>5%</b><span>Marketing &amp; Partnerships · 4,950,000 ORX</span></div></article>
-        <article class="card"><span class="card-num">04 · COMMUNITY ACCESS</span><h3>ORXcoin Mining Bot</h3><p>The Telegram mining bot is an existing community entry point for the ORX project. It is separate from the strategy game and other future ORX products.</p><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener">Open @ORXcoin_mine_bot →</a></article>
-      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span><p data-i18n="sec1Desc">ORX is designed to become the native digital currency of the ORX ecosystem.</p><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="sec1Link">Open ORX Token App →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-games">
       <span class="section-kicker">02 · ORX GAMES</span><h2 class="section-title">ORX: ETERNAL DOMINION</h2>
-      <div class="sector-page-lead"><span class="card-tag tag-dev">FOUNDATION DEVELOPMENT · VERSION 0.1.0</span><p>A world of kingdoms, powerful heroes, legendary armies, ancient monsters, and alliances competing for eternal dominion.</p></div>
-      <div class="sector-content-grid">
-        <article class="card"><span class="card-num">THE WORLD</span><h3>The Eternal Empire</h3><p>Enter a fantasy strategy universe built around kingdoms, territorial ambition, legendary forces and the struggle for lasting dominion.</p></article>
-        <article class="card"><span class="card-num">THE EXPERIENCE</span><h3>Strategy at the heart</h3><p>The project is being developed as a strategy game. Its public identity centres on empire-building, heroes, armies, ancient monsters and alliance competition.</p></article>
-        <article class="card"><span class="card-num">DEVELOPMENT STATUS</span><h3>Foundation Development</h3><p>The current project is an early foundation build, not a finished public game. Detailed systems and gameplay features will be presented as they are implemented and verified.</p></article>
-        <article class="card"><span class="card-num">PROJECT INDEPENDENCE</span><h3>A dedicated ORX game</h3><p>ORX: ETERNAL DOMINION is developed as its own project. Its game systems and in-game economy remain distinct from the ORX mining bot.</p></article>
-      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span><p data-i18n="sec2Desc">Interactive strategy experiences and next-generation competitive entertainment.</p><p class="card-link">The game is currently in development. A playable public link will be added when a release is available.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-apps">
       <span class="section-kicker">03 · ORX APPS</span><h2 class="section-title" data-i18n="sec3Title">DIGITAL PLATFORMS &amp; ECOSYSTEM</h2>
-      <div class="sector-page-lead"><span class="card-tag tag-live">ONE COMMUNITY ENTRY POINT AVAILABLE</span><p data-i18n="sec3Desc">Practical digital applications, utilities, and user-centric platforms.</p></div>
-      <div class="sector-content-grid">
-        <article class="card"><span class="card-num">01 · COMMUNITY PLATFORM</span><h3>ORXcoin Telegram Mini App</h3><p>The existing ORXcoin mining bot provides a Telegram-based entry point for the community and the ORX Token project.</p><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener">Open Telegram platform →</a></article>
-        <article class="card"><span class="card-num">02 · FUTURE APPLICATIONS</span><h3>Useful digital tools</h3><p>ORX APPS is the planned home for practical applications, utilities and digital services that can solve real user needs.</p><span class="card-tag tag-dev">FUTURE DEVELOPMENT</span></article>
-        <article class="card"><span class="card-num">03 · CONNECTED EXPERIENCE</span><h3>Independent, connected products</h3><p>Each application can operate for its own purpose while sharing the ORX GENERATION identity and connecting to the wider ecosystem where appropriate.</p></article>
-      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span><p data-i18n="sec3Desc">Practical digital applications, utilities, and user-centric platforms.</p><p class="card-link" data-i18n="secStatusSoon">Upcoming Sector</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-tech">
       <span class="section-kicker">04 · ORX TECHNOLOGY &amp; AI</span><h2 class="section-title" data-i18n="sec4Title">ADVANCED SYSTEMS &amp; INTELLIGENCE</h2>
-      <div class="sector-page-lead"><span class="card-tag tag-dev">RESEARCH &amp; DEVELOPMENT</span><p data-i18n="sec4Desc">Intelligent software architectures, automation engines, and scalable technological frameworks.</p></div>
-      <div class="sector-content-grid">
-        <article class="card"><span class="card-num">01 · ENGINEERING</span><h3>Modular technology</h3><p>Build independent project foundations that can evolve on their own while following clear interfaces and shared identity standards.</p></article>
-        <article class="card"><span class="card-num">02 · SECURITY</span><h3>Security-first development</h3><p>Prioritise transparent system behaviour, careful access control, data integrity and security review as each product is developed.</p></article>
-        <article class="card"><span class="card-num">03 · AI &amp; AUTOMATION</span><h3>Intelligent tools</h3><p>Explore practical uses of artificial intelligence and automation to improve workflows, digital services, development and learning. These capabilities are a development direction, not a claim that every service is already live.</p></article>
-      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec4Desc">Intelligent software architectures, automation engines, and scalable technological frameworks.</p><a class="card-link" href="#technology">Explore technology &amp; innovation →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-academy">
       <span class="section-kicker">05 · ORX ACADEMY</span><h2 class="section-title" data-i18n="sec5Title">KNOWLEDGE &amp; DIGITAL LEARNING</h2>
-      <div class="sector-page-lead"><span class="card-tag tag-dev">PLANNED INITIATIVE</span><p data-i18n="sec5Desc">Educational initiatives, structured learning resources, and digital skill empowerment.</p></div>
-      <div class="sector-content-grid">
-        <article class="card"><span class="card-num">01 · DIGITAL LITERACY</span><h3>Learn with clarity</h3><p>Accessible learning material designed to help people understand digital tools, online platforms and emerging technologies.</p></article>
-        <article class="card"><span class="card-num">02 · BUILDERS &amp; CREATORS</span><h3>Practical skills</h3><p>Future learning paths may cover technology, digital creativity, software development, AI concepts and responsible participation in digital economies.</p></article>
-        <article class="card"><span class="card-num">03 · COMMUNITY KNOWLEDGE</span><h3>Share knowledge</h3><p>ORX ACADEMY is a planned education initiative. Courses, schedules and certifications will only be announced when they are actually available.</p></article>
-      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec5Desc">Educational initiatives, structured learning resources, and digital skill empowerment.</p><p class="card-link" data-i18n="secStatusPlan">Strategic R&amp;D</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-projects">
       <span class="section-kicker">06 · ORX PROJECTS</span><h2 class="section-title" data-i18n="sec6Title">FUTURE VENTURES &amp; INCUBATION</h2>
-      <div class="sector-page-lead"><span class="card-tag tag-dev">GROWING PORTFOLIO · LONG-TERM VISION</span><p data-i18n="sec6Desc">Venture incubation and independent strategic initiatives.</p></div>
-      <div class="sector-content-grid">
-        <article class="card"><span class="card-num">01 · OWN PROJECTS</span><h3>Build original products</h3><p>ORX PROJECTS is the portfolio space for independent initiatives created under the ORX GENERATION vision.</p></article>
-        <article class="card"><span class="card-num">02 · INCUBATION</span><h3>Support new ideas</h3><p>Future initiatives may receive product direction, shared brand resources, technical guidance and community reach where appropriate.</p></article>
-        <article class="card"><span class="card-num">03 · RESPONSIBLE EXPANSION</span><h3>Grow with purpose</h3><p>New projects will be introduced with a clear purpose, their own development status and transparent information about what is available today versus what remains planned.</p></article>
-      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec6Desc">Venture incubation and independent strategic initiatives.</p><a class="card-link" href="#projects">Explore ORX strategic initiatives →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
 
     <section class="section" id="about">
@@ -2659,50 +2584,6 @@
         if (menu && toggle) { menu.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
       });
     });
-
-
-    // Focused sector navigation: each sector opens as its own view, not an in-page scroll.
-    function showSector(id) {
-      const section = document.getElementById(id);
-      if (!section || !section.classList.contains("sector-detail")) return;
-      document.body.classList.add("sector-view");
-      document.querySelectorAll(".sector-detail").forEach(el => el.classList.remove("sector-active"));
-      section.classList.add("sector-active");
-      history.pushState({sector:id}, "", "#"+id);
-      window.scrollTo({top:0,behavior:"instant"});
-      const menu = document.getElementById("primaryNav");
-      const toggle = document.querySelector(".nav-toggle");
-      if(menu && toggle){menu.classList.remove("open");toggle.setAttribute("aria-expanded","false");}
-    }
-    function closeSector(updateHash=true) {
-      document.body.classList.remove("sector-view");
-      document.querySelectorAll(".sector-detail").forEach(el => el.classList.remove("sector-active"));
-      if(updateHash) history.pushState({}, "", "#home");
-      window.scrollTo({top:0,behavior:"instant"});
-    }
-    document.querySelectorAll(".sector-launch-card").forEach(link => {
-      link.addEventListener("click", event => { event.preventDefault(); showSector(link.getAttribute("href").slice(1)); });
-    });
-    document.querySelectorAll(".sector-back").forEach(link => {
-      link.addEventListener("click", event => { event.preventDefault(); closeSector(); });
-    });
-    document.querySelectorAll(".nav-links a").forEach(link => {
-      link.addEventListener("click", () => { if(document.body.classList.contains("sector-view")) closeSector(false); });
-    });
-    window.addEventListener("popstate", () => {
-      const id=location.hash.slice(1);
-      if(id.startsWith("sector-")) {
-        const section=document.getElementById(id);
-        if(section){document.body.classList.add("sector-view");document.querySelectorAll(".sector-detail").forEach(el=>el.classList.toggle("sector-active",el===section));}
-      } else {
-        document.body.classList.remove("sector-view");
-        document.querySelectorAll(".sector-detail").forEach(el=>el.classList.remove("sector-active"));
-      }
-    });
-    if(location.hash.startsWith("#sector-")) {
-      const initial=document.getElementById(location.hash.slice(1));
-      if(initial){document.body.classList.add("sector-view");initial.classList.add("sector-active");}
-    }
 
     function setLang(lang) {
       const target = dict[lang] ? lang : "en";
