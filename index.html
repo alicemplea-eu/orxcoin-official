@@ -872,6 +872,128 @@
       .ecosystem-sector-card { min-height:112px !important; }
     }
 
+  
+    /* Homepage hierarchy: Apps and Games lead; four ecosystem pillars follow. */
+    .live-hero .ecosystem-home {
+      width:min(100% - 36px,1120px) !important;
+      max-width:1120px !important;
+      margin:0 auto !important;
+      padding:clamp(46px,7vh,82px) 0 58px !important;
+    }
+    .live-hero .ecosystem-home .home-intro {
+      max-width:780px;
+      margin:0 auto !important;
+      line-height:1.8;
+      text-wrap:balance;
+    }
+    .live-hero .ecosystem-sector-grid {
+      display:grid !important;
+      grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+      grid-template-rows:repeat(3,minmax(130px,auto)) !important;
+      grid-auto-flow:row !important;
+      gap:16px !important;
+      width:100% !important;
+      max-width:1000px !important;
+      margin:clamp(48px,7vh,78px) auto 0 !important;
+      align-items:stretch !important;
+    }
+    .live-hero .ecosystem-sector-card {
+      grid-column:span 2 !important;
+      display:flex !important;
+      min-width:0 !important;
+      min-height:130px !important;
+      height:100% !important;
+      margin:0 !important;
+      padding:22px clamp(14px,2vw,24px) !important;
+      flex-direction:column !important;
+      justify-content:center !important;
+      align-items:center !important;
+      gap:10px !important;
+      text-align:center !important;
+      border-radius:12px !important;
+      background:rgba(9,10,14,.68) !important;
+      backdrop-filter:blur(5px);
+    }
+    .live-hero .ecosystem-sector-card:nth-child(-n+2) {
+      min-height:166px !important;
+      grid-row:1 !important;
+      border-color:rgba(216,177,92,.88) !important;
+      background:linear-gradient(145deg,rgba(216,177,92,.12),rgba(9,10,14,.78)) !important;
+    }
+    .live-hero .ecosystem-sector-card:nth-child(1) { grid-column:1 / span 2 !important; }
+    .live-hero .ecosystem-sector-card:nth-child(2) { grid-column:3 / span 2 !important; }
+    .live-hero .ecosystem-sector-card:nth-child(3) { grid-row:2 !important; }
+    .live-hero .ecosystem-sector-card:nth-child(4) { grid-row:2 !important; }
+    .live-hero .ecosystem-sector-card:nth-child(5) { grid-row:3 !important; }
+    .live-hero .ecosystem-sector-card:nth-child(6) { grid-row:3 !important; }
+    .live-hero .ecosystem-sector-card span {
+      color:var(--royal-gold) !important;
+      font-size:.76rem !important;
+      line-height:1 !important;
+      letter-spacing:2px !important;
+    }
+    .live-hero .ecosystem-sector-card strong {
+      display:block !important;
+      max-width:100% !important;
+      font-size:clamp(.88rem,1.3vw,1.08rem) !important;
+      line-height:1.35 !important;
+      overflow-wrap:anywhere !important;
+    }
+    .live-hero .ecosystem-sector-card small {
+      display:block !important;
+      max-width:36ch;
+      color:var(--titanium-silver) !important;
+      font-size:.82rem !important;
+      line-height:1.55 !important;
+      font-weight:500;
+      letter-spacing:0;
+    }
+    @media(max-width:760px) {
+      .live-hero .ecosystem-home {
+        width:calc(100% - 28px) !important;
+        padding:34px 0 42px !important;
+      }
+      .live-hero .ecosystem-sector-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+        grid-template-rows:repeat(4,minmax(120px,auto)) !important;
+        gap:12px !important;
+        margin-top:42px !important;
+      }
+      .live-hero .ecosystem-sector-card {
+        grid-column:span 1 !important;
+        min-height:120px !important;
+        padding:16px 10px !important;
+      }
+      .live-hero .ecosystem-sector-card:nth-child(-n+2) {
+        grid-column:1 / -1 !important;
+        min-height:142px !important;
+      }
+      .live-hero .ecosystem-sector-card:nth-child(1) { grid-row:1 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(2) { grid-row:2 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(3),
+      .live-hero .ecosystem-sector-card:nth-child(4) { grid-row:3 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(5),
+      .live-hero .ecosystem-sector-card:nth-child(6) { grid-row:4 !important; }
+      .live-hero .ecosystem-sector-card small { font-size:.74rem !important; }
+    }
+    @media(max-width:390px) {
+      .live-hero .ecosystem-sector-grid {
+        grid-template-columns:1fr !important;
+        grid-template-rows:repeat(6,minmax(112px,auto)) !important;
+      }
+      .live-hero .ecosystem-sector-card,
+      .live-hero .ecosystem-sector-card:nth-child(-n+2) {
+        grid-column:1 !important;
+        min-height:112px !important;
+      }
+      .live-hero .ecosystem-sector-card:nth-child(1) { grid-row:1 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(2) { grid-row:2 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(3) { grid-row:3 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(4) { grid-row:4 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(5) { grid-row:5 !important; }
+      .live-hero .ecosystem-sector-card:nth-child(6) { grid-row:6 !important; }
+    }
+
   </style>
 </head>
 <body>
