@@ -420,6 +420,27 @@
       .nav-links { grid-template-columns:1fr 1fr; }
     }
 
+  
+    /* Sector pages: show one focused destination instead of a long stacked list. */
+    html.orx-js .sector-detail { display: none; }
+    html.orx-js.sector-view .live-hero,
+    html.orx-js.sector-view main > .section:not(.sector-detail) { display: none; }
+    html.orx-js.sector-view .sector-detail.is-active {
+      display: block;
+      min-height: calc(100vh - 100px);
+      padding: clamp(34px, 6vw, 72px) 0;
+      background: linear-gradient(180deg, rgba(9,10,14,.60), rgba(9,10,14,.78));
+      border-radius: 18px;
+    }
+    .sector-detail .card { gap: 18px; padding: clamp(22px, 4vw, 36px); }
+    .sector-detail .detail-copy { color: var(--titanium-silver); font-size: .96rem; }
+    .sector-detail .detail-list { margin: 0 0 4px 1.2rem; color: var(--titanium-silver); }
+    .sector-detail .detail-list li { margin: 7px 0; padding-left: 4px; }
+    .sector-detail .detail-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+    .sector-detail .detail-note { color:var(--titanium-silver); font-size:.88rem; border-left:2px solid var(--royal-gold); padding:10px 14px; background:rgba(216,177,92,.07); }
+    html[dir="rtl"] .sector-detail .detail-list { margin: 0 1.2rem 4px 0; }
+    html[dir="rtl"] .sector-detail .detail-note { border-left:0; border-right:2px solid var(--royal-gold); }
+
   </style>
 </head>
 <body>
@@ -480,27 +501,48 @@
  
     <section class="section sector-detail" id="sector-token">
       <span class="section-kicker">01 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
-      <div class="card"><span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span><p data-i18n="sec1Desc">ORX is designed to become the native digital currency of the ORX ecosystem.</p><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="sec1Link">Open ORX Token App →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card">
+        <span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span>
+        <p class="detail-copy">ORX Token is planned as the core digital asset supporting utility and participation across suitable ORX products and services.</p>
+        <ul class="detail-list"><li>Fixed maximum supply: <strong>99,000,000 ORX</strong>.</li><li>Community Mining allocation: 70% of the maximum supply.</li><li>Designed for future use across eligible ecosystem applications, games and services.</li></ul>
+        <p class="detail-note">The token’s role is utility within the ecosystem; this page does not promise a market price, return or listing.</p>
+        <div class="detail-actions"><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener">Open the ORX Telegram mining bot →</a></div>
+      </div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-games">
       <span class="section-kicker">02 · ORX GAMES</span><h2 class="section-title">ORX: ETERNAL DOMINION</h2>
-      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span><p data-i18n="sec2Desc">Interactive strategy experiences and next-generation competitive entertainment.</p><p class="card-link">The game is currently in development. A playable public link will be added when a release is available.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span>
+        <p class="detail-copy"><strong>ORX: ETERNAL DOMINION</strong> is the flagship strategy game project in the ORX Games sector.</p>
+        <ul class="detail-list"><li>Build and develop an empire, manage resources and progress through strategic systems.</li><li>Heroes, equipment, alliances and large-scale strategic gameplay are part of the project direction.</li><li>The game is being developed as an independent project with its own technical infrastructure.</li></ul>
+        <p class="detail-note">Development is ongoing. There is no confirmed public playable release link yet.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-apps">
       <span class="section-kicker">03 · ORX APPS</span><h2 class="section-title" data-i18n="sec3Title">DIGITAL PLATFORMS &amp; ECOSYSTEM</h2>
-      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span><p data-i18n="sec3Desc">Practical digital applications, utilities, and user-centric platforms.</p><p class="card-link" data-i18n="secStatusSoon">Upcoming Sector</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span>
+        <p class="detail-copy">ORX Apps is the home for practical digital products that solve everyday needs and make the ecosystem easier to access.</p>
+        <ul class="detail-list"><li>Simple, useful applications and online tools.</li><li>Clear user experiences across mobile and desktop.</li><li>Connections to ORX services where they provide real value.</li></ul>
+        <p class="detail-note">Specific applications will be introduced here as they reach confirmed release stages.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-tech">
       <span class="section-kicker">04 · ORX TECHNOLOGY &amp; AI</span><h2 class="section-title" data-i18n="sec4Title">ADVANCED SYSTEMS &amp; INTELLIGENCE</h2>
-      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec4Desc">Intelligent software architectures, automation engines, and scalable technological frameworks.</p><a class="card-link" href="#technology">Explore technology &amp; innovation →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
+        <p class="detail-copy">ORX Technology &amp; AI explores the technical foundations that may support future ORX products.</p>
+        <ul class="detail-list"><li>Software engineering and modular system design.</li><li>Responsible automation and applied artificial intelligence.</li><li>Security, reliability and maintainability as core development principles.</li></ul>
+        <p class="detail-note">These are development directions, not claims that every capability is already deployed.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-academy">
       <span class="section-kicker">05 · ORX ACADEMY</span><h2 class="section-title" data-i18n="sec5Title">KNOWLEDGE &amp; DIGITAL LEARNING</h2>
-      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec5Desc">Educational initiatives, structured learning resources, and digital skill empowerment.</p><p class="card-link" data-i18n="secStatusPlan">Strategic R&amp;D</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
+        <p class="detail-copy">ORX Academy aims to make practical knowledge and digital skills more accessible to learners and builders.</p>
+        <ul class="detail-list"><li>Learning paths for technology and digital creation.</li><li>Guides, explainers and project-based learning resources.</li><li>Community knowledge sharing as educational content becomes available.</li></ul>
+        <p class="detail-note">Courses and learning materials will be announced when ready.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
     <section class="section sector-detail" id="sector-projects">
       <span class="section-kicker">06 · ORX PROJECTS</span><h2 class="section-title" data-i18n="sec6Title">FUTURE VENTURES &amp; INCUBATION</h2>
-      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span><p data-i18n="sec6Desc">Venture incubation and independent strategic initiatives.</p><a class="card-link" href="#projects">Explore ORX strategic initiatives →</a></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
+      <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
+        <p class="detail-copy">ORX Projects is the portfolio space for new ventures and independent initiatives developed under the wider ORX GENERATION identity.</p>
+        <ul class="detail-list"><li>Present project goals, progress and verified release information.</li><li>Support collaboration with builders and strategic partners.</li><li>Keep each project’s scope and technical systems clearly identified.</li></ul>
+        <p class="detail-note">This official website is intended to become the central information gateway for ORX sectors, project updates and confirmed access links.</p></div><a class="sector-back" href="#home">↑ Back to ecosystem</a>
     </section>
 
     <section class="section" id="about">
@@ -2564,6 +2606,39 @@
       }
     };
  
+
+    /* Open each of the six ecosystem sectors as a focused page view. */
+    document.documentElement.classList.add("orx-js");
+    function setSectorView(sectorId, updateUrl) {
+      const valid = /^sector-(token|games|apps|tech|academy|projects)$/.test(sectorId || "");
+      document.querySelectorAll(".sector-detail").forEach(function(section) {
+        section.classList.toggle("is-active", valid && section.id === sectorId);
+      });
+      document.documentElement.classList.toggle("sector-view", valid);
+      if (updateUrl) {
+        const nextHash = valid ? "#" + sectorId : "#home";
+        history.pushState({ sector: valid ? sectorId : null }, "", nextHash);
+      }
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+    document.addEventListener("click", function(event) {
+      const hotspot = event.target.closest('a.reference-image-hotspot[href^="#sector-"]');
+      const back = event.target.closest("a.sector-back");
+      if (hotspot) {
+        event.preventDefault();
+        setSectorView(hotspot.getAttribute("href").slice(1), true);
+      } else if (back) {
+        event.preventDefault();
+        setSectorView(null, true);
+      }
+    });
+    window.addEventListener("popstate", function() {
+      const id = location.hash.slice(1);
+      setSectorView(id, false);
+    });
+    const initialSector = location.hash.slice(1);
+    setSectorView(initialSector, false);
+
     function toggleNav(button) {
       const menu = document.getElementById("primaryNav");
       const isOpen = menu.classList.toggle("open");
