@@ -787,6 +787,12 @@
       .live-hero .ecosystem-sector-card small { font-size: .62rem !important; }
     }
 
+    /* Keep the six paired sector panels visibly below the main hero artwork. */
+    .live-hero .ecosystem-sector-grid { margin-top: clamp(48px, 7vh, 84px) !important; }
+    @media (max-width:560px) {
+      .live-hero .ecosystem-sector-grid { margin-top: 34px !important; }
+    }
+
 </style>
 </head>
 <body>
@@ -3072,12 +3078,30 @@
     }
   
     const homeIntroTranslations = {"en":"ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.","ar":"ORX GENERATION منظومة رقمية مترابطة تجمع التكنولوجيا والألعاب والتطبيقات والتعلم والمشاريع المستقلة ضمن رؤية واحدة.","ru":"ORX GENERATION — единая цифровая экосистема, объединяющая технологии, игры, приложения, обучение и независимые проекты.","es":"ORX GENERATION es un ecosistema digital conectado que reúne tecnología, juegos, aplicaciones, aprendizaje y proyectos independientes bajo una misma visión.","fr":"ORX GENERATION est un écosystème numérique connecté réunissant technologie, jeux, applications, apprentissage et projets indépendants autour d’une même vision.","de":"ORX GENERATION ist ein vernetztes digitales Ökosystem, das Technologie, Spiele, Apps, Lernen und unabhängige Projekte unter einer gemeinsamen Vision vereint.","tr":"ORX GENERATION; teknoloji, oyunlar, uygulamalar, öğrenme ve bağımsız projeleri tek bir vizyon altında birleştiren bağlantılı bir dijital ekosistemdir.","fa":"ORX GENERATION یک زیست‌بوم دیجیتال به‌هم‌پیوسته است که فناوری، بازی‌ها، برنامه‌ها، آموزش و پروژه‌های مستقل را زیر یک چشم‌انداز گرد هم می‌آورد.","hi":"ORX GENERATION एक जुड़ा हुआ डिजिटल इकोसिस्टम है, जो तकनीक, गेम, ऐप्स, शिक्षा और स्वतंत्र परियोजनाओं को एक साझा दृष्टि के अंतर्गत लाता है।","id":"ORX GENERATION adalah ekosistem digital terhubung yang menyatukan teknologi, game, aplikasi, pembelajaran, dan proyek independen dalam satu visi.","zh":"ORX GENERATION 是一个互联的数字生态系统，以统一愿景汇聚技术、游戏、应用、学习和独立项目。","pt":"ORX GENERATION é um ecossistema digital conectado que reúne tecnologia, jogos, aplicações, aprendizagem e projetos independentes sob uma visão comum.","ko":"ORX GENERATION은 기술, 게임, 앱, 학습 및 독립 프로젝트를 하나의 비전으로 연결하는 디지털 생태계입니다.","uk":"ORX GENERATION — це пов’язана цифрова екосистема, що об’єднує технології, ігри, застосунки, навчання та незалежні проєкти."};
+    const sectorCardCopy = {
+      en: {
+        sectorAppsDesc: "Telegram mining bot is the first ORX app; more applications are planned.",
+        sectorGamesDesc: "ORX: ETERNAL DOMINION is in development; more games may join the ecosystem.",
+        sectorTokenDesc: "Fixed 99,000,000 ORX maximum, defined allocations and no future minting.",
+        sectorTechDesc: "Software architecture, integrations, automation, applied AI and security.",
+        sectorAcademyDesc: "Practical learning in technology, digital creation and project-building skills.",
+        sectorProjectsDesc: "ORX initiatives, including the mining app, strategy game and future ventures."
+      },
+      ar: {
+        sectorAppsDesc: "بوت التعدين على Telegram هو أول تطبيق ORX، مع تطبيقات أخرى مخطط لها مستقبلاً.",
+        sectorGamesDesc: "لعبة ORX: ETERNAL DOMINION قيد التطوير، مع إمكانية انضمام ألعاب أخرى إلى المنظومة.",
+        sectorTokenDesc: "حد أقصى ثابت قدره 99,000,000 ORX، وتوزيع محدد، دون إصدار مستقبلي إضافي.",
+        sectorTechDesc: "هندسة البرمجيات، والتكامل بين الأنظمة، والأتمتة، والذكاء الاصطناعي التطبيقي، والأمان.",
+        sectorAcademyDesc: "تعلم عملي في التكنولوجيا والإبداع الرقمي ومهارات بناء المشاريع.",
+        sectorProjectsDesc: "مساحة لمبادرات ORX، ومنها تطبيق التعدين واللعبة الاستراتيجية والمشاريع المستقبلية."
+      }
+    };
     // Single authoritative language handler: the legacy duplicate below previously overrode sector translations.
     function setLang(lang) {
       const target = dict[lang] ? lang : "en";
       document.documentElement.lang = target;
       document.documentElement.dir = (target === "ar" || target === "fa") ? "rtl" : "ltr";
-      const merged = Object.assign({}, dict[target] || {}, (typeof extDict !== "undefined" && extDict[target]) || {}, (typeof tailDict !== "undefined" && tailDict[target]) || {}, (typeof sectorTranslations !== "undefined" && sectorTranslations[target]) || {});
+      const merged = Object.assign({}, dict[target] || {}, (typeof extDict !== "undefined" && extDict[target]) || {}, (typeof tailDict !== "undefined" && tailDict[target]) || {}, (typeof sectorTranslations !== "undefined" && sectorTranslations[target]) || {}, sectorCardCopy[target] || {});
       merged.homeIntro = homeIntroTranslations[target] || homeIntroTranslations.en;
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const key = el.getAttribute("data-i18n");
