@@ -714,6 +714,129 @@
       .ecosystem-sector-card { min-height:104px !important; padding:16px 9px !important; }
       .ecosystem-sector-card::after { top:7px; right:10px; font-size:13px; }
     }
+
+    /* ORX GENERATION — final home layout: two columns, three rows. */
+    .live-hero .ecosystem-home {
+      padding: clamp(76px, 10vh, 124px) 24px 64px !important;
+    }
+    .live-hero .ecosystem-home .hero-slogan {
+      margin-bottom: 18px !important;
+    }
+    .live-hero .ecosystem-home .home-intro {
+      max-width: 760px;
+      margin: 0 auto;
+      line-height: 1.8;
+      text-shadow: 0 2px 12px rgba(0,0,0,.82);
+    }
+    .live-hero .ecosystem-sector-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      grid-template-rows: repeat(3, minmax(148px, auto)) !important;
+      grid-auto-flow: row !important;
+      gap: clamp(16px, 2.4vw, 26px) !important;
+      width: min(100%, 880px) !important;
+      margin: clamp(54px, 7vh, 88px) auto 0 !important;
+      align-items: stretch !important;
+    }
+    .live-hero .ecosystem-sector-card {
+      isolation: isolate;
+      position: relative !important;
+      min-width: 0;
+      min-height: 148px !important;
+      padding: 28px 20px !important;
+      overflow: hidden;
+      border: 1px solid rgba(216,177,92,.96) !important;
+      border-radius: 5px !important;
+      color: #F4F1E8 !important;
+      background:
+        linear-gradient(135deg, rgba(216,177,92,.13), transparent 28%, rgba(9,10,14,.12) 54%, rgba(216,177,92,.09)),
+        rgba(9,10,14,.16) !important;
+      box-shadow:
+        inset 0 0 0 2px rgba(9,10,14,.88),
+        inset 0 0 0 4px rgba(216,177,92,.27),
+        inset 0 14px 28px rgba(255,235,185,.055),
+        0 10px 28px rgba(0,0,0,.34),
+        0 0 0 1px rgba(216,177,92,.12) !important;
+      backdrop-filter: blur(1px);
+      transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+    .live-hero .ecosystem-sector-card::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      z-index: 0;
+      pointer-events: none;
+      border: 1px solid rgba(216,177,92,.52);
+      background:
+        linear-gradient(#D8B15C,#D8B15C) left 0 top 0/34px 2px no-repeat,
+        linear-gradient(#D8B15C,#D8B15C) left 0 top 0/2px 34px no-repeat,
+        linear-gradient(#D8B15C,#D8B15C) right 0 bottom 0/34px 2px no-repeat,
+        linear-gradient(#D8B15C,#D8B15C) right 0 bottom 0/2px 34px no-repeat,
+        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) right 0 top 0/34px 2px no-repeat,
+        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) right 0 top 0/2px 34px no-repeat,
+        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) left 0 bottom 0/34px 2px no-repeat,
+        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) left 0 bottom 0/2px 34px no-repeat;
+      box-shadow: inset 0 0 0 1px rgba(244,241,232,.055);
+    }
+    .live-hero .ecosystem-sector-card::after {
+      content: "✦";
+      position: absolute;
+      top: 13px;
+      right: 17px;
+      z-index: 2;
+      color: #D8B15C;
+      font-size: 15px;
+      text-shadow: 0 0 9px rgba(216,177,92,.55);
+      pointer-events: none;
+    }
+    .live-hero .ecosystem-sector-card > * {
+      position: relative;
+      z-index: 1;
+    }
+    .live-hero .ecosystem-sector-card span {
+      color: #D8B15C !important;
+      font-size: .86rem !important;
+      font-weight: 900 !important;
+      letter-spacing: 3px !important;
+      text-shadow: 0 1px 8px rgba(216,177,92,.3);
+    }
+    .live-hero .ecosystem-sector-card strong {
+      color: #F4F1E8 !important;
+      line-height: 1.4;
+      text-shadow: 0 2px 10px rgba(0,0,0,.9), 0 0 12px rgba(216,177,92,.12);
+    }
+    .live-hero .ecosystem-sector-card:hover {
+      transform: translateY(-3px);
+      border-color: #F4D88B !important;
+      box-shadow:
+        inset 0 0 0 2px rgba(9,10,14,.88),
+        inset 0 0 0 4px rgba(216,177,92,.45),
+        0 14px 34px rgba(0,0,0,.42),
+        0 0 24px rgba(216,177,92,.18) !important;
+    }
+    @media (max-width: 560px) {
+      .live-hero .ecosystem-home {
+        padding: 62px 14px 42px !important;
+      }
+      .live-hero .ecosystem-home .home-intro {
+        font-size: .92rem;
+      }
+      .live-hero .ecosystem-sector-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        grid-template-rows: repeat(3, minmax(116px, auto)) !important;
+        gap: 11px !important;
+        margin-top: 48px !important;
+      }
+      .live-hero .ecosystem-sector-card {
+        min-height: 116px !important;
+        padding: 22px 10px !important;
+      }
+      .live-hero .ecosystem-sector-card::before { inset: 6px; }
+      .live-hero .ecosystem-sector-card::after { top: 9px; right: 11px; }
+      .live-hero .ecosystem-sector-card span { font-size: .72rem !important; letter-spacing: 2px !important; }
+      .live-hero .ecosystem-sector-card strong { font-size: .82rem !important; }
+    }
+
 </style>
 </head>
 <body>
@@ -766,8 +889,7 @@
       <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">03 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
       <div class="card">
-        <div class="detail-actions"><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="openMiningBot">Open the ORX Telegram mining bot →</a></div>
-        <span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span>
+        
         <p class="detail-copy"><span data-i18n="tokenIntro">ORX Token is planned as the core digital asset supporting utility and participation across suitable ORX products and services.</span></p>
         <ul class="detail-list"><li data-i18n="tokenPoint1">Fixed maximum supply: <strong>99,000,000 ORX</strong>.</li><li data-i18n="tokenPoint2">Community Mining allocation: 70% of the maximum supply.</li><li data-i18n="tokenPoint3">Designed for future use across eligible ecosystem applications, games and services.</li></ul>
         <p class="detail-note"><span data-i18n="tokenNote">The token’s role is utility within the ecosystem; this page does not promise a market price, return or listing.</span></p>
