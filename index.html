@@ -580,6 +580,15 @@
       .live-hero .ecosystem-sector-card span { font-size:.7rem !important; letter-spacing:1px !important; }
       .live-hero .ecosystem-sector-card strong { font-size:clamp(.62rem,2.4vw,.78rem) !important; letter-spacing:0 !important; }
     }
+    /* User-approved homepage layout: exactly three columns and two rows on all screens. */
+    .live-hero .ecosystem-sector-grid {
+      display:grid !important;
+      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+      grid-template-rows:repeat(2,minmax(104px,auto)) !important;
+      gap:clamp(7px,1.6vw,18px) !important;
+      width:100% !important;
+    }
+    .live-hero .ecosystem-sector-card { min-width:0 !important; }
 </style>
 </head>
 <body>
@@ -616,7 +625,7 @@
         <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
         <p class="home-intro" data-i18n="homeIntro">ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.</p>
         <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
-          <a class="ecosystem-sector-card" href="#sector-token"><span>01</span><strong data-i18n="sectorTokenLabel">ORX TOKEN</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-token"><span>01</span><strong data-i18n="sectorTokenLabel">ORX BOT</strong></a>
           <a class="ecosystem-sector-card" href="#sector-games"><span>02</span><strong data-i18n="sectorGamesLabel">ORX GAMES</strong></a>
           <a class="ecosystem-sector-card" href="#sector-apps"><span>03</span><strong data-i18n="sectorAppsLabel">ORX APPS</strong></a>
           <a class="ecosystem-sector-card" href="#sector-tech"><span>04</span><strong data-i18n="sectorTechLabel">ORX TECHNOLOGY &amp; AI</strong></a>
@@ -630,13 +639,14 @@
     <section class="section sector-detail" id="sector-token">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
       <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
-      <span class="section-kicker">01 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
+      <span class="section-kicker">01 · ORX BOT</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
       <div class="card">
+        <div class="detail-actions"><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="openMiningBot">Open the ORX Telegram mining bot →</a></div>
         <span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span>
         <p class="detail-copy"><span data-i18n="tokenIntro">ORX Token is planned as the core digital asset supporting utility and participation across suitable ORX products and services.</span></p>
         <ul class="detail-list"><li data-i18n="tokenPoint1">Fixed maximum supply: <strong>99,000,000 ORX</strong>.</li><li data-i18n="tokenPoint2">Community Mining allocation: 70% of the maximum supply.</li><li data-i18n="tokenPoint3">Designed for future use across eligible ecosystem applications, games and services.</li></ul>
         <p class="detail-note"><span data-i18n="tokenNote">The token’s role is utility within the ecosystem; this page does not promise a market price, return or listing.</span></p>
-        <div class="detail-actions"><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="openMiningBot">Open the ORX Telegram mining bot →</a></div>
+        
       </div>
     </section>
     <section class="section sector-detail" id="sector-games">
