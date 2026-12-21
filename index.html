@@ -1072,7 +1072,33 @@
       html body .live-hero .ecosystem-sector-grid > .ecosystem-sector-card small { font-size: .66rem !important; }
     }
 
-  </style>
+  
+    /* Final separation: keep the six cards below all homepage introduction text. */
+    html body .hero.live-hero {
+      height: auto !important;
+      min-height: 0 !important;
+      overflow: visible !important;
+    }
+    html body .live-hero .ecosystem-sector-grid {
+      position: relative !important;
+      inset: auto !important;
+      clear: both !important;
+      margin: 240px auto 0 !important;
+    }
+    html body .live-hero .ecosystem-sector-card {
+      position: relative !important;
+      inset: auto !important;
+      transform: none !important;
+    }
+    html body .live-hero .ecosystem-sector-card > span {
+      display: none !important;
+    }
+    @media (max-width: 760px) {
+      html body .live-hero .ecosystem-sector-grid {
+        margin-top: 180px !important;
+      }
+    }
+</style>
 </head>
 <body>
   <header>
@@ -1108,12 +1134,12 @@
         <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
         <p class="home-intro" data-i18n="homeIntro">ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.</p>
         <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
-          <a class="ecosystem-sector-card" href="#sector-apps"><span>01</span><strong data-i18n="sectorAppsLabel">ORX APPS</strong><small data-i18n="sectorAppsDesc">Telegram mining bot first; more ORX apps planned.</small></a>
-          <a class="ecosystem-sector-card" href="#sector-games"><span>02</span><strong data-i18n="sectorGamesLabel">ORX GAMES</strong><small data-i18n="sectorGamesDesc">ORX: ETERNAL DOMINION — strategy game in development.</small></a>
-          <a class="ecosystem-sector-card" href="#sector-token"><span>03</span><strong data-i18n="sectorTokenLabel">ORX TOKEN</strong><small data-i18n="sectorTokenDesc">Fixed 99M maximum supply and defined token allocations.</small></a>
-          <a class="ecosystem-sector-card" href="#sector-tech"><span>04</span><strong data-i18n="sectorTechLabel">ORX TECHNOLOGY &amp; AI</strong><small data-i18n="sectorTechDesc">Software systems, AI research, automation and security.</small></a>
-          <a class="ecosystem-sector-card" href="#sector-academy"><span>05</span><strong data-i18n="sectorAcademyLabel">ORX ACADEMY</strong><small data-i18n="sectorAcademyDesc">Digital skills, practical guides and learning resources.</small></a>
-          <a class="ecosystem-sector-card" href="#sector-projects"><span>06</span><strong data-i18n="sectorProjectsLabel">ORX PROJECTS</strong><small data-i18n="sectorProjectsDesc">Independent initiatives and future ORX ventures.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-apps"><strong data-i18n="sectorAppsLabel">ORX APPS</strong><small data-i18n="sectorAppsDesc">Telegram mining bot first; more ORX apps planned.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-games"><strong data-i18n="sectorGamesLabel">ORX GAMES</strong><small data-i18n="sectorGamesDesc">ORX: ETERNAL DOMINION — strategy game in development.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-token"><strong data-i18n="sectorTokenLabel">ORX TOKEN</strong><small data-i18n="sectorTokenDesc">Fixed 99M maximum supply and defined token allocations.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-tech"><strong data-i18n="sectorTechLabel">ORX TECHNOLOGY &amp; AI</strong><small data-i18n="sectorTechDesc">Software systems, AI research, automation and security.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-academy"><strong data-i18n="sectorAcademyLabel">ORX ACADEMY</strong><small data-i18n="sectorAcademyDesc">Digital skills, practical guides and learning resources.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-projects"><strong data-i18n="sectorProjectsLabel">ORX PROJECTS</strong><small data-i18n="sectorProjectsDesc">Independent initiatives and future ORX ventures.</small></a>
         </div>
       </div>
     </section>
