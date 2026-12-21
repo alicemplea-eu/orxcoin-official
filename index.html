@@ -715,891 +715,76 @@
       .ecosystem-sector-card::after { top:7px; right:10px; font-size:13px; }
     }
 
-    /* ORX GENERATION — approved layout: three columns facing three columns, below the hero artwork. */
+    /* ORX GENERATION — six sectors: three columns by two rows, positioned below the hero artwork. */
     .live-hero .ecosystem-home {
-      padding: clamp(112px, 15vh, 176px) 24px 70px !important;
+      width: min(100% - 36px, 1120px) !important;
+      max-width: 1120px !important;
+      margin: 0 auto !important;
+      padding: clamp(68px, 9vh, 108px) 0 70px !important;
     }
-    .live-hero .ecosystem-home .hero-slogan { margin-bottom: 22px !important; }
+    .live-hero .ecosystem-home h1 { margin: 0 0 10px !important; }
+    .live-hero .ecosystem-home .hero-slogan { margin: 0 auto 20px !important; }
     .live-hero .ecosystem-home .home-intro {
       max-width: 760px;
-      margin: 0 auto;
+      margin: 0 auto !important;
       line-height: 1.8;
       text-shadow: 0 2px 12px rgba(0,0,0,.82);
     }
     .live-hero .ecosystem-sector-grid {
       display: grid !important;
       grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-      grid-template-rows: repeat(2, minmax(132px, auto)) !important;
+      grid-template-rows: repeat(2, minmax(154px, auto)) !important;
       grid-auto-flow: row !important;
-      gap: clamp(12px, 1.8vw, 22px) !important;
+      gap: clamp(14px, 1.8vw, 22px) !important;
       width: min(100%, 1040px) !important;
-      margin: clamp(88px, 12vh, 148px) auto 0 !important;
+      margin: clamp(58px, 8vh, 92px) auto 0 !important;
       align-items: stretch !important;
     }
     .live-hero .ecosystem-sector-card {
+      display: flex !important;
       min-width: 0 !important;
-      min-height: 132px !important;
-      padding: 22px 12px !important;
+      min-height: 154px !important;
+      padding: 22px 14px !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 9px !important;
+      text-align: center !important;
     }
     .live-hero .ecosystem-sector-card strong {
-      font-size: clamp(.72rem, 1.18vw, 1rem) !important;
-      line-height: 1.4 !important;
+      display: block !important;
+      font-size: clamp(.78rem, 1.25vw, 1.04rem) !important;
+      line-height: 1.35 !important;
+      overflow-wrap: anywhere !important;
     }
-    @media (max-width: 560px) {
-      .live-hero .ecosystem-home { padding: 92px 12px 42px !important; }
-      .live-hero .ecosystem-sector-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-        grid-template-rows: repeat(2, minmax(104px, auto)) !important;
-        gap: 8px !important;
-        margin-top: 82px !important;
-      }
-      .live-hero .ecosystem-sector-card {
-        min-height: 104px !important;
-        padding: 16px 4px !important;
-      }
-      .live-hero .ecosystem-sector-card::before { inset: 5px !important; }
-      .live-hero .ecosystem-sector-card::after { top: 8px !important; right: 8px !important; font-size: 12px !important; }
-      .live-hero .ecosystem-sector-card span { font-size: .64rem !important; letter-spacing: 1px !important; }
-      .live-hero .ecosystem-sector-card strong { font-size: clamp(.58rem, 2.25vw, .74rem) !important; }
-    }
-
-  </style> html>
-<html lang="en" dir="ltr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ORX GENERATION | Open Renaissance Xpanse — Build The Next Generation</title>
-  <meta name="description" content="ORX GENERATION — The Parent Ecosystem for Innovation, Technology & Future Ventures. Global Technology & Innovation Ecosystem powered by ORX Token ($ORX)." />
-  <style>
-    :root {
-      --obsidian-black: #090A0E;
-      --obsidian-surface: #0F1118;
-      --obsidian-elevated: #151822;
-      --royal-gold: #D8B15C;
-      --royal-gold-soft: rgba(216, 177, 92, 0.14);
-      --royal-gold-border: rgba(216, 177, 92, 0.28);
-      --titanium-silver: #BFC3CA;
-      --platinum-white: #F4F1E8;
-      --sapphire-accent: #1E4E8C;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
-      background: radial-gradient(circle at top center, #141824 0%, var(--obsidian-black) 68%);
-      color: var(--platinum-white);
-      line-height: 1.7;
-      min-height: 100vh;
-      position: relative;
-      isolation: isolate;
-    }
-    /* Official ORX GENERATION artwork: mirrored, subdued and fixed behind every section. */
-    body::before {
-      content: "";
-      position: fixed;
-      inset: -2%;
-      z-index: -2;
-      pointer-events: none;
-      background-image: url("orx-brand.png.jpg");
-      background-position: center 18%;
-      background-repeat: no-repeat;
-      background-size: cover;
-      transform: scaleX(-1);
-      transform-origin: center;
-      opacity: 0.15;
-      filter: blur(1.5px) saturate(0.82);
-    }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        linear-gradient(180deg, rgba(9, 10, 14, 0.70), rgba(9, 10, 14, 0.84) 48%, rgba(9, 10, 14, 0.91)),
-        radial-gradient(circle at 50% 12%, rgba(216, 177, 92, 0.08), transparent 48%);
-    }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
-    header {
-      padding: 16px 0;
-      border-bottom: 1px solid var(--royal-gold-border);
-      background: rgba(9, 10, 14, 0.92);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      backdrop-filter: blur(10px);
-    }
-    .nav-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-    }
-    .griffin-emblem {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: linear-gradient(145deg, #161923, #090A0E);
-      border: 1px solid var(--royal-gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 0 18px rgba(216, 177, 92, 0.2);
-      flex-shrink: 0;
-    }
-    .brand-text { display: flex; flex-direction: column; }
-    .brand-title {
-      font-weight: 900;
-      font-size: 1.15rem;
-      color: var(--royal-gold);
-      letter-spacing: 1.4px;
-      line-height: 1.2;
-    }
-    .brand-sub {
-      font-size: 0.68rem;
-      color: var(--titanium-silver);
-      letter-spacing: 1.6px;
-      font-weight: 600;
-    }
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      align-items: center;
-    }
-    .nav-links a {
-      color: var(--titanium-silver);
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      transition: color 0.2s ease;
-    }
-    .nav-links a:hover { color: var(--royal-gold); }
-    .lang-select {
-      background: var(--obsidian-surface);
-      color: var(--royal-gold);
-      border: 1px solid var(--royal-gold-border);
-      padding: 7px 12px;
-      border-radius: 10px;
-      font-weight: 800;
-      cursor: pointer;
-      font-size: 0.85rem;
-      outline: none;
-    }
-    .lang-select option {
-      background: var(--obsidian-black);
-      color: var(--platinum-white);
-    }
-    .hero {
-      text-align: center;
-      padding: 72px 0 56px;
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      border-radius: 0 0 24px 24px;
-    }
-    /* The same official artwork is more visible in the home hero, with a dark veil for legibility. */
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        linear-gradient(180deg, rgba(9, 10, 14, 0.30), rgba(9, 10, 14, 0.62) 72%, rgba(9, 10, 14, 0.92)),
-        url("orx-brand.png.jpg") center 16% / min(100%, 900px) auto no-repeat;
-      opacity: 0.78;
-    }
-    .hero > * { position: relative; z-index: 1; }
-    .hero-emblem-wrap {
-      width: 96px;
-      height: 96px;
-      margin: 0 auto 22px;
-      border-radius: 26px;
-      background: linear-gradient(155deg, #171B26 0%, #090A0E 100%);
-      border: 1.5px solid var(--royal-gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 12px 36px rgba(216, 177, 92, 0.22);
-    }
-    .badge {
-      display: inline-block;
-      background: var(--royal-gold-soft);
-      color: var(--royal-gold);
-      border: 1px solid var(--royal-gold-border);
-      padding: 6px 18px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 1.2px;
-      margin-bottom: 18px;
-    }
-    h1 {
-      font-size: clamp(2rem, 4.8vw, 3.3rem);
-      font-weight: 900;
-      color: var(--platinum-white);
-      letter-spacing: 1.5px;
-      margin-bottom: 10px;
-    }
-    .hero-slogan {
-      font-size: clamp(1.05rem, 2.4vw, 1.35rem);
-      font-weight: 800;
-      color: var(--royal-gold);
-      letter-spacing: 2px;
-      margin-bottom: 18px;
-    }
-    .hero p {
-      max-width: 720px;
-      margin: 0 auto 32px;
-      color: var(--titanium-silver);
-      font-size: 1.04rem;
-    }
-    .cta-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
-    .btn-primary {
-      background: linear-gradient(135deg, #E5C16C 0%, #B88E38 100%);
-      color: var(--obsidian-black);
-      text-decoration: none;
-      padding: 14px 28px;
-      border-radius: 12px;
-      font-weight: 900;
-      font-size: 0.96rem;
-      box-shadow: 0 8px 24px rgba(216, 177, 92, 0.25);
-    }
-    .btn-secondary {
-      background: var(--obsidian-surface);
-      color: var(--platinum-white);
-      text-decoration: none;
-      padding: 14px 26px;
-      border-radius: 12px;
-      font-weight: 800;
-      font-size: 0.96rem;
-      border: 1px solid var(--royal-gold-border);
-    }
-    .section { padding: 52px 0; border-top: 1px solid rgba(216, 177, 92, 0.12); }
-    .section-kicker {
+    .live-hero .ecosystem-sector-card small {
       display: block;
-      text-align: center;
-      color: var(--royal-gold);
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 2px;
-      margin-bottom: 8px;
+      max-width: 28ch;
+      color: rgba(244,241,232,.82);
+      font-size: clamp(.68rem, .95vw, .8rem);
+      line-height: 1.5;
+      font-weight: 500;
+      letter-spacing: 0;
+      text-shadow: 0 1px 5px rgba(0,0,0,.9);
     }
-    .section-title {
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      font-weight: 900;
-      color: var(--platinum-white);
-      margin-bottom: 12px;
-      text-align: center;
-    }
-    .section-sub {
-      text-align: center;
-      color: var(--titanium-silver);
-      max-width: 720px;
-      margin: 0 auto 36px;
-      font-size: 0.98rem;
-    }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
-    .card {
-      background: var(--obsidian-surface);
-      border: 1px solid var(--royal-gold-border);
-      border-radius: 18px;
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .card-num {
-      font-size: 0.8rem;
-      font-weight: 900;
-      color: var(--royal-gold);
-      letter-spacing: 1.5px;
-      margin-bottom: 8px;
-      display: block;
-    }
-    .card-tag {
-      display: inline-block;
-      width: fit-content;
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 4px 12px;
-      border-radius: 8px;
-      margin-bottom: 14px;
-      letter-spacing: 0.8px;
-    }
-    .tag-live { background: rgba(216, 177, 92, 0.18); color: var(--royal-gold); border: 1px solid var(--royal-gold); }
-    .tag-dev { background: rgba(191, 195, 202, 0.12); color: var(--titanium-silver); border: 1px solid rgba(191, 195, 202, 0.3); }
-    .card h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 10px; color: var(--platinum-white); }
-    .card p { color: var(--titanium-silver); font-size: 0.93rem; margin-bottom: 18px; }
-    .card-link { color: var(--royal-gold); text-decoration: none; font-weight: 800; font-size: 0.9rem; }
-    .pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 24px; }
-    .pillar-box {
-      background: var(--obsidian-elevated);
-      border: 1px solid var(--royal-gold-border);
-      border-radius: 14px;
-      padding: 18px 14px;
-      text-align: center;
-    }
-    .pillar-title { font-size: 0.92rem; font-weight: 900; color: var(--royal-gold); letter-spacing: 1px; margin-bottom: 6px; }
-    .pillar-desc { font-size: 0.82rem; color: var(--titanium-silver); }
-    .token-box {
-      background: linear-gradient(155deg, var(--obsidian-elevated) 0%, var(--obsidian-black) 100%);
-      border: 1px solid var(--royal-gold-border);
-      border-radius: 22px;
-      padding: 30px;
-    }
-    .token-vision {
-      text-align: center;
-      padding: 20px;
-      background: rgba(216, 177, 92, 0.08);
-      border: 1px solid var(--royal-gold-border);
-      border-radius: 14px;
-      margin-bottom: 24px;
-    }
-    .token-vision-title {
-      font-size: 0.85rem;
-      font-weight: 900;
-      color: var(--royal-gold);
-      letter-spacing: 1.4px;
-      margin-bottom: 8px;
-      display: block;
-    }
-    .token-vision-text { font-size: 0.95rem; color: var(--platinum-white); max-width: 760px; margin: 0 auto 12px; }
-    .token-mantra { font-size: 0.88rem; font-weight: 800; color: var(--royal-gold); letter-spacing: 1px; }
-    .supply-banner {
-      text-align: center;
-      padding: 18px;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(191, 195, 202, 0.2);
-      border-radius: 14px;
-      margin-bottom: 22px;
-    }
-    .supply-num { font-size: 1.85rem; font-weight: 900; color: var(--royal-gold); display: block; margin-top: 4px; }
-    .token-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
-    .t-item { background: rgba(255, 255, 255, 0.025); padding: 18px; border-radius: 14px; border: 1px solid rgba(216, 177, 92, 0.16); }
-    .t-pct { font-size: 1.35rem; font-weight: 900; color: var(--royal-gold); }
-    .t-amt { font-size: 0.88rem; color: var(--platinum-white); display: block; margin: 3px 0 6px; font-weight: 700; }
-    .t-label { font-size: 0.88rem; color: var(--titanium-silver); }
-    .ton-note {
-      margin-top: 20px;
-      padding: 14px 18px;
-      border-radius: 12px;
-      background: rgba(30, 78, 140, 0.16);
-      border: 1px solid rgba(30, 78, 140, 0.45);
-      font-size: 0.88rem;
-      color: var(--titanium-silver);
-      text-align: center;
-    }
-    footer {
-      text-align: center;
-      padding: 40px 20px;
-      border-top: 1px solid var(--royal-gold-border);
-      margin-top: 48px;
-      color: var(--titanium-silver);
-      font-size: 0.88rem;
-      background: rgba(9, 10, 14, 0.95);
-    }
-    footer a { color: var(--royal-gold); text-decoration: none; font-weight: 700; }
-  
-    /* Preserve the approved reference artwork while keeping the full site functional. */
-    .reference-hero {
-      padding: 18px 0 34px;
-      margin: 0 auto;
-      max-width: 864px;
-      overflow: visible;
-      border-radius: 0;
-      background: transparent;
-    }
-    .reference-hero::before { content: none !important; display: none !important; }
-    .reference-hero-artwork {
-      display: block;
-      width: 100%;
-      height: auto;
-      margin: 0 auto;
-      object-fit: contain;
-      border: 0;
-    }
-    .reference-hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      padding: 20px 16px 0;
-    }
-    .reference-hero-actions a { text-decoration: none; }
     @media (max-width: 760px) {
-      .reference-hero { padding: 10px 0 26px; }
-      .reference-hero-actions { gap: 10px; }
-      .reference-hero-actions a { width: min(100%, 340px); text-align: center; }
-    }
-
- 
-    /* Compact navigation and real, responsive ecosystem entry points. */
-    .nav-toggle { display:none; border:1px solid var(--royal-gold-border); background:var(--obsidian-surface); border-radius:10px; padding:9px; cursor:pointer; }
-    .nav-toggle span { display:block; width:21px; height:2px; margin:4px 0; background:var(--royal-gold); }
-    .nav-controls { display:flex; align-items:center; justify-content:flex-end; gap:16px; flex:1; min-width:0; }
-    .live-hero { max-width:756px; margin:0 auto; padding:0 0 34px; }
-    .reference-image-wrap { position:relative; width:100%; max-width:756px; margin:0 auto; line-height:0; }
-    .reference-image-wrap > img { display:block; width:100%; height:auto; }
-    .reference-image-hotspot { position:absolute; display:block; z-index:2; border:0; background:transparent; border-radius:8px; }
-    .reference-image-hotspot:focus-visible { outline:3px solid #D8B15C; outline-offset:2px; background:rgba(216,177,92,.08); }
-    .sector-detail { max-width:900px; margin:0 auto; }
-    .sector-detail .card { min-height:190px; }
-    .sector-back { display:inline-block; margin-top:18px; color:var(--royal-gold); text-decoration:none; font-weight:800; }
-    @media (max-width:760px) {
-      header { padding:10px 0; }
-      .nav-bar { display:flex; flex-wrap:wrap; gap:8px 12px; }
-      .brand { flex:1; min-width:0; }
-      .brand-title { font-size:1rem; }
-      .brand-sub { font-size:.58rem; letter-spacing:1px; }
-      .nav-toggle { display:block; order:2; }
-      .nav-controls { display:none; order:3; flex:0 0 100%; width:100%; align-items:stretch; flex-direction:column; gap:10px; padding:8px 0 4px; }
-      .nav-controls.open { display:flex; }
-      .nav-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 10px; width:100%; }
-      .nav-links a { display:block; padding:8px 4px; font-size:.72rem; border-bottom:1px solid rgba(216,177,92,.10); }
-      .lang-select { width:100%; max-width:none; padding:9px 12px; }
-      .live-hero { padding:0 0 24px; }
-      .ecosystem-panel { padding:19px 13px 14px; }
-      .reference-sector-grid { gap:8px; }
-      .reference-sector-button { min-height:78px; gap:8px; padding:8px; }
-      .reference-sector-button svg { width:40px; height:40px; flex-basis:40px; }
-      .reference-sector-copy strong { font-size:.68rem; }
-      .reference-sector-copy small { font-size:.61rem; }
-      .panel-mantra { font-size:.53rem; }
-      .panel-footer { font-size:.46rem; }
-      .reference-hero-actions { gap:10px; }
-      .reference-hero-actions a { width:min(100%,340px); text-align:center; }
-    }
-    @media (max-width:380px) {
-      .reference-sector-grid { grid-template-columns:1fr; }
-      .nav-links { grid-template-columns:1fr 1fr; }
-    }
-
-  
-    /* Sector pages: show one focused destination instead of a long stacked list. */
-    html.orx-js .sector-detail { display: none; }
-    html.orx-js.sector-view .live-hero,
-    html.orx-js.sector-view main > .section:not(.sector-detail) { display: none; }
-    html.orx-js.sector-view .sector-detail.is-active {
-      display: block;
-      min-height: calc(100vh - 100px);
-      padding: clamp(34px, 6vw, 72px) 0;
-      background: linear-gradient(180deg, rgba(9,10,14,.60), rgba(9,10,14,.78));
-      border-radius: 18px;
-    }
-    .sector-detail .card { gap: 18px; padding: clamp(22px, 4vw, 36px); }
-    .sector-detail .detail-copy { color: var(--titanium-silver); font-size: .96rem; }
-    .sector-detail .detail-list { margin: 0 0 4px 1.2rem; color: var(--titanium-silver); }
-    .sector-detail .detail-list li { margin: 7px 0; padding-left: 4px; }
-    .sector-detail .detail-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
-    .sector-detail .detail-note { color:var(--titanium-silver); font-size:.88rem; border-left:2px solid var(--royal-gold); padding:10px 14px; background:rgba(216,177,92,.07); }
-    html[dir="rtl"] .sector-detail .detail-list { margin: 0 1.2rem 4px 0; }
-    html[dir="rtl"] .sector-detail .detail-note { border-left:0; border-right:2px solid var(--royal-gold); }
-
-  
-    /* Six clear, wide entry cards on the homepage. */
-    .ecosystem-home { width:100%; max-width:1080px; margin:0 auto; padding:24px 0 42px; }
-    .ecosystem-home h1 { margin-bottom:4px; }
-    .ecosystem-home .hero-slogan { margin-bottom:28px; }
-    .ecosystem-sector-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-rows:repeat(2,minmax(126px,auto)); gap:22px; width:100%; align-items:stretch; }
-    .ecosystem-sector-card { min-width:0; min-height:126px; }
-    .ecosystem-sector-card strong { display:block; max-width:100%; line-height:1.35; overflow-wrap:anywhere; }
-    .ecosystem-sector-card {
-      min-height:118px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:10px;
-      padding:20px 14px; text-align:center; text-decoration:none; color:var(--platinum-white);
-      background:transparent; border:1px solid rgba(216,177,92,.58); border-radius:14px;
-      box-shadow:none; transition:border-color .2s ease, transform .2s ease, background .2s ease;
-    }
-    .ecosystem-sector-card:hover { border-color:var(--royal-gold); background:rgba(216,177,92,.07); transform:translateY(-2px); }
-    .ecosystem-sector-card span { color:var(--royal-gold); font-size:.86rem; font-weight:900; letter-spacing:2px; }
-    .ecosystem-sector-card strong { font-size:clamp(.94rem,1.5vw,1.12rem); letter-spacing:.5px; }
-    .sector-detail { max-width:1080px; width:100%; margin-left:auto; margin-right:auto; }
-
-    .sector-back-top {
-      display:inline-flex; align-items:center; justify-content:center; min-height:42px;
-      margin:0 0 22px auto; padding:9px 16px; float:right;
-      color:var(--royal-gold); text-decoration:none; font-weight:700;
-      border:1px solid rgba(216,177,92,.7); border-radius:999px;
-      background:transparent; transition:background .2s ease,border-color .2s ease;
-    }
-    .sector-back-top:hover { background:rgba(216,177,92,.08); border-color:var(--royal-gold); }
-    .sector-detail::after { content:""; display:block; clear:both; }
-
-    .sector-profile-image { display:block; width:100%; max-width:680px; height:auto; object-fit:contain; margin:0 auto 30px; }
-    .sector-detail .card { width:100%; }
-    @media (max-width:900px) { .ecosystem-sector-grid { grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-rows:repeat(2,minmax(104px,auto)); gap:12px; } }
-    @media (max-width:560px) {
-      .ecosystem-home { padding:12px 0 26px; }
-      .ecosystem-sector-grid { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:repeat(3,minmax(94px,auto)); gap:10px; }
-      .ecosystem-sector-card { min-height:94px; padding:14px 8px; }
-      .sector-profile-image { margin-bottom:22px; }
-    }
-
-  
-    /* Refined ORX sector navigation and language dialog */
-    .ecosystem-home { max-width:1100px; margin:0 auto; padding:46px 24px 58px; }
-    .ecosystem-home h1 { margin-bottom:8px; text-shadow:0 4px 24px rgba(0,0,0,.7); }
-    .ecosystem-home .hero-slogan { margin:0 auto 34px; letter-spacing:clamp(1px,.28vw,3px); }
-    .ecosystem-sector-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; width:100%; align-items:stretch; }
-    .ecosystem-sector-card {
-      position:relative; isolation:isolate; min-width:0; min-height:142px; padding:25px 20px;
-      display:flex; flex-direction:column; justify-content:center; align-items:center; gap:13px;
-      text-align:center; text-decoration:none; color:var(--platinum-white);
-      background:rgba(9,10,14,.18); border:1px solid rgba(216,177,92,.62); border-radius:10px;
-      box-shadow:inset 0 0 0 1px rgba(255,255,255,.025); backdrop-filter:blur(1px);
-      transition:background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease;
-    }
-    .ecosystem-sector-card::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(135deg,rgba(216,177,92,.10),transparent 52%); opacity:0; transition:opacity .22s ease; }
-    .ecosystem-sector-card:hover { transform:translateY(-3px); background:rgba(9,10,14,.28); border-color:var(--royal-gold); box-shadow:0 12px 28px rgba(0,0,0,.2); }
-    .ecosystem-sector-card:hover::before { opacity:1; }
-    .ecosystem-sector-card span { color:var(--royal-gold); font-size:.78rem; font-weight:900; letter-spacing:2.4px; }
-    .ecosystem-sector-card strong { display:block; max-width:100%; font-size:clamp(.88rem,1.35vw,1.08rem); line-height:1.35; letter-spacing:.5px; overflow-wrap:anywhere; }
-    .sector-detail { max-width:1000px; width:100%; margin:0 auto; padding:34px clamp(16px,3vw,42px) 58px; border-top:0; }
-    .sector-detail[hidden] { display:none !important; }
-    .sector-detail .sector-profile-image { display:block; width:min(100%,520px); max-height:520px; object-fit:contain; margin:0 auto 30px; border-radius:4px; }
-    .sector-detail .section-kicker { margin-top:4px; }
-    .sector-detail .section-title { max-width:850px; margin:0 auto 24px; line-height:1.25; }
-    .sector-detail .card { display:block; min-height:0; padding:clamp(22px,3vw,38px); background:rgba(12,14,20,.72); border:1px solid rgba(216,177,92,.42); border-radius:12px; box-shadow:0 18px 48px rgba(0,0,0,.22); backdrop-filter:blur(4px); }
-    .sector-detail .detail-copy { max-width:850px; font-size:1.05rem; line-height:1.85; }
-    .sector-detail .detail-list { margin:22px 0; padding-inline-start:24px; }
-    .sector-detail .detail-list li { padding:8px 0; color:var(--platinum-white); border-bottom:1px solid rgba(191,195,202,.12); }
-    .sector-detail .detail-note { margin-top:24px; padding:15px 18px; border-inline-start:2px solid var(--royal-gold); background:rgba(216,177,92,.055); }
-    .sector-back-top { float:right; margin:0 0 24px 20px; min-height:42px; display:inline-flex; align-items:center; padding:9px 16px; border:1px solid rgba(216,177,92,.62); border-radius:4px; background:rgba(9,10,14,.22); color:var(--royal-gold); font-size:.88rem; font-weight:800; text-decoration:none; }
-    [dir="rtl"] .sector-back-top { float:left; margin:0 20px 24px 0; }
-    .sector-detail::after { content:""; display:block; clear:both; }
-    .language-open { border:1px solid rgba(216,177,92,.72); border-radius:5px; padding:10px 16px; color:var(--royal-gold); background:transparent; font:inherit; font-size:.82rem; font-weight:800; cursor:pointer; letter-spacing:.4px; }
-    .language-open:hover,.language-close:hover { background:rgba(216,177,92,.10); }
-    .language-dialog[hidden] { display:none !important; }
-    .language-dialog { position:fixed; inset:0; z-index:1000; display:grid; place-items:center; padding:20px; }
-    .language-dialog-backdrop { position:absolute; inset:0; background:rgba(3,5,9,.78); backdrop-filter:blur(7px); }
-    .language-dialog-panel { position:relative; z-index:1; width:min(100%,680px); max-height:min(86vh,760px); overflow:auto; padding:clamp(20px,4vw,34px); background:#10131b; border:1px solid rgba(216,177,92,.55); border-radius:14px; box-shadow:0 28px 90px rgba(0,0,0,.6); }
-    .language-dialog-heading { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-bottom:24px; }
-    .language-dialog-heading h2 { color:var(--platinum-white); font-size:clamp(1.2rem,3vw,1.55rem); }
-    .language-close { flex-shrink:0; border:1px solid rgba(216,177,92,.55); border-radius:5px; padding:9px 14px; background:transparent; color:var(--royal-gold); font:inherit; font-weight:800; cursor:pointer; }
-    .language-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
-    .language-options button { min-height:48px; padding:10px 12px; color:var(--titanium-silver); background:rgba(255,255,255,.025); border:1px solid rgba(191,195,202,.16); border-radius:5px; font:inherit; font-weight:700; cursor:pointer; }
-    .language-options button:hover,.language-options button.selected { color:var(--royal-gold); border-color:var(--royal-gold); background:rgba(216,177,92,.075); }
-    body.language-dialog-open { overflow:hidden; }
-    @media(max-width:900px) { .ecosystem-sector-grid { gap:13px; } .ecosystem-sector-card { min-height:124px; padding:18px 12px; } }
-    @media(max-width:760px) {
-      .ecosystem-home { padding:32px 12px 40px; }
-      .ecosystem-sector-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; }
-      .ecosystem-sector-card { min-height:112px; padding:15px 9px; }
-      .sector-detail { padding:24px 8px 42px; }
-      .sector-detail .sector-profile-image { width:min(100%,420px); max-height:420px; }
-      .language-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
-    }
-    @media(max-width:390px) { .ecosystem-sector-grid { grid-template-columns:1fr; } }
-
-  
-    /* Final homepage layout: six cards in three columns and two rows on all screens. */
-    .live-hero .ecosystem-home {
-      width:min(100% - 36px,1120px) !important;
-      max-width:1120px !important;
-      margin:0 auto !important;
-      padding:clamp(64px,9vh,112px) 0 58px !important;
-    }
-    .live-hero .ecosystem-home h1 { margin:0 0 10px !important; }
-    .live-hero .ecosystem-home .hero-slogan { margin:0 auto 18px !important; }
-    .live-hero .home-intro {
-      max-width:790px; margin:0 auto clamp(42px,6vh,70px) !important;
-      color:var(--platinum-white); font-size:clamp(.96rem,1.5vw,1.12rem);
-      line-height:1.85; text-align:center; text-wrap:balance;
-    }
-    .live-hero .ecosystem-sector-grid {
-      display:grid !important;
-      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-      grid-template-rows:repeat(2,minmax(118px,auto)) !important;
-      grid-auto-flow:row !important;
-      gap:clamp(12px,2vw,22px) !important;
-      width:100% !important; align-items:stretch !important;
-    }
-    .live-hero .ecosystem-sector-card {
-      display:flex !important; min-width:0 !important; min-height:118px !important;
-      width:auto !important; margin:0 !important; padding:18px 12px !important;
-      flex-direction:column !important; justify-content:center !important;
-      align-items:center !important; text-align:center !important;
-    }
-    .live-hero .ecosystem-sector-card strong {
-      display:block !important; font-size:clamp(.72rem,1.25vw,1rem) !important;
-      line-height:1.35 !important; overflow-wrap:anywhere !important;
-    }
-    @media(max-width:560px) {
-      .live-hero .ecosystem-home { width:calc(100% - 28px) !important; padding-top:58px !important; }
-      .live-hero .ecosystem-sector-grid {
-        grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-        grid-template-rows:repeat(2,minmax(104px,auto)) !important;
-        gap:8px !important;
-      }
-      .live-hero .ecosystem-sector-card { min-height:104px !important; padding:12px 5px !important; }
-      .live-hero .ecosystem-sector-card span { font-size:.7rem !important; letter-spacing:1px !important; }
-      .live-hero .ecosystem-sector-card strong { font-size:clamp(.62rem,2.4vw,.78rem) !important; letter-spacing:0 !important; }
-    }
-    /* User-approved homepage layout: exactly three columns and two rows on all screens. */
-    .live-hero .ecosystem-sector-grid {
-      display:grid !important;
-      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-      grid-template-rows:repeat(2,minmax(104px,auto)) !important;
-      gap:clamp(7px,1.6vw,18px) !important;
-      width:100% !important;
-    }
-    .live-hero .ecosystem-sector-card { min-width:0 !important; }
-
-    /* Royal gold finish and strict 3-by-2 homepage grid. */
-    .live-hero .ecosystem-sector-grid {
-      display:grid !important;
-      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-      grid-template-rows:repeat(2,minmax(112px,auto)) !important;
-      grid-auto-flow:row !important;
-      gap:clamp(8px,1.5vw,18px) !important;
-      align-items:stretch !important;
-    }
-    .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(1) { grid-column:1 !important; grid-row:1 !important; }
-    .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(2) { grid-column:2 !important; grid-row:1 !important; }
-    .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(3) { grid-column:3 !important; grid-row:1 !important; }
-    .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(4) { grid-column:1 !important; grid-row:2 !important; }
-    .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(5) { grid-column:2 !important; grid-row:2 !important; }
-    .live-hero .ecosystem-sector-grid > .ecosystem-sector-card:nth-child(6) { grid-column:3 !important; grid-row:2 !important; }
-    .live-hero .ecosystem-sector-card {
-      position:relative !important; overflow:hidden !important;
-      min-width:0 !important; min-height:112px !important;
-      background:rgba(9,10,14,.10) !important;
-      border:1px solid rgba(216,177,92,.88) !important;
-      border-radius:9px !important;
-      box-shadow:inset 0 0 0 1px rgba(244,241,232,.12), inset 0 0 22px rgba(216,177,92,.055), 0 5px 18px rgba(0,0,0,.16) !important;
-      backdrop-filter:blur(0px) !important;
-    }
-    .live-hero .ecosystem-sector-card::after {
-      content:"" !important; position:absolute !important; inset:5px !important;
-      border:1px solid rgba(216,177,92,.28) !important; border-radius:5px !important;
-      pointer-events:none !important;
-    }
-    .live-hero .ecosystem-sector-card:hover {
-      background:rgba(216,177,92,.10) !important;
-      border-color:#D8B15C !important;
-      box-shadow:inset 0 0 0 1px rgba(244,241,232,.2), 0 0 20px rgba(216,177,92,.18) !important;
-    }
-    .sector-detail {
-      position:relative !important;
-      border:1px solid rgba(216,177,92,.62) !important;
-      border-radius:12px !important;
-      background:rgba(9,10,14,.10) !important;
-      box-shadow:inset 0 0 0 1px rgba(244,241,232,.08), 0 14px 42px rgba(0,0,0,.14) !important;
-      margin-bottom:28px !important;
-    }
-    .sector-detail .card {
-      background:rgba(9,10,14,.34) !important;
-      border:1px solid rgba(216,177,92,.72) !important;
-      box-shadow:inset 0 0 0 1px rgba(244,241,232,.07), 0 12px 32px rgba(0,0,0,.18) !important;
-      backdrop-filter:blur(1px) !important;
-    }
-    .sector-detail .sector-back-top {
-      border:1px solid rgba(216,177,92,.9) !important;
-      box-shadow:inset 0 0 0 1px rgba(244,241,232,.10) !important;
-    }
-    @media(max-width:560px) {
-      .live-hero .ecosystem-sector-grid { grid-template-columns:repeat(3,minmax(0,1fr)) !important; grid-template-rows:repeat(2,minmax(92px,auto)) !important; gap:7px !important; }
-      .live-hero .ecosystem-sector-card { min-height:92px !important; padding:10px 3px !important; }
-      .live-hero .ecosystem-sector-card::after { inset:3px !important; }
-    }
-
-    /* ORX royal engraved navigation: two columns, three paired rows. */
-    .ecosystem-home { padding-top:clamp(72px,9vh,112px) !important; }
-    .ecosystem-home .hero-slogan { margin-bottom:clamp(42px,6vh,68px) !important; }
-    .ecosystem-sector-grid {
-      grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-      grid-template-rows:repeat(3,minmax(126px,auto)) !important;
-      grid-auto-flow:row !important;
-      gap:clamp(14px,2.2vw,24px) !important;
-      max-width:900px;
-      margin:0 auto;
-    }
-    .ecosystem-sector-card {
-      min-height:clamp(126px,15vw,164px) !important;
-      position:relative !important;
-      overflow:hidden;
-      border:1px solid rgba(216,177,92,.92) !important;
-      border-radius:7px !important;
-      background:
-        linear-gradient(135deg,rgba(216,177,92,.12),transparent 30%,rgba(9,10,14,.18) 72%,rgba(216,177,92,.08)),
-        rgba(9,10,14,.24) !important;
-      box-shadow:
-        inset 0 0 0 2px rgba(9,10,14,.82),
-        inset 0 0 0 4px rgba(216,177,92,.24),
-        inset 0 12px 22px rgba(255,230,170,.045),
-        0 8px 24px rgba(0,0,0,.32) !important;
-      backdrop-filter:blur(1px);
-    }
-    .ecosystem-sector-card::before {
-      content:""; position:absolute; inset:8px; z-index:0; pointer-events:none;
-      border:1px solid rgba(216,177,92,.48);
-      box-shadow:inset 0 0 0 1px rgba(255,245,210,.08);
-      background:
-        linear-gradient(90deg,rgba(216,177,92,.65),rgba(216,177,92,0)) left top/34px 1px no-repeat,
-        linear-gradient(180deg,rgba(216,177,92,.65),rgba(216,177,92,0)) left top/1px 34px no-repeat,
-        linear-gradient(270deg,rgba(216,177,92,.65),rgba(216,177,92,0)) right bottom/34px 1px no-repeat,
-        linear-gradient(0deg,rgba(216,177,92,.65),rgba(216,177,92,0)) right bottom/1px 34px no-repeat;
-    }
-    .ecosystem-sector-card::after {
-      content:"✧"; position:absolute; top:10px; right:16px; z-index:1;
-      color:rgba(216,177,92,.9); font-size:17px; line-height:1;
-      text-shadow:0 1px 5px rgba(216,177,92,.35);
-      pointer-events:none;
-    }
-    .ecosystem-sector-card > * { position:relative; z-index:2; }
-    .ecosystem-sector-card span { font-size:.82rem !important; letter-spacing:3px !important; }
-    .ecosystem-sector-card strong { text-shadow:0 2px 8px rgba(0,0,0,.8); }
-    .ecosystem-sector-card:hover {
-      border-color:#F4D88B !important;
-      background-color:rgba(9,10,14,.36) !important;
-      box-shadow:
-        inset 0 0 0 2px rgba(9,10,14,.8),
-        inset 0 0 0 4px rgba(216,177,92,.42),
-        0 12px 30px rgba(0,0,0,.42),
-        0 0 20px rgba(216,177,92,.12) !important;
-    }
-    @media (max-width:560px) {
-      .ecosystem-home { padding:56px 14px 36px !important; }
-      .ecosystem-home .hero-slogan { margin-bottom:38px !important; }
-      .ecosystem-sector-grid {
-        grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-        grid-template-rows:repeat(3,minmax(104px,auto)) !important;
-        gap:10px !important;
-      }
-      .ecosystem-sector-card { min-height:104px !important; padding:16px 9px !important; }
-      .ecosystem-sector-card::after { top:7px; right:10px; font-size:13px; }
-    }
-
-    /* ORX GENERATION — final home layout: two columns, three rows. */
-    .live-hero .ecosystem-home {
-      padding: clamp(76px, 10vh, 124px) 24px 64px !important;
-    }
-    .live-hero .ecosystem-home .hero-slogan {
-      margin-bottom: 18px !important;
-    }
-    .live-hero .ecosystem-home .home-intro {
-      max-width: 760px;
-      margin: 0 auto;
-      line-height: 1.8;
-      text-shadow: 0 2px 12px rgba(0,0,0,.82);
-    }
-    .live-hero .ecosystem-sector-grid {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      grid-template-rows: repeat(3, minmax(148px, auto)) !important;
-      grid-auto-flow: row !important;
-      gap: clamp(16px, 2.4vw, 26px) !important;
-      width: min(100%, 880px) !important;
-      margin: clamp(54px, 7vh, 88px) auto 0 !important;
-      align-items: stretch !important;
-    }
-    .live-hero .ecosystem-sector-card {
-      isolation: isolate;
-      position: relative !important;
-      min-width: 0;
-      min-height: 148px !important;
-      padding: 28px 20px !important;
-      overflow: hidden;
-      border: 1px solid rgba(216,177,92,.96) !important;
-      border-radius: 5px !important;
-      color: #F4F1E8 !important;
-      background:
-        linear-gradient(135deg, rgba(216,177,92,.13), transparent 28%, rgba(9,10,14,.12) 54%, rgba(216,177,92,.09)),
-        rgba(9,10,14,.16) !important;
-      box-shadow:
-        inset 0 0 0 2px rgba(9,10,14,.88),
-        inset 0 0 0 4px rgba(216,177,92,.27),
-        inset 0 14px 28px rgba(255,235,185,.055),
-        0 10px 28px rgba(0,0,0,.34),
-        0 0 0 1px rgba(216,177,92,.12) !important;
-      backdrop-filter: blur(1px);
-      transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
-    }
-    .live-hero .ecosystem-sector-card::before {
-      content: "";
-      position: absolute;
-      inset: 9px;
-      z-index: 0;
-      pointer-events: none;
-      border: 1px solid rgba(216,177,92,.52);
-      background:
-        linear-gradient(#D8B15C,#D8B15C) left 0 top 0/34px 2px no-repeat,
-        linear-gradient(#D8B15C,#D8B15C) left 0 top 0/2px 34px no-repeat,
-        linear-gradient(#D8B15C,#D8B15C) right 0 bottom 0/34px 2px no-repeat,
-        linear-gradient(#D8B15C,#D8B15C) right 0 bottom 0/2px 34px no-repeat,
-        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) right 0 top 0/34px 2px no-repeat,
-        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) right 0 top 0/2px 34px no-repeat,
-        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) left 0 bottom 0/34px 2px no-repeat,
-        linear-gradient(rgba(216,177,92,.55),rgba(216,177,92,.55)) left 0 bottom 0/2px 34px no-repeat;
-      box-shadow: inset 0 0 0 1px rgba(244,241,232,.055);
-    }
-    .live-hero .ecosystem-sector-card::after {
-      content: "✦";
-      position: absolute;
-      top: 13px;
-      right: 17px;
-      z-index: 2;
-      color: #D8B15C;
-      font-size: 15px;
-      text-shadow: 0 0 9px rgba(216,177,92,.55);
-      pointer-events: none;
-    }
-    .live-hero .ecosystem-sector-card > * {
-      position: relative;
-      z-index: 1;
-    }
-    .live-hero .ecosystem-sector-card span {
-      color: #D8B15C !important;
-      font-size: .86rem !important;
-      font-weight: 900 !important;
-      letter-spacing: 3px !important;
-      text-shadow: 0 1px 8px rgba(216,177,92,.3);
-    }
-    .live-hero .ecosystem-sector-card strong {
-      color: #F4F1E8 !important;
-      line-height: 1.4;
-      text-shadow: 0 2px 10px rgba(0,0,0,.9), 0 0 12px rgba(216,177,92,.12);
-    }
-    .live-hero .ecosystem-sector-card:hover {
-      transform: translateY(-3px);
-      border-color: #F4D88B !important;
-      box-shadow:
-        inset 0 0 0 2px rgba(9,10,14,.88),
-        inset 0 0 0 4px rgba(216,177,92,.45),
-        0 14px 34px rgba(0,0,0,.42),
-        0 0 24px rgba(216,177,92,.18) !important;
-    }
-    @media (max-width: 560px) {
-      .live-hero .ecosystem-home {
-        padding: 62px 14px 42px !important;
-      }
-      .live-hero .ecosystem-home .home-intro {
-        font-size: .92rem;
-      }
+      .live-hero .ecosystem-home { padding: 58px 0 46px !important; }
       .live-hero .ecosystem-sector-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        grid-template-rows: repeat(3, minmax(116px, auto)) !important;
-        gap: 11px !important;
+        grid-template-rows: repeat(3, minmax(136px, auto)) !important;
+        gap: 12px !important;
         margin-top: 48px !important;
       }
-      .live-hero .ecosystem-sector-card {
-        min-height: 116px !important;
-        padding: 22px 10px !important;
-      }
-      .live-hero .ecosystem-sector-card::before { inset: 6px; }
-      .live-hero .ecosystem-sector-card::after { top: 9px; right: 11px; }
-      .live-hero .ecosystem-sector-card span { font-size: .72rem !important; letter-spacing: 2px !important; }
+      .live-hero .ecosystem-sector-card { min-height: 136px !important; padding: 18px 10px !important; }
       .live-hero .ecosystem-sector-card strong { font-size: .82rem !important; }
+      .live-hero .ecosystem-sector-card small { font-size: .68rem !important; }
+    }
+    @media (max-width: 390px) {
+      .live-hero .ecosystem-home { width: min(100% - 24px, 1120px) !important; }
+      .live-hero .ecosystem-sector-grid { gap: 9px !important; }
+      .live-hero .ecosystem-sector-card { padding: 16px 7px !important; }
+      .live-hero .ecosystem-sector-card strong { font-size: .75rem !important; }
+      .live-hero .ecosystem-sector-card small { font-size: .62rem !important; }
     }
 
 </style>
@@ -1638,12 +823,12 @@
         <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
         <p class="home-intro" data-i18n="homeIntro">ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.</p>
         <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
-          <a class="ecosystem-sector-card" href="#sector-apps"><span>01</span><strong data-i18n="sectorAppsLabel">ORX APPS</strong></a>
-          <a class="ecosystem-sector-card" href="#sector-games"><span>02</span><strong data-i18n="sectorGamesLabel">ORX GAMES</strong></a>
-          <a class="ecosystem-sector-card" href="#sector-token"><span>03</span><strong data-i18n="sectorTokenLabel">ORX TOKEN</strong></a>
-          <a class="ecosystem-sector-card" href="#sector-tech"><span>04</span><strong data-i18n="sectorTechLabel">ORX TECHNOLOGY &amp; AI</strong></a>
-          <a class="ecosystem-sector-card" href="#sector-academy"><span>05</span><strong data-i18n="sectorAcademyLabel">ORX ACADEMY</strong></a>
-          <a class="ecosystem-sector-card" href="#sector-projects"><span>06</span><strong data-i18n="sectorProjectsLabel">ORX PROJECTS</strong></a>
+          <a class="ecosystem-sector-card" href="#sector-apps"><span>01</span><strong data-i18n="sectorAppsLabel">ORX APPS</strong><small data-i18n="sectorAppsDesc">Telegram mining bot first; more ORX apps planned.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-games"><span>02</span><strong data-i18n="sectorGamesLabel">ORX GAMES</strong><small data-i18n="sectorGamesDesc">ORX: ETERNAL DOMINION — strategy game in development.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-token"><span>03</span><strong data-i18n="sectorTokenLabel">ORX TOKEN</strong><small data-i18n="sectorTokenDesc">Fixed 99M maximum supply and defined token allocations.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-tech"><span>04</span><strong data-i18n="sectorTechLabel">ORX TECHNOLOGY &amp; AI</strong><small data-i18n="sectorTechDesc">Software systems, AI research, automation and security.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-academy"><span>05</span><strong data-i18n="sectorAcademyLabel">ORX ACADEMY</strong><small data-i18n="sectorAcademyDesc">Digital skills, practical guides and learning resources.</small></a>
+          <a class="ecosystem-sector-card" href="#sector-projects"><span>06</span><strong data-i18n="sectorProjectsLabel">ORX PROJECTS</strong><small data-i18n="sectorProjectsDesc">Independent initiatives and future ORX ventures.</small></a>
         </div>
       </div>
     </section>
@@ -1656,7 +841,7 @@
       <div class="card">
         
         <p class="detail-copy"><span data-i18n="tokenIntro">ORX Token is planned as the core digital asset supporting utility and participation across suitable ORX products and services.</span></p>
-        <ul class="detail-list"><li data-i18n="tokenPoint1">Fixed maximum supply: <strong>99,000,000 ORX</strong>.</li><li data-i18n="tokenPoint2">Community Mining allocation: 70% of the maximum supply.</li><li data-i18n="tokenPoint4">Liquidity &amp; Markets: 15% — 14,850,000 ORX.</li><li data-i18n="tokenPoint5">Development &amp; Security: 10% — 9,900,000 ORX.</li><li data-i18n="tokenPoint6">Marketing &amp; Partnerships: 5% — 4,950,000 ORX.</li><li data-i18n="tokenPoint3">Designed for future use across eligible ecosystem applications, games and services.</li><li data-i18n="tokenPoint7">The maximum supply is fixed at 99,000,000 ORX, with no future minting planned or permitted by the token design.</li></ul>
+        <ul class="detail-list"><li data-i18n="tokenPoint1">Fixed maximum supply: 99,000,000 ORX.</li><li data-i18n="tokenPoint2">Community Mining: 70% — 69,300,000 ORX.</li><li data-i18n="tokenPoint4">Liquidity &amp; Markets: 15% — 14,850,000 ORX.</li><li data-i18n="tokenPoint5">Development &amp; Security: 10% — 9,900,000 ORX.</li><li data-i18n="tokenPoint6">Marketing &amp; Partnerships: 5% — 4,950,000 ORX.</li><li data-i18n="tokenPoint3">Designed for future use across eligible ecosystem applications, games and services.</li><li data-i18n="tokenPoint7">The token design has a fixed 99,000,000 ORX maximum and does not include a future minting mechanism.</li></ul>
         <p class="detail-note"><span data-i18n="tokenNote">The token’s role is utility within the ecosystem; this page does not promise a market price, return or listing.</span></p>
         
       </div>
@@ -1667,7 +852,7 @@
       <span class="section-kicker">02 · ORX GAMES</span><h2 class="section-title" data-i18n="gameTitle">ORX: ETERNAL DOMINION</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span>
         <p class="detail-copy" data-i18n="gameIntro"><strong>ORX: ETERNAL DOMINION</strong> is the flagship strategy game project in the ORX Games sector.</p>
-        <ul class="detail-list"><li data-i18n="gamePoint1">Build and develop an empire, manage resources and progress through strategic systems.</li><li data-i18n="gamePoint2">Heroes, equipment, alliances and large-scale strategic gameplay are part of the project direction.</li><li data-i18n="gamePoint4">Hero equipment is designed around eight equipment slots, supporting collection and strategic development.</li><li data-i18n="gamePoint5">Alliance Credits are a separate in-game currency reserved for alliance systems and the alliance store.</li><li data-i18n="gamePoint3">The game is being developed as an independent project with its own technical infrastructure.</li></ul>
+        <ul class="detail-list"><li data-i18n="gamePoint1">Build and develop an empire, manage resources and progress through strategic systems.</li><li data-i18n="gamePoint2">Heroes, equipment, alliances and large-scale strategic gameplay are part of the project direction.</li><li data-i18n="gamePoint4">The hero equipment system has eight equipment slots.</li><li data-i18n="gamePoint5">Alliance Credits are a separate in-game currency used only for alliance systems and the alliance store.</li><li data-i18n="gamePoint3">The game is being developed as an independent project with its own technical infrastructure.</li></ul>
         <p class="detail-note"><span data-i18n="gameNote">Development is ongoing. There is no confirmed public playable release link yet.</span></p></div>
     </section>
     <section class="section sector-detail" id="sector-apps">
@@ -3827,7 +3012,7 @@
       });
     });
 
-    const sectorTranslations = {"en":{"sectorTokenLabel":"ORX TOKEN","sectorGamesLabel":"ORX GAMES","sectorAppsLabel":"ORX APPS","sectorTechLabel":"ORX TECHNOLOGY & AI","sectorAcademyLabel":"ORX ACADEMY","sectorProjectsLabel":"ORX PROJECTS","backHome":"← Back to Home","openMiningBot":"Open the ORX Telegram mining bot →","tokenIntro":"ORX Token is the core digital asset designed to support utility and participation across eligible ORX products and services.","tokenPoint1":"Fixed maximum supply: 99,000,000 ORX.","tokenPoint2":"Community Mining allocation: 70% of the maximum supply.","tokenPoint3":"Intended for use across eligible ecosystem applications, games and services.","tokenNote":"ORX is designed for ecosystem utility. No market price, return or exchange listing is promised.","gameIntro":"ORX: ETERNAL DOMINION is the flagship strategy game in the ORX Games sector.","gamePoint1":"Build and develop an empire, manage resources and advance through strategic systems.","gamePoint2":"The project includes heroes, equipment, alliances and large-scale strategic gameplay.","gamePoint3":"The game is being developed independently with its own technical infrastructure.","gameNote":"Development is ongoing. No public playable release is available yet.","appsIntro":"ORX Apps brings together practical digital products designed to solve everyday needs and make the ecosystem easier to access.","appsPoint1":"The ORX Telegram mining bot is the first listed application; more ORX apps can be introduced over time.","appsPoint2":"Consistent experiences across mobile and desktop.","appsPoint3":"Connections to ORX services where they create genuine value.","appsNote":"Applications will be presented here when their release status is confirmed.","techIntro":"ORX Technology & AI explores the technical foundations that may support future ORX products.","techPoint1":"Software engineering and modular system architecture.","techPoint2":"Responsible automation and applied artificial intelligence.","techPoint3":"Security, reliability and maintainability as core principles.","techNote":"These are development directions, not claims that every capability is already deployed.","academyIntro":"ORX Academy aims to make practical knowledge and digital skills more accessible.","academyPoint1":"Learning paths in technology and digital creation.","academyPoint2":"Guides, explainers and project-based learning resources.","academyPoint3":"Community knowledge sharing as educational content becomes available.","academyNote":"Courses and learning materials will be announced when ready.","projectsIntro":"ORX Projects is the portfolio for new ventures and independent initiatives under the ORX GENERATION identity.","projectsPoint1":"Present project goals, progress and verified release information.","projectsPoint2":"Enable collaboration with builders and strategic partners.","projectsPoint3":"Keep each project's scope and technical systems clearly defined.","projectsNote":"This website is the central information gateway for ORX sectors, project updates and confirmed access links.","languageOpen":"Language","languageTitle":"Choose your language","languageClose":"Close","tokenPoint4":"Liquidity & Markets: 15% — 14,850,000 ORX.","tokenPoint5":"Development & Security: 10% — 9,900,000 ORX.","tokenPoint6":"Marketing & Partnerships: 5% — 4,950,000 ORX.","tokenPoint7":"The maximum supply is fixed at 99,000,000 ORX, with no future minting planned or permitted by the token design.","gamePoint4":"Hero equipment is designed around eight equipment slots, supporting collection and strategic development.","gamePoint5":"Alliance Credits are a separate in-game currency reserved for alliance systems and the alliance store."},"ar":{"sectorTokenLabel":"عملة ORX","sectorGamesLabel":"ألعاب ORX","sectorAppsLabel":"تطبيقات ORX","sectorTechLabel":"تقنية ORX والذكاء الاصطناعي","sectorAcademyLabel":"أكاديمية ORX","sectorProjectsLabel":"مشاريع ORX","backHome":"العودة إلى الصفحة الرئيسية ←","openMiningBot":"افتح بوت تعدين ORX على تيليجرام ←","tokenIntro":"عملة ORX هي الأصل الرقمي الأساسي المصمم لدعم الاستخدام والمشاركة في منتجات ORX وخدماتها المؤهلة.","tokenPoint1":"الحد الأقصى الثابت للمعروض: 99,000,000 ORX.","tokenPoint2":"تخصيص تعدين المجتمع: 70% من إجمالي المعروض الأقصى.","tokenPoint3":"مخصصة للاستخدام في تطبيقات المنظومة وألعابها وخدماتها المؤهلة.","tokenNote":"صُممت ORX لتوفير منفعة داخل المنظومة. لا يوجد وعد بسعر سوقي أو عائد أو إدراج في منصة تداول.","gameIntro":"ORX: ETERNAL DOMINION هي اللعبة الاستراتيجية الرئيسية ضمن قطاع ORX GAMES.","gamePoint1":"بناء إمبراطورية وتطويرها وإدارة الموارد والتقدم عبر أنظمة استراتيجية.","gamePoint2":"يتضمن توجه المشروع الأبطال والمعدات والتحالفات وتجربة لعب استراتيجية واسعة.","gamePoint3":"يجري تطوير اللعبة كمشروع مستقل ببنية تقنية خاصة به.","gameNote":"التطوير مستمر، ولا تتوفر حتى الآن نسخة عامة قابلة للعب.","appsIntro":"يجمع قطاع ORX APPS منتجات رقمية عملية تهدف إلى تلبية الاحتياجات اليومية وتسهيل الوصول إلى المنظومة.","appsPoint1":"بوت تعدين ORX على تيليجرام هو أول تطبيق معروض، ويمكن إضافة تطبيقات ORX أخرى مستقبلاً.","appsPoint2":"تجربة استخدام متناسقة على الهاتف والحاسوب.","appsPoint3":"ربط بخدمات ORX عندما يحقق ذلك قيمة فعلية.","appsNote":"ستُعرض التطبيقات هنا عند تأكيد جاهزية إصداراتها.","techIntro":"يستكشف قطاع ORX TECHNOLOGY & AI الأسس التقنية التي قد تدعم منتجات ORX المستقبلية.","techPoint1":"هندسة البرمجيات وبنية الأنظمة المعيارية.","techPoint2":"الأتمتة المسؤولة وتطبيقات الذكاء الاصطناعي.","techPoint3":"الأمن والموثوقية وقابلية الصيانة كمبادئ أساسية.","techNote":"هذه توجهات تطويرية وليست ادعاءً بأن جميع القدرات منشورة حالياً.","academyIntro":"تهدف ORX ACADEMY إلى جعل المعرفة العملية والمهارات الرقمية أكثر إتاحة.","academyPoint1":"مسارات تعلم في التكنولوجيا والإبداع الرقمي.","academyPoint2":"أدلة وشروحات وموارد تعليمية قائمة على المشاريع.","academyPoint3":"تبادل المعرفة داخل المجتمع مع توفر المحتوى التعليمي.","academyNote":"سيُعلن عن الدورات والمواد التعليمية عند جاهزيتها.","projectsIntro":"يمثل ORX PROJECTS محفظة المبادرات الجديدة والمشاريع المستقلة ضمن هوية ORX GENERATION.","projectsPoint1":"عرض أهداف المشاريع وتقدمها ومعلومات إصداراتها المؤكدة.","projectsPoint2":"إتاحة التعاون مع المطورين والشركاء الاستراتيجيين.","projectsPoint3":"تحديد نطاق كل مشروع وأنظمته التقنية بوضوح.","projectsNote":"هذا الموقع هو البوابة المركزية لمعلومات قطاعات ORX وتحديثات المشاريع وروابط الوصول المؤكدة.","languageOpen":"اللغة","languageTitle":"اختر لغتك","languageClose":"إغلاق","tokenPoint4":"السيولة والأسواق: 15% — 14,850,000 ORX.","tokenPoint5":"التطوير والأمن: 10% — 9,900,000 ORX.","tokenPoint6":"التسويق والشراكات: 5% — 4,950,000 ORX.","tokenPoint7":"الحد الأقصى ثابت عند 99,000,000 ORX، ولا يتضمن تصميم العملة إصدار وحدات إضافية مستقبلاً.","gamePoint4":"يعتمد تجهيز البطل على ثماني خانات للمعدات، لدعم الجمع والتطوير الاستراتيجي.","gamePoint5":"اعتمادات التحالف عملة مستقلة داخل اللعبة، مخصصة لأنظمة التحالف ومتجره فقط."},"ru":{"sectorTokenLabel":"ТОКЕН ORX","sectorGamesLabel":"ИГРЫ ORX","sectorAppsLabel":"ПРИЛОЖЕНИЯ ORX","sectorTechLabel":"ТЕХНОЛОГИИ И ИИ ORX","sectorAcademyLabel":"АКАДЕМИЯ ORX","sectorProjectsLabel":"ПРОЕКТЫ ORX","backHome":"← На главную","openMiningBot":"Открыть Telegram-бот майнинга ORX →","tokenIntro":"ORX — основной цифровой актив для использования в подходящих продуктах и сервисах ORX.","tokenPoint1":"Фиксированный максимальный объём: 99 000 000 ORX.","tokenPoint2":"Доля Community Mining: 70% максимального объёма.","tokenPoint3":"Предназначен для использования в приложениях, играх и сервисах экосистемы.","tokenNote":"ORX создаётся для полезного применения в экосистеме. Цена, доходность и листинг не гарантируются.","gameIntro":"ORX: ETERNAL DOMINION — ключевой стратегический игровой проект ORX Games.","gamePoint1":"Создание и развитие империи, управление ресурсами и стратегическое развитие.","gamePoint2":"В проект входят герои, экипировка, альянсы и масштабный стратегический игровой процесс.","gamePoint3":"Игра разрабатывается как независимый проект со своей технической инфраструктурой.","gameNote":"Разработка продолжается. Публичная игровая версия пока недоступна.","appsIntro":"ORX Apps объединяет практичные цифровые продукты для повседневных задач и доступа к экосистеме.","appsPoint1":"Бот ORX для майнинга в Telegram — первое представленное приложение; в будущем могут появиться другие приложения ORX.","appsPoint2":"Единый удобный интерфейс на телефонах и компьютерах.","appsPoint3":"Интеграция с сервисами ORX там, где это приносит пользу.","appsNote":"Приложения появятся здесь после подтверждения готовности к выпуску.","techIntro":"ORX Technology & AI исследует техническую основу будущих продуктов ORX.","techPoint1":"Разработка ПО и модульная архитектура систем.","techPoint2":"Ответственная автоматизация и прикладной искусственный интеллект.","techPoint3":"Безопасность, надёжность и удобство сопровождения.","techNote":"Это направления разработки, а не утверждение, что все функции уже запущены.","academyIntro":"ORX Academy стремится сделать практические знания и цифровые навыки доступнее.","academyPoint1":"Учебные направления в технологиях и цифровом творчестве.","academyPoint2":"Руководства, объяснения и обучение на основе проектов.","academyPoint3":"Обмен знаниями в сообществе по мере появления материалов.","academyNote":"О курсах и учебных материалах будет объявлено после подготовки.","projectsIntro":"ORX Projects — портфель новых инициатив и независимых проектов под брендом ORX GENERATION.","projectsPoint1":"Публикация целей, хода работы и подтверждённой информации о выпуске.","projectsPoint2":"Сотрудничество с разработчиками и стратегическими партнёрами.","projectsPoint3":"Чёткое определение масштаба и технических систем каждого проекта.","projectsNote":"Сайт служит центральным источником информации о направлениях ORX, проектах и подтверждённых ссылках.","languageOpen":"Язык","languageTitle":"Выберите язык","languageClose":"Закрыть","tokenPoint4":"Ликвидность и рынки: 15% — 14 850 000 ORX.","tokenPoint5":"Разработка и безопасность: 10% — 9 900 000 ORX.","tokenPoint6":"Маркетинг и партнёрства: 5% — 4 950 000 ORX.","tokenPoint7":"Максимальный объём фиксирован на уровне 99 000 000 ORX; будущая дополнительная эмиссия не предусмотрена дизайном токена.","gamePoint4":"Экипировка героя предусматривает восемь слотов для предметов, поддерживая коллекционирование и стратегическое развитие.","gamePoint5":"Alliance Credits — отдельная внутриигровая валюта только для систем альянса и его магазина."},"es":{"sectorTokenLabel":"TOKEN ORX","sectorGamesLabel":"JUEGOS ORX","sectorAppsLabel":"APLICACIONES ORX","sectorTechLabel":"TECNOLOGÍA E IA ORX","sectorAcademyLabel":"ACADEMIA ORX","sectorProjectsLabel":"PROYECTOS ORX","backHome":"← Volver al inicio","openMiningBot":"Abrir el bot de minería ORX en Telegram →","tokenIntro":"ORX es el activo digital principal diseñado para ofrecer utilidad y participación en los productos y servicios compatibles de ORX.","tokenPoint1":"Suministro máximo fijo: 99.000.000 ORX.","tokenPoint2":"Asignación a minería comunitaria: 70% del suministro máximo.","tokenPoint3":"Previsto para aplicaciones, juegos y servicios elegibles del ecosistema.","tokenNote":"ORX está diseñado para aportar utilidad al ecosistema. No se promete precio, rentabilidad ni cotización.","gameIntro":"ORX: ETERNAL DOMINION es el principal proyecto de estrategia del sector ORX Games.","gamePoint1":"Construir y desarrollar un imperio, gestionar recursos y avanzar mediante sistemas estratégicos.","gamePoint2":"El proyecto contempla héroes, equipamiento, alianzas y estrategia a gran escala.","gamePoint3":"El juego se desarrolla como proyecto independiente con infraestructura propia.","gameNote":"El desarrollo continúa. Todavía no hay una versión pública jugable.","appsIntro":"ORX Apps reúne productos digitales prácticos para resolver necesidades cotidianas y facilitar el acceso al ecosistema.","appsPoint1":"El bot de minería ORX en Telegram es la primera aplicación presentada; más aplicaciones ORX podrán añadirse en el futuro.","appsPoint2":"Experiencia coherente en móviles y ordenadores.","appsPoint3":"Conexiones con servicios ORX cuando aporten valor real.","appsNote":"Las aplicaciones se presentarán cuando su lanzamiento esté confirmado.","techIntro":"ORX Technology & AI explora las bases técnicas que podrán respaldar futuros productos ORX.","techPoint1":"Ingeniería de software y arquitectura modular.","techPoint2":"Automatización responsable e inteligencia artificial aplicada.","techPoint3":"Seguridad, fiabilidad y facilidad de mantenimiento.","techNote":"Son líneas de desarrollo, no afirmaciones de que todas las capacidades estén desplegadas.","academyIntro":"ORX Academy busca facilitar el acceso al conocimiento práctico y las competencias digitales.","academyPoint1":"Itinerarios de aprendizaje tecnológico y creación digital.","academyPoint2":"Guías, explicaciones y recursos de aprendizaje basados en proyectos.","academyPoint3":"Intercambio de conocimientos cuando haya contenido disponible.","academyNote":"Los cursos y materiales se anunciarán cuando estén preparados.","projectsIntro":"ORX Projects reúne nuevas iniciativas y proyectos independientes bajo la identidad ORX GENERATION.","projectsPoint1":"Presentar objetivos, avances e información de lanzamientos verificada.","projectsPoint2":"Facilitar la colaboración con creadores y socios estratégicos.","projectsPoint3":"Definir claramente el alcance y los sistemas técnicos de cada proyecto.","projectsNote":"Este sitio es el punto central de información sobre los sectores ORX, sus avances y enlaces confirmados.","languageOpen":"Idioma","languageTitle":"Elige tu idioma","languageClose":"Cerrar","tokenPoint4":"Liquidez y mercados: 15% — 14.850.000 ORX.","tokenPoint5":"Desarrollo y seguridad: 10% — 9.900.000 ORX.","tokenPoint6":"Marketing y alianzas: 5% — 4.950.000 ORX.","tokenPoint7":"El suministro máximo queda fijado en 99.000.000 ORX y el diseño del token no contempla futuras emisiones adicionales.","gamePoint4":"El equipamiento del héroe está diseñado con ocho espacios, para apoyar la colección y el desarrollo estratégico.","gamePoint5":"Alliance Credits es una moneda independiente del juego, reservada a los sistemas y la tienda de alianzas."},"fr":{"sectorTokenLabel":"JETON ORX","sectorGamesLabel":"JEUX ORX","sectorAppsLabel":"APPLICATIONS ORX","sectorTechLabel":"TECHNOLOGIE ET IA ORX","sectorAcademyLabel":"ACADÉMIE ORX","sectorProjectsLabel":"PROJETS ORX","backHome":"← Retour à l’accueil","openMiningBot":"Ouvrir le bot de minage ORX sur Telegram →","tokenIntro":"ORX est l’actif numérique central conçu pour soutenir l’utilité et la participation dans les produits et services ORX éligibles.","tokenPoint1":"Offre maximale fixe : 99 000 000 ORX.","tokenPoint2":"Allocation au minage communautaire : 70 % de l’offre maximale.","tokenPoint3":"Prévu pour les applications, jeux et services éligibles de l’écosystème.","tokenNote":"ORX vise une utilité au sein de l’écosystème. Aucun prix, rendement ou référencement n’est promis.","gameIntro":"ORX: ETERNAL DOMINION est le projet de stratégie phare du secteur ORX Games.","gamePoint1":"Construire et développer un empire, gérer les ressources et progresser grâce à des systèmes stratégiques.","gamePoint2":"Le projet comprend des héros, équipements, alliances et une stratégie à grande échelle.","gamePoint3":"Le jeu est développé comme un projet indépendant avec sa propre infrastructure technique.","gameNote":"Le développement est en cours. Aucune version publique jouable n’est encore disponible.","appsIntro":"ORX Apps rassemble des produits numériques pratiques pour répondre aux besoins quotidiens et faciliter l’accès à l’écosystème.","appsPoint1":"Le bot de minage ORX sur Telegram est la première application présentée ; d’autres applications ORX pourront être ajoutées.","appsPoint2":"Expérience cohérente sur mobile et ordinateur.","appsPoint3":"Connexions aux services ORX lorsqu’elles apportent une réelle valeur.","appsNote":"Les applications seront présentées lorsque leur disponibilité sera confirmée.","techIntro":"ORX Technology & AI explore les fondations techniques susceptibles de soutenir les futurs produits ORX.","techPoint1":"Ingénierie logicielle et architecture modulaire.","techPoint2":"Automatisation responsable et intelligence artificielle appliquée.","techPoint3":"Sécurité, fiabilité et facilité de maintenance.","techNote":"Il s’agit d’axes de développement, et non d’affirmations de déploiement complet.","academyIntro":"ORX Academy souhaite rendre les connaissances pratiques et les compétences numériques plus accessibles.","academyPoint1":"Parcours d’apprentissage en technologie et création numérique.","academyPoint2":"Guides, explications et ressources pédagogiques par projet.","academyPoint3":"Partage des connaissances lorsque les contenus seront disponibles.","academyNote":"Les cours et ressources seront annoncés lorsqu’ils seront prêts.","projectsIntro":"ORX Projects rassemble de nouvelles initiatives et des projets indépendants sous l’identité ORX GENERATION.","projectsPoint1":"Présenter les objectifs, l’avancement et les informations de sortie vérifiées.","projectsPoint2":"Favoriser la collaboration avec les créateurs et partenaires stratégiques.","projectsPoint3":"Définir clairement le périmètre et les systèmes techniques de chaque projet.","projectsNote":"Ce site centralise les informations sur les secteurs ORX, les projets et les liens d’accès confirmés.","languageOpen":"Langue","languageTitle":"Choisissez votre langue","languageClose":"Fermer","tokenPoint4":"Liquidité et marchés : 15 % — 14 850 000 ORX.","tokenPoint5":"Développement et sécurité : 10 % — 9 900 000 ORX.","tokenPoint6":"Marketing et partenariats : 5 % — 4 950 000 ORX.","tokenPoint7":"L’offre maximale est fixée à 99 000 000 ORX et la conception du jeton ne prévoit aucune émission future supplémentaire.","gamePoint4":"L’équipement du héros est conçu autour de huit emplacements, pour la collection et le développement stratégique.","gamePoint5":"Alliance Credits est une monnaie distincte du jeu, réservée aux systèmes et à la boutique des alliances."},"de":{"sectorTokenLabel":"ORX-TOKEN","sectorGamesLabel":"ORX-SPIELE","sectorAppsLabel":"ORX-APPS","sectorTechLabel":"ORX-TECHNOLOGIE & KI","sectorAcademyLabel":"ORX-AKADEMIE","sectorProjectsLabel":"ORX-PROJEKTE","backHome":"← Zur Startseite","openMiningBot":"ORX-Mining-Bot auf Telegram öffnen →","tokenIntro":"ORX ist der zentrale digitale Vermögenswert für die Nutzung geeigneter ORX-Produkte und -Dienste.","tokenPoint1":"Festes maximales Angebot: 99.000.000 ORX.","tokenPoint2":"Anteil für Community Mining: 70 % des maximalen Angebots.","tokenPoint3":"Vorgesehen für geeignete Apps, Spiele und Dienste des Ökosystems.","tokenNote":"ORX dient dem Nutzen innerhalb des Ökosystems. Preis, Rendite oder Börsenlisting werden nicht versprochen.","gameIntro":"ORX: ETERNAL DOMINION ist das führende Strategiespielprojekt im Bereich ORX Games.","gamePoint1":"Ein Imperium aufbauen und entwickeln, Ressourcen verwalten und strategisch vorankommen.","gamePoint2":"Das Projekt umfasst Helden, Ausrüstung, Allianzen und groß angelegtes Strategiespiel.","gamePoint3":"Das Spiel wird unabhängig mit eigener technischer Infrastruktur entwickelt.","gameNote":"Die Entwicklung läuft. Eine öffentliche spielbare Version ist noch nicht verfügbar.","appsIntro":"ORX Apps bündelt praktische digitale Produkte für alltägliche Aufgaben und einen leichteren Zugang zum Ökosystem.","appsPoint1":"Der ORX-Telegram-Mining-Bot ist die erste vorgestellte Anwendung; weitere ORX-Apps können später hinzukommen.","appsPoint2":"Einheitliche Nutzung auf Mobilgeräten und Desktop.","appsPoint3":"Anbindung an ORX-Dienste, wenn sie echten Mehrwert bietet.","appsNote":"Apps werden hier vorgestellt, sobald ihre Veröffentlichung bestätigt ist.","techIntro":"ORX Technology & AI erforscht technische Grundlagen für zukünftige ORX-Produkte.","techPoint1":"Softwareentwicklung und modulare Systemarchitektur.","techPoint2":"Verantwortungsvolle Automatisierung und angewandte KI.","techPoint3":"Sicherheit, Zuverlässigkeit und Wartbarkeit als Grundprinzipien.","techNote":"Dies sind Entwicklungsrichtungen, keine Behauptung bereits bereitgestellter Funktionen.","academyIntro":"ORX Academy möchte praktisches Wissen und digitale Fähigkeiten zugänglicher machen.","academyPoint1":"Lernpfade für Technologie und digitale Gestaltung.","academyPoint2":"Anleitungen, Erklärungen und projektbasiertes Lernen.","academyPoint3":"Wissensaustausch in der Community, sobald Inhalte verfügbar sind.","academyNote":"Kurse und Lernmaterialien werden angekündigt, sobald sie bereit sind.","projectsIntro":"ORX Projects bündelt neue Vorhaben und unabhängige Projekte unter der Marke ORX GENERATION.","projectsPoint1":"Projektziele, Fortschritte und bestätigte Veröffentlichungsinformationen darstellen.","projectsPoint2":"Zusammenarbeit mit Entwicklern und strategischen Partnern ermöglichen.","projectsPoint3":"Umfang und technische Systeme jedes Projekts klar definieren.","projectsNote":"Diese Website ist die zentrale Informationsstelle für ORX-Bereiche, Projektupdates und bestätigte Links.","languageOpen":"Sprache","languageTitle":"Sprache auswählen","languageClose":"Schließen","tokenPoint4":"Liquidität und Märkte: 15 % — 14.850.000 ORX.","tokenPoint5":"Entwicklung und Sicherheit: 10 % — 9.900.000 ORX.","tokenPoint6":"Marketing und Partnerschaften: 5 % — 4.950.000 ORX.","tokenPoint7":"Das maximale Angebot ist auf 99.000.000 ORX festgelegt; das Token-Design sieht keine zukünftige zusätzliche Ausgabe vor.","gamePoint4":"Die Heldenausrüstung ist mit acht Ausrüstungsplätzen für Sammlung und strategische Entwicklung konzipiert.","gamePoint5":"Alliance Credits ist eine separate Spielwährung, die ausschließlich für Allianzsysteme und den Allianzladen vorgesehen ist."},"tr":{"sectorTokenLabel":"ORX TOKEN","sectorGamesLabel":"ORX OYUNLARI","sectorAppsLabel":"ORX UYGULAMALARI","sectorTechLabel":"ORX TEKNOLOJİ VE YAPAY ZEKÂ","sectorAcademyLabel":"ORX AKADEMİ","sectorProjectsLabel":"ORX PROJELERİ","backHome":"← Ana sayfaya dön","openMiningBot":"ORX Telegram madencilik botunu aç →","tokenIntro":"ORX, uygun ORX ürün ve hizmetlerinde kullanım ve katılım sağlamak üzere tasarlanmış temel dijital varlıktır.","tokenPoint1":"Sabit maksimum arz: 99.000.000 ORX.","tokenPoint2":"Topluluk madenciliği payı: maksimum arzın %70’i.","tokenPoint3":"Ekosistemin uygun uygulama, oyun ve hizmetlerinde kullanım için tasarlanmıştır.","tokenNote":"ORX ekosistem içi fayda için tasarlanmıştır. Fiyat, getiri veya borsa listelemesi vaat edilmez.","gameIntro":"ORX: ETERNAL DOMINION, ORX Games bölümünün amiral gemisi strateji oyunudur.","gamePoint1":"Bir imparatorluk kurup geliştirmek, kaynakları yönetmek ve stratejik sistemlerde ilerlemek.","gamePoint2":"Proje kahramanlar, ekipmanlar, ittifaklar ve geniş ölçekli stratejik oynanış içerir.","gamePoint3":"Oyun kendi teknik altyapısına sahip bağımsız bir proje olarak geliştirilmektedir.","gameNote":"Geliştirme sürüyor. Henüz herkese açık oynanabilir sürüm yok.","appsIntro":"ORX Apps, günlük ihtiyaçları karşılayan ve ekosisteme erişimi kolaylaştıran dijital ürünleri bir araya getirir.","appsPoint1":"ORX Telegram madencilik botu listelenen ilk uygulamadır; gelecekte başka ORX uygulamaları eklenebilir.","appsPoint2":"Mobil ve masaüstünde tutarlı kullanım deneyimi.","appsPoint3":"Gerçek değer sağladığında ORX hizmetleriyle bağlantı.","appsNote":"Uygulamalar, yayın durumları doğrulandığında burada tanıtılacaktır.","techIntro":"ORX Technology & AI, gelecekteki ORX ürünlerini destekleyebilecek teknik temelleri araştırır.","techPoint1":"Yazılım mühendisliği ve modüler sistem mimarisi.","techPoint2":"Sorumlu otomasyon ve uygulamalı yapay zekâ.","techPoint3":"Güvenlik, güvenilirlik ve sürdürülebilir bakım temel ilkelerdir.","techNote":"Bunlar geliştirme alanlarıdır; tüm özelliklerin kullanıma sunulduğu iddiası değildir.","academyIntro":"ORX Academy, pratik bilgi ve dijital becerilere erişimi kolaylaştırmayı amaçlar.","academyPoint1":"Teknoloji ve dijital üretim öğrenme yolları.","academyPoint2":"Kılavuzlar, açıklamalar ve proje tabanlı öğrenme kaynakları.","academyPoint3":"Eğitim içerikleri hazır oldukça topluluk içinde bilgi paylaşımı.","academyNote":"Kurslar ve eğitim materyalleri hazır olduğunda duyurulacaktır.","projectsIntro":"ORX Projects, ORX GENERATION kimliği altındaki yeni girişimleri ve bağımsız projeleri bir araya getirir.","projectsPoint1":"Proje hedeflerini, ilerlemeyi ve doğrulanmış yayın bilgilerini sunmak.","projectsPoint2":"Geliştiriciler ve stratejik ortaklarla iş birliğini desteklemek.","projectsPoint3":"Her projenin kapsamını ve teknik sistemlerini açıkça tanımlamak.","projectsNote":"Bu site ORX alanları, proje güncellemeleri ve doğrulanmış erişim bağlantıları için merkezi bilgi noktasıdır.","languageOpen":"Dil","languageTitle":"Dilini seç","languageClose":"Kapat","tokenPoint4":"Likidite ve Piyasalar: %15 — 14.850.000 ORX.","tokenPoint5":"Geliştirme ve Güvenlik: %10 — 9.900.000 ORX.","tokenPoint6":"Pazarlama ve Ortaklıklar: %5 — 4.950.000 ORX.","tokenPoint7":"Maksimum arz 99.000.000 ORX olarak sabittir; token tasarımında gelecekte ek basım öngörülmez.","gamePoint4":"Kahraman ekipmanı, koleksiyon ve stratejik gelişimi destekleyen sekiz ekipman yuvası üzerine tasarlanmıştır.","gamePoint5":"Alliance Credits, yalnızca ittifak sistemleri ve ittifak mağazasında kullanılan ayrı bir oyun içi para birimidir."},"fa":{"sectorTokenLabel":"توکن ORX","sectorGamesLabel":"بازی‌های ORX","sectorAppsLabel":"برنامه‌های ORX","sectorTechLabel":"فناوری و هوش مصنوعی ORX","sectorAcademyLabel":"آکادمی ORX","sectorProjectsLabel":"پروژه‌های ORX","backHome":"→ بازگشت به صفحه اصلی","openMiningBot":"باز کردن ربات استخراج ORX در تلگرام ←","tokenIntro":"ORX دارایی دیجیتال اصلی است که برای کاربرد و مشارکت در محصولات و خدمات واجد شرایط ORX طراحی شده است.","tokenPoint1":"حداکثر عرضه ثابت: ۹۹٬۰۰۰٬۰۰۰ ORX.","tokenPoint2":"سهم استخراج جامعه: ۷۰٪ از حداکثر عرضه.","tokenPoint3":"برای استفاده در برنامه‌ها، بازی‌ها و خدمات واجد شرایط اکوسیستم در نظر گرفته شده است.","tokenNote":"ORX برای کاربرد در اکوسیستم طراحی شده است؛ قیمت، بازده یا فهرست‌شدن در صرافی تضمین نمی‌شود.","gameIntro":"ORX: ETERNAL DOMINION پروژه شاخص بازی راهبردی در بخش ORX Games است.","gamePoint1":"ساخت و توسعه امپراتوری، مدیریت منابع و پیشرفت در سامانه‌های راهبردی.","gamePoint2":"این پروژه شامل قهرمانان، تجهیزات، اتحادها و بازی راهبردی گسترده است.","gamePoint3":"بازی به‌صورت پروژه‌ای مستقل با زیرساخت فنی اختصاصی توسعه می‌یابد.","gameNote":"توسعه ادامه دارد و هنوز نسخه عمومی قابل بازی منتشر نشده است.","appsIntro":"ORX Apps محصولات دیجیتال کاربردی را برای نیازهای روزمره و دسترسی آسان‌تر به اکوسیستم گرد هم می‌آورد.","appsPoint1":"ربات استخراج ORX در تلگرام نخستین برنامه معرفی‌شده است؛ برنامه‌های ORX دیگری نیز می‌توانند در آینده اضافه شوند.","appsPoint2":"تجربه‌ای یکپارچه در تلفن همراه و رایانه.","appsPoint3":"اتصال به خدمات ORX در صورت ایجاد ارزش واقعی.","appsNote":"برنامه‌ها پس از تأیید وضعیت انتشار در اینجا معرفی می‌شوند.","techIntro":"ORX Technology & AI زیرساخت‌های فنی پشتیبان محصولات آینده ORX را بررسی می‌کند.","techPoint1":"مهندسی نرم‌افزار و معماری ماژولار سامانه‌ها.","techPoint2":"خودکارسازی مسئولانه و هوش مصنوعی کاربردی.","techPoint3":"امنیت، قابلیت اطمینان و نگهداری‌پذیری به‌عنوان اصول بنیادین.","techNote":"این‌ها مسیرهای توسعه‌اند، نه ادعای فعال‌بودن همه قابلیت‌ها.","academyIntro":"ORX Academy قصد دارد دسترسی به دانش عملی و مهارت‌های دیجیتال را آسان‌تر کند.","academyPoint1":"مسیرهای یادگیری فناوری و آفرینش دیجیتال.","academyPoint2":"راهنماها، توضیحات و منابع آموزشی مبتنی بر پروژه.","academyPoint3":"اشتراک دانش در جامعه با آماده‌شدن محتوای آموزشی.","academyNote":"دوره‌ها و منابع آموزشی پس از آماده‌شدن اعلام می‌شوند.","projectsIntro":"ORX Projects مجموعه‌ای از ابتکارها و پروژه‌های مستقل با هویت ORX GENERATION است.","projectsPoint1":"ارائه اهداف پروژه، پیشرفت و اطلاعات تأییدشده انتشار.","projectsPoint2":"فراهم‌کردن همکاری با سازندگان و شرکای راهبردی.","projectsPoint3":"تعریف روشن دامنه و سامانه‌های فنی هر پروژه.","projectsNote":"این وب‌سایت درگاه مرکزی اطلاعات بخش‌های ORX، به‌روزرسانی پروژه‌ها و پیوندهای تأییدشده است.","languageOpen":"زبان","languageTitle":"زبان را انتخاب کنید","languageClose":"بستن","tokenPoint4":"نقدینگی و بازارها: ۱۵٪ — ۱۴٬۸۵۰٬۰۰۰ ORX.","tokenPoint5":"توسعه و امنیت: ۱۰٪ — ۹٬۹۰۰٬۰۰۰ ORX.","tokenPoint6":"بازاریابی و مشارکت‌ها: ۵٪ — ۴٬۹۵۰٬۰۰۰ ORX.","tokenPoint7":"حداکثر عرضه روی ۹۹٬۰۰۰٬۰۰۰ ORX ثابت است و در طراحی توکن، صدور اضافی در آینده پیش‌بینی نشده است.","gamePoint4":"تجهیزات قهرمان با هشت جایگاه طراحی شده‌اند تا مجموعه‌سازی و پیشرفت راهبردی را پشتیبانی کنند.","gamePoint5":"Alliance Credits ارزی مستقل درون بازی است که فقط برای سامانه‌ها و فروشگاه اتحاد استفاده می‌شود."},"hi":{"sectorTokenLabel":"ORX टोकन","sectorGamesLabel":"ORX गेम्स","sectorAppsLabel":"ORX ऐप्स","sectorTechLabel":"ORX तकनीक और AI","sectorAcademyLabel":"ORX अकादमी","sectorProjectsLabel":"ORX परियोजनाएँ","backHome":"← मुख्य पृष्ठ पर लौटें","openMiningBot":"ORX Telegram माइनिंग बॉट खोलें →","tokenIntro":"ORX एक मुख्य डिजिटल परिसंपत्ति है, जिसे उपयुक्त ORX उत्पादों और सेवाओं में उपयोगिता और भागीदारी के लिए बनाया गया है।","tokenPoint1":"निश्चित अधिकतम आपूर्ति: 99,000,000 ORX।","tokenPoint2":"कम्युनिटी माइनिंग आवंटन: अधिकतम आपूर्ति का 70%।","tokenPoint3":"इकोसिस्टम के उपयुक्त ऐप्स, गेम और सेवाओं में उपयोग के लिए निर्धारित।","tokenNote":"ORX इकोसिस्टम में उपयोगिता के लिए बनाया गया है। कीमत, लाभ या एक्सचेंज लिस्टिंग का वादा नहीं है।","gameIntro":"ORX: ETERNAL DOMINION, ORX Games क्षेत्र का प्रमुख रणनीति गेम प्रोजेक्ट है।","gamePoint1":"साम्राज्य बनाना और विकसित करना, संसाधनों का प्रबंधन और रणनीतिक प्रणालियों में आगे बढ़ना।","gamePoint2":"इस परियोजना में हीरो, उपकरण, गठबंधन और बड़े स्तर का रणनीतिक गेमप्ले शामिल है।","gamePoint3":"गेम अपनी तकनीकी संरचना के साथ स्वतंत्र परियोजना के रूप में विकसित हो रहा है।","gameNote":"विकास जारी है। अभी कोई सार्वजनिक रूप से खेलने योग्य संस्करण उपलब्ध नहीं है।","appsIntro":"ORX Apps रोज़मर्रा की ज़रूरतों और इकोसिस्टम तक आसान पहुँच के लिए उपयोगी डिजिटल उत्पाद एकत्र करता है।","appsPoint1":"ORX टेलीग्राम माइनिंग बॉट पहली सूचीबद्ध एप्लिकेशन है; भविष्य में अन्य ORX ऐप जोड़े जा सकते हैं।","appsPoint2":"मोबाइल और डेस्कटॉप पर एकसमान अनुभव।","appsPoint3":"जहाँ वास्तविक लाभ हो, वहाँ ORX सेवाओं से जुड़ाव।","appsNote":"रिलीज़ की पुष्टि होने पर ऐप्स यहाँ प्रस्तुत किए जाएँगे।","techIntro":"ORX Technology & AI भविष्य के ORX उत्पादों को सहारा देने वाली तकनीकी नींव का अन्वेषण करता है।","techPoint1":"सॉफ़्टवेयर इंजीनियरिंग और मॉड्यूलर सिस्टम आर्किटेक्चर।","techPoint2":"ज़िम्मेदार ऑटोमेशन और अनुप्रयुक्त कृत्रिम बुद्धिमत्ता।","techPoint3":"सुरक्षा, विश्वसनीयता और रखरखाव को मूल सिद्धांत बनाना।","techNote":"ये विकास की दिशाएँ हैं, सभी क्षमताओं के पहले से लागू होने का दावा नहीं।","academyIntro":"ORX Academy व्यावहारिक ज्ञान और डिजिटल कौशल को अधिक सुलभ बनाना चाहता है।","academyPoint1":"तकनीक और डिजिटल निर्माण के सीखने के मार्ग।","academyPoint2":"गाइड, व्याख्याएँ और परियोजना-आधारित शिक्षण सामग्री।","academyPoint3":"शैक्षिक सामग्री उपलब्ध होने पर समुदाय में ज्ञान साझा करना।","academyNote":"पाठ्यक्रम और शिक्षण सामग्री तैयार होने पर घोषित की जाएगी।","projectsIntro":"ORX Projects, ORX GENERATION पहचान के अंतर्गत नई पहलों और स्वतंत्र परियोजनाओं का पोर्टफोलियो है।","projectsPoint1":"परियोजना के लक्ष्य, प्रगति और सत्यापित रिलीज़ जानकारी प्रस्तुत करना।","projectsPoint2":"निर्माताओं और रणनीतिक साझेदारों के साथ सहयोग को सक्षम करना।","projectsPoint3":"हर परियोजना के दायरे और तकनीकी प्रणालियों को स्पष्ट रखना।","projectsNote":"यह वेबसाइट ORX क्षेत्रों, परियोजना अपडेट और सत्यापित लिंक की केंद्रीय जानकारी का माध्यम है।","languageOpen":"भाषा","languageTitle":"अपनी भाषा चुनें","languageClose":"बंद करें","tokenPoint4":"लिक्विडिटी और मार्केट: 15% — 14,850,000 ORX।","tokenPoint5":"विकास और सुरक्षा: 10% — 9,900,000 ORX।","tokenPoint6":"मार्केटिंग और साझेदारियाँ: 5% — 4,950,000 ORX।","tokenPoint7":"अधिकतम आपूर्ति 99,000,000 ORX पर स्थिर है; टोकन डिज़ाइन में भविष्य में अतिरिक्त मिंटिंग शामिल नहीं है।","gamePoint4":"हीरो उपकरण प्रणाली में संग्रह और रणनीतिक विकास के लिए आठ उपकरण स्लॉट निर्धारित हैं।","gamePoint5":"Alliance Credits एक अलग इन-गेम मुद्रा है, जिसका उपयोग केवल गठबंधन प्रणालियों और गठबंधन स्टोर में होता है।"},"id":{"sectorTokenLabel":"TOKEN ORX","sectorGamesLabel":"GAME ORX","sectorAppsLabel":"APLIKASI ORX","sectorTechLabel":"TEKNOLOGI & AI ORX","sectorAcademyLabel":"AKADEMI ORX","sectorProjectsLabel":"PROYEK ORX","backHome":"← Kembali ke Beranda","openMiningBot":"Buka bot mining ORX di Telegram →","tokenIntro":"ORX adalah aset digital utama yang dirancang untuk mendukung kegunaan dan partisipasi pada produk serta layanan ORX yang sesuai.","tokenPoint1":"Pasokan maksimum tetap: 99.000.000 ORX.","tokenPoint2":"Alokasi Community Mining: 70% dari pasokan maksimum.","tokenPoint3":"Ditujukan untuk aplikasi, game, dan layanan ekosistem yang memenuhi syarat.","tokenNote":"ORX dirancang untuk kegunaan dalam ekosistem. Tidak ada janji harga, keuntungan, atau pencatatan bursa.","gameIntro":"ORX: ETERNAL DOMINION adalah proyek game strategi unggulan di sektor ORX Games.","gamePoint1":"Membangun dan mengembangkan imperium, mengelola sumber daya, serta maju melalui sistem strategi.","gamePoint2":"Proyek ini mencakup hero, perlengkapan, aliansi, dan permainan strategi berskala besar.","gamePoint3":"Game dikembangkan secara independen dengan infrastruktur teknisnya sendiri.","gameNote":"Pengembangan sedang berlangsung. Versi publik yang dapat dimainkan belum tersedia.","appsIntro":"ORX Apps mengumpulkan produk digital praktis untuk kebutuhan sehari-hari dan akses ekosistem yang lebih mudah.","appsPoint1":"Bot penambangan ORX di Telegram adalah aplikasi pertama yang ditampilkan; aplikasi ORX lainnya dapat ditambahkan nanti.","appsPoint2":"Pengalaman konsisten di ponsel dan desktop.","appsPoint3":"Terhubung ke layanan ORX jika memberikan nilai nyata.","appsNote":"Aplikasi akan ditampilkan setelah status rilisnya dikonfirmasi.","techIntro":"ORX Technology & AI mengeksplorasi fondasi teknis untuk mendukung produk ORX mendatang.","techPoint1":"Rekayasa perangkat lunak dan arsitektur sistem modular.","techPoint2":"Otomatisasi yang bertanggung jawab dan kecerdasan buatan terapan.","techPoint3":"Keamanan, keandalan, dan kemudahan pemeliharaan sebagai prinsip utama.","techNote":"Ini adalah arah pengembangan, bukan klaim bahwa semua kemampuan sudah diterapkan.","academyIntro":"ORX Academy bertujuan membuat pengetahuan praktis dan keterampilan digital lebih mudah diakses.","academyPoint1":"Jalur belajar teknologi dan kreasi digital.","academyPoint2":"Panduan, penjelasan, dan sumber belajar berbasis proyek.","academyPoint3":"Berbagi pengetahuan komunitas saat materi tersedia.","academyNote":"Kursus dan materi belajar akan diumumkan saat siap.","projectsIntro":"ORX Projects adalah portofolio usaha baru dan proyek independen di bawah identitas ORX GENERATION.","projectsPoint1":"Menyajikan tujuan proyek, kemajuan, dan informasi rilis terverifikasi.","projectsPoint2":"Mendukung kolaborasi dengan pembangun dan mitra strategis.","projectsPoint3":"Menjelaskan cakupan dan sistem teknis setiap proyek.","projectsNote":"Situs ini menjadi pusat informasi sektor ORX, pembaruan proyek, dan tautan akses terverifikasi.","languageOpen":"Bahasa","languageTitle":"Pilih bahasa","languageClose":"Tutup","tokenPoint4":"Likuiditas & Pasar: 15% — 14.850.000 ORX.","tokenPoint5":"Pengembangan & Keamanan: 10% — 9.900.000 ORX.","tokenPoint6":"Pemasaran & Kemitraan: 5% — 4.950.000 ORX.","tokenPoint7":"Pasokan maksimum ditetapkan sebesar 99.000.000 ORX; desain token tidak mencakup pencetakan tambahan di masa depan.","gamePoint4":"Perlengkapan pahlawan dirancang dengan delapan slot perlengkapan untuk mendukung koleksi dan pengembangan strategis.","gamePoint5":"Alliance Credits adalah mata uang dalam game yang terpisah dan hanya digunakan untuk sistem serta toko aliansi."},"zh":{"sectorTokenLabel":"ORX 代币","sectorGamesLabel":"ORX 游戏","sectorAppsLabel":"ORX 应用","sectorTechLabel":"ORX 技术与人工智能","sectorAcademyLabel":"ORX 学院","sectorProjectsLabel":"ORX 项目","backHome":"← 返回首页","openMiningBot":"打开 ORX Telegram 挖矿机器人 →","tokenIntro":"ORX 是核心数字资产，旨在支持符合条件的 ORX 产品和服务中的使用与参与。","tokenPoint1":"固定最大供应量：99,000,000 ORX。","tokenPoint2":"社区挖矿分配：最大供应量的 70%。","tokenPoint3":"计划用于生态系统内符合条件的应用、游戏和服务。","tokenNote":"ORX 旨在为生态系统提供实用价值，不承诺市场价格、收益或交易所上市。","gameIntro":"ORX: ETERNAL DOMINION 是 ORX Games 板块的旗舰策略游戏项目。","gamePoint1":"建立并发展帝国、管理资源，并通过策略系统不断推进。","gamePoint2":"项目方向包括英雄、装备、联盟和大型策略玩法。","gamePoint3":"游戏作为独立项目开发，拥有自己的技术基础设施。","gameNote":"项目仍在开发中，暂未提供公开可玩的版本。","appsIntro":"ORX Apps 汇集实用数字产品，满足日常需求并简化生态系统访问。","appsPoint1":"ORX Telegram 挖矿机器人是首个展示的应用；未来还可加入其他 ORX 应用。","appsPoint2":"在手机和桌面设备上保持一致的体验。","appsPoint3":"在确有价值时连接 ORX 服务。","appsNote":"应用将在确认发布状态后在此介绍。","techIntro":"ORX Technology & AI 探索可支持未来 ORX 产品的技术基础。","techPoint1":"软件工程与模块化系统架构。","techPoint2":"负责任的自动化与人工智能应用。","techPoint3":"将安全、可靠性和可维护性作为核心原则。","techNote":"这些是开发方向，并不表示所有能力均已部署。","academyIntro":"ORX Academy 致力于让实用知识和数字技能更容易获取。","academyPoint1":"技术与数字创作学习路径。","academyPoint2":"指南、讲解和项目式学习资源。","academyPoint3":"随着教育内容推出，在社区中分享知识。","academyNote":"课程和学习资料准备就绪后将公布。","projectsIntro":"ORX Projects 是 ORX GENERATION 品牌下新业务和独立项目的组合平台。","projectsPoint1":"展示项目目标、进展和经过确认的发布信息。","projectsPoint2":"促进与建设者及战略合作伙伴的协作。","projectsPoint3":"清晰界定每个项目的范围和技术系统。","projectsNote":"本网站是 ORX 板块信息、项目动态和已确认访问链接的中心入口。","languageOpen":"语言","languageTitle":"选择语言","languageClose":"关闭","tokenPoint4":"流动性与市场：15% — 14,850,000 ORX。","tokenPoint5":"开发与安全：10% — 9,900,000 ORX。","tokenPoint6":"营销与合作伙伴：5% — 4,950,000 ORX。","tokenPoint7":"最大供应量固定为 99,000,000 ORX；代币设计不包含未来追加铸造。","gamePoint4":"英雄装备系统设有八个装备栏，用于支持装备收集与策略成长。","gamePoint5":"Alliance Credits 是独立的游戏内货币，仅用于联盟系统和联盟商店。"},"pt":{"sectorTokenLabel":"TOKEN ORX","sectorGamesLabel":"JOGOS ORX","sectorAppsLabel":"APLICATIVOS ORX","sectorTechLabel":"TECNOLOGIA E IA ORX","sectorAcademyLabel":"ACADEMIA ORX","sectorProjectsLabel":"PROJETOS ORX","backHome":"← Voltar ao início","openMiningBot":"Abrir o bot de mineração ORX no Telegram →","tokenIntro":"ORX é o ativo digital central concebido para apoiar a utilidade e a participação nos produtos e serviços ORX elegíveis.","tokenPoint1":"Oferta máxima fixa: 99.000.000 ORX.","tokenPoint2":"Alocação para mineração comunitária: 70% da oferta máxima.","tokenPoint3":"Destinado a aplicações, jogos e serviços elegíveis do ecossistema.","tokenNote":"ORX foi concebido para utilidade no ecossistema. Não há promessa de preço, retorno ou listagem.","gameIntro":"ORX: ETERNAL DOMINION é o principal projeto de estratégia do setor ORX Games.","gamePoint1":"Construir e desenvolver um império, gerir recursos e avançar por sistemas estratégicos.","gamePoint2":"O projeto inclui heróis, equipamentos, alianças e jogabilidade estratégica em grande escala.","gamePoint3":"O jogo está a ser desenvolvido como projeto independente, com infraestrutura própria.","gameNote":"O desenvolvimento continua. Ainda não existe uma versão pública jogável.","appsIntro":"ORX Apps reúne produtos digitais práticos para necessidades diárias e acesso mais simples ao ecossistema.","appsPoint1":"O bot de mineração ORX no Telegram é a primeira aplicação apresentada; outras aplicações ORX poderão ser adicionadas futuramente.","appsPoint2":"Experiência consistente em telemóveis e computadores.","appsPoint3":"Ligações aos serviços ORX quando acrescentam valor real.","appsNote":"As aplicações serão apresentadas quando o lançamento estiver confirmado.","techIntro":"ORX Technology & AI explora as bases técnicas que poderão apoiar futuros produtos ORX.","techPoint1":"Engenharia de software e arquitetura modular.","techPoint2":"Automação responsável e inteligência artificial aplicada.","techPoint3":"Segurança, fiabilidade e facilidade de manutenção como princípios essenciais.","techNote":"São orientações de desenvolvimento, não uma afirmação de que todas as capacidades já estão implementadas.","academyIntro":"ORX Academy pretende tornar o conhecimento prático e as competências digitais mais acessíveis.","academyPoint1":"Percursos de aprendizagem em tecnologia e criação digital.","academyPoint2":"Guias, explicações e recursos de aprendizagem baseados em projetos.","academyPoint3":"Partilha de conhecimento na comunidade à medida que o conteúdo fica disponível.","academyNote":"Os cursos e materiais serão anunciados quando estiverem prontos.","projectsIntro":"ORX Projects reúne novas iniciativas e projetos independentes sob a identidade ORX GENERATION.","projectsPoint1":"Apresentar objetivos, progresso e informações de lançamento verificadas.","projectsPoint2":"Promover a colaboração com criadores e parceiros estratégicos.","projectsPoint3":"Definir claramente o âmbito e os sistemas técnicos de cada projeto.","projectsNote":"Este site é o ponto central de informação dos setores ORX, atualizações e ligações confirmadas.","languageOpen":"Idioma","languageTitle":"Escolha o seu idioma","languageClose":"Fechar","tokenPoint4":"Liquidez e mercados: 15% — 14.850.000 ORX.","tokenPoint5":"Desenvolvimento e segurança: 10% — 9.900.000 ORX.","tokenPoint6":"Marketing e parcerias: 5% — 4.950.000 ORX.","tokenPoint7":"A oferta máxima está fixada em 99.000.000 ORX e o desenho do token não prevê emissões adicionais futuras.","gamePoint4":"O equipamento do herói foi concebido com oito espaços, apoiando a coleção e a evolução estratégica.","gamePoint5":"Alliance Credits é uma moeda independente dentro do jogo, reservada aos sistemas e à loja das alianças."},"ko":{"sectorTokenLabel":"ORX 토큰","sectorGamesLabel":"ORX 게임","sectorAppsLabel":"ORX 앱","sectorTechLabel":"ORX 기술 및 AI","sectorAcademyLabel":"ORX 아카데미","sectorProjectsLabel":"ORX 프로젝트","backHome":"← 홈으로 돌아가기","openMiningBot":"ORX 텔레그램 채굴 봇 열기 →","tokenIntro":"ORX는 적합한 ORX 제품과 서비스에서 활용과 참여를 지원하도록 설계된 핵심 디지털 자산입니다.","tokenPoint1":"고정 최대 공급량: 99,000,000 ORX.","tokenPoint2":"커뮤니티 채굴 할당량: 최대 공급량의 70%.","tokenPoint3":"생태계의 적합한 앱, 게임 및 서비스에서 사용하도록 설계되었습니다.","tokenNote":"ORX는 생태계 내 활용을 위해 설계되었습니다. 가격, 수익 또는 거래소 상장을 약속하지 않습니다.","gameIntro":"ORX: ETERNAL DOMINION은 ORX Games 부문의 대표 전략 게임 프로젝트입니다.","gamePoint1":"제국을 건설하고 발전시키며 자원을 관리하고 전략 시스템을 통해 성장합니다.","gamePoint2":"영웅, 장비, 동맹 및 대규모 전략 플레이가 프로젝트 방향에 포함됩니다.","gamePoint3":"게임은 자체 기술 인프라를 갖춘 독립 프로젝트로 개발 중입니다.","gameNote":"개발이 진행 중이며 아직 공개 플레이 버전은 없습니다.","appsIntro":"ORX Apps는 일상적인 필요를 해결하고 생태계 접근을 쉽게 하는 실용적인 디지털 제품을 모읍니다.","appsPoint1":"ORX 텔레그램 채굴 봇은 첫 번째로 소개되는 앱이며, 향후 다른 ORX 앱도 추가될 수 있습니다.","appsPoint2":"모바일과 데스크톱에서 일관된 사용자 경험.","appsPoint3":"실질적인 가치가 있을 때 ORX 서비스와 연결.","appsNote":"출시 상태가 확인되면 앱을 이곳에 소개합니다.","techIntro":"ORX Technology & AI는 미래 ORX 제품을 지원할 기술 기반을 탐구합니다.","techPoint1":"소프트웨어 엔지니어링 및 모듈형 시스템 아키텍처.","techPoint2":"책임 있는 자동화와 응용 인공지능.","techPoint3":"보안, 신뢰성 및 유지보수성을 핵심 원칙으로 삼습니다.","techNote":"이는 개발 방향이며 모든 기능이 이미 배포되었다는 의미는 아닙니다.","academyIntro":"ORX Academy는 실용 지식과 디지털 기술에 더 쉽게 접근할 수 있도록 합니다.","academyPoint1":"기술 및 디지털 창작 학습 과정.","academyPoint2":"가이드, 설명 자료 및 프로젝트 기반 학습 리소스.","academyPoint3":"교육 콘텐츠가 준비되는 대로 커뮤니티 지식 공유.","academyNote":"강좌와 학습 자료는 준비되면 발표합니다.","projectsIntro":"ORX Projects는 ORX GENERATION 정체성 아래의 신규 사업과 독립 프로젝트 포트폴리오입니다.","projectsPoint1":"프로젝트 목표, 진행 상황 및 검증된 출시 정보를 제시합니다.","projectsPoint2":"개발자 및 전략적 파트너와의 협업을 지원합니다.","projectsPoint3":"각 프로젝트의 범위와 기술 시스템을 명확히 정의합니다.","projectsNote":"이 사이트는 ORX 부문 정보, 프로젝트 업데이트 및 확인된 접근 링크의 중심 창구입니다.","languageOpen":"언어","languageTitle":"언어 선택","languageClose":"닫기","tokenPoint4":"유동성 및 시장: 15% — 14,850,000 ORX.","tokenPoint5":"개발 및 보안: 10% — 9,900,000 ORX.","tokenPoint6":"마케팅 및 파트너십: 5% — 4,950,000 ORX.","tokenPoint7":"최대 공급량은 99,000,000 ORX로 고정되며, 토큰 설계에는 향후 추가 발행이 포함되지 않습니다.","gamePoint4":"영웅 장비는 수집과 전략적 성장을 지원하도록 여덟 개의 장비 슬롯으로 설계되었습니다.","gamePoint5":"Alliance Credits는 동맹 시스템과 동맹 상점에서만 사용하는 별도의 게임 내 화폐입니다."},"uk":{"sectorTokenLabel":"ТОКЕН ORX","sectorGamesLabel":"ІГРИ ORX","sectorAppsLabel":"ЗАСТОСУНКИ ORX","sectorTechLabel":"ТЕХНОЛОГІЇ ТА ШІ ORX","sectorAcademyLabel":"АКАДЕМІЯ ORX","sectorProjectsLabel":"ПРОЄКТИ ORX","backHome":"← На головну","openMiningBot":"Відкрити Telegram-бот майнінгу ORX →","tokenIntro":"ORX — основний цифровий актив, створений для використання та участі в придатних продуктах і сервісах ORX.","tokenPoint1":"Фіксована максимальна пропозиція: 99 000 000 ORX.","tokenPoint2":"Частка Community Mining: 70% максимальної пропозиції.","tokenPoint3":"Призначений для використання у відповідних застосунках, іграх і сервісах екосистеми.","tokenNote":"ORX створено для користі в екосистемі. Ціна, прибутковість або лістинг не гарантуються.","gameIntro":"ORX: ETERNAL DOMINION — головний стратегічний ігровий проєкт напряму ORX Games.","gamePoint1":"Створення й розвиток імперії, управління ресурсами та стратегічний поступ.","gamePoint2":"Проєкт передбачає героїв, спорядження, альянси та масштабний стратегічний ігровий процес.","gamePoint3":"Гра розробляється як незалежний проєкт із власною технічною інфраструктурою.","gameNote":"Розробка триває. Публічна ігрова версія поки недоступна.","appsIntro":"ORX Apps об’єднує практичні цифрові продукти для щоденних потреб і зручного доступу до екосистеми.","appsPoint1":"Бот ORX для майнінгу в Telegram — перший представлений застосунок; згодом можуть з’явитися й інші застосунки ORX.","appsPoint2":"Послідовний досвід на мобільних пристроях і комп’ютерах.","appsPoint3":"Інтеграція із сервісами ORX, коли це дає реальну користь.","appsNote":"Застосунки будуть представлені після підтвердження готовності до випуску.","techIntro":"ORX Technology & AI досліджує технічні основи майбутніх продуктів ORX.","techPoint1":"Розробка програмного забезпечення та модульна архітектура.","techPoint2":"Відповідальна автоматизація та прикладний штучний інтелект.","techPoint3":"Безпека, надійність і зручність обслуговування як основні принципи.","techNote":"Це напрями розробки, а не твердження, що всі можливості вже впроваджені.","academyIntro":"ORX Academy прагне зробити практичні знання й цифрові навички доступнішими.","academyPoint1":"Навчальні напрями з технологій і цифрової творчості.","academyPoint2":"Посібники, пояснення та навчальні ресурси на основі проєктів.","academyPoint3":"Обмін знаннями в спільноті в міру появи навчальних матеріалів.","academyNote":"Про курси й навчальні матеріали повідомимо після їх підготовки.","projectsIntro":"ORX Projects — портфель нових ініціатив і незалежних проєктів під ідентичністю ORX GENERATION.","projectsPoint1":"Представляти цілі, прогрес і підтверджену інформацію про випуски.","projectsPoint2":"Сприяти співпраці з розробниками та стратегічними партнерами.","projectsPoint3":"Чітко визначати межі й технічні системи кожного проєкту.","projectsNote":"Цей сайт є центральним джерелом інформації про напрями ORX, оновлення та підтверджені посилання.","languageOpen":"Мова","languageTitle":"Оберіть мову","languageClose":"Закрити","tokenPoint4":"Ліквідність і ринки: 15% — 14 850 000 ORX.","tokenPoint5":"Розробка та безпека: 10% — 9 900 000 ORX.","tokenPoint6":"Маркетинг і партнерства: 5% — 4 950 000 ORX.","tokenPoint7":"Максимальна пропозиція зафіксована на рівні 99 000 000 ORX; дизайн токена не передбачає додаткової емісії в майбутньому.","gamePoint4":"Спорядження героя передбачає вісім слотів для предметів, що підтримують колекціонування та стратегічний розвиток.","gamePoint5":"Alliance Credits — окрема внутрішньоігрова валюта лише для систем альянсу та його крамниці."}};
+    const sectorTranslations = const sectorTranslations = {"en":{"sectorTokenLabel":"ORX TOKEN","sectorGamesLabel":"ORX GAMES","sectorAppsLabel":"ORX APPS","sectorTechLabel":"ORX TECHNOLOGY & AI","sectorAcademyLabel":"ORX ACADEMY","sectorProjectsLabel":"ORX PROJECTS","backHome":"← Back to Home","openMiningBot":"Open the ORX Telegram mining bot →","tokenIntro":"ORX Token is the core digital asset designed to support utility and participation across eligible ORX products and services.","tokenPoint1":"Fixed maximum supply: 99,000,000 ORX.","tokenPoint2":"Community Mining allocation: 70% of the maximum supply.","tokenPoint3":"Intended for use across eligible ecosystem applications, games and services.","tokenNote":"ORX is designed for ecosystem utility. No market price, return or exchange listing is promised.","gameIntro":"ORX: ETERNAL DOMINION is the flagship strategy game in the ORX Games sector.","gamePoint1":"Build and develop an empire, manage resources and advance through strategic systems.","gamePoint2":"The project includes heroes, equipment, alliances and large-scale strategic gameplay.","gamePoint3":"The game is being developed independently with its own technical infrastructure.","gameNote":"Development is ongoing. No public playable release is available yet.","appsIntro":"ORX Apps brings together practical digital products designed to solve everyday needs and make the ecosystem easier to access.","appsPoint1":"Useful applications and digital tools.","appsPoint2":"Consistent experiences across mobile and desktop.","appsPoint3":"Connections to ORX services where they create genuine value.","appsNote":"Applications will be presented here when their release status is confirmed.","techIntro":"ORX Technology & AI explores the technical foundations that may support future ORX products.","techPoint1":"Software engineering and modular system architecture.","techPoint2":"Responsible automation and applied artificial intelligence.","techPoint3":"Security, reliability and maintainability as core principles.","techNote":"These are development directions, not claims that every capability is already deployed.","academyIntro":"ORX Academy aims to make practical knowledge and digital skills more accessible.","academyPoint1":"Learning paths in technology and digital creation.","academyPoint2":"Guides, explainers and project-based learning resources.","academyPoint3":"Community knowledge sharing as educational content becomes available.","academyNote":"Courses and learning materials will be announced when ready.","projectsIntro":"ORX Projects is the portfolio for new ventures and independent initiatives under the ORX GENERATION identity.","projectsPoint1":"Present project goals, progress and verified release information.","projectsPoint2":"Enable collaboration with builders and strategic partners.","projectsPoint3":"Keep each project's scope and technical systems clearly defined.","projectsNote":"This website is the central information gateway for ORX sectors, project updates and confirmed access links.","languageOpen":"Language","languageTitle":"Choose your language","languageClose":"Close","sectorAppsDesc":"Telegram mining bot first; more ORX apps planned.","sectorGamesDesc":"ORX: ETERNAL DOMINION — strategy game in development.","sectorTokenDesc":"Fixed 99M maximum supply and defined token allocations.","sectorTechDesc":"Software systems, AI research, automation and security.","sectorAcademyDesc":"Digital skills, practical guides and learning resources.","sectorProjectsDesc":"Independent initiatives and future ORX ventures.","tokenPoint4":"Liquidity & Markets: 15% — 14,850,000 ORX.","tokenPoint5":"Development & Security: 10% — 9,900,000 ORX.","tokenPoint6":"Marketing & Partnerships: 5% — 4,950,000 ORX.","tokenPoint7":"The token design has a fixed 99,000,000 ORX maximum and does not include a future minting mechanism.","gamePoint4":"The hero equipment system has eight equipment slots.","gamePoint5":"Alliance Credits are a separate in-game currency used only for alliance systems and the alliance store."},"ar":{"sectorTokenLabel":"عملة ORX","sectorGamesLabel":"ألعاب ORX","sectorAppsLabel":"تطبيقات ORX","sectorTechLabel":"تقنية ORX والذكاء الاصطناعي","sectorAcademyLabel":"أكاديمية ORX","sectorProjectsLabel":"مشاريع ORX","backHome":"العودة إلى الصفحة الرئيسية ←","openMiningBot":"افتح بوت تعدين ORX على تيليجرام ←","tokenIntro":"عملة ORX هي الأصل الرقمي الأساسي المصمم لدعم الاستخدام والمشاركة في منتجات ORX وخدماتها المؤهلة.","tokenPoint1":"الحد الأقصى الثابت للمعروض: 99,000,000 ORX.","tokenPoint2":"تخصيص تعدين المجتمع: 70% من إجمالي المعروض الأقصى.","tokenPoint3":"مخصصة للاستخدام في تطبيقات المنظومة وألعابها وخدماتها المؤهلة.","tokenNote":"صُممت ORX لتوفير منفعة داخل المنظومة. لا يوجد وعد بسعر سوقي أو عائد أو إدراج في منصة تداول.","gameIntro":"ORX: ETERNAL DOMINION هي اللعبة الاستراتيجية الرئيسية ضمن قطاع ORX GAMES.","gamePoint1":"بناء إمبراطورية وتطويرها وإدارة الموارد والتقدم عبر أنظمة استراتيجية.","gamePoint2":"يتضمن توجه المشروع الأبطال والمعدات والتحالفات وتجربة لعب استراتيجية واسعة.","gamePoint3":"يجري تطوير اللعبة كمشروع مستقل ببنية تقنية خاصة به.","gameNote":"التطوير مستمر، ولا تتوفر حتى الآن نسخة عامة قابلة للعب.","appsIntro":"يجمع قطاع ORX APPS منتجات رقمية عملية تهدف إلى تلبية الاحتياجات اليومية وتسهيل الوصول إلى المنظومة.","appsPoint1":"تطبيقات وأدوات رقمية مفيدة.","appsPoint2":"تجربة استخدام متناسقة على الهاتف والحاسوب.","appsPoint3":"ربط بخدمات ORX عندما يحقق ذلك قيمة فعلية.","appsNote":"ستُعرض التطبيقات هنا عند تأكيد جاهزية إصداراتها.","techIntro":"يستكشف قطاع ORX TECHNOLOGY & AI الأسس التقنية التي قد تدعم منتجات ORX المستقبلية.","techPoint1":"هندسة البرمجيات وبنية الأنظمة المعيارية.","techPoint2":"الأتمتة المسؤولة وتطبيقات الذكاء الاصطناعي.","techPoint3":"الأمن والموثوقية وقابلية الصيانة كمبادئ أساسية.","techNote":"هذه توجهات تطويرية وليست ادعاءً بأن جميع القدرات منشورة حالياً.","academyIntro":"تهدف ORX ACADEMY إلى جعل المعرفة العملية والمهارات الرقمية أكثر إتاحة.","academyPoint1":"مسارات تعلم في التكنولوجيا والإبداع الرقمي.","academyPoint2":"أدلة وشروحات وموارد تعليمية قائمة على المشاريع.","academyPoint3":"تبادل المعرفة داخل المجتمع مع توفر المحتوى التعليمي.","academyNote":"سيُعلن عن الدورات والمواد التعليمية عند جاهزيتها.","projectsIntro":"يمثل ORX PROJECTS محفظة المبادرات الجديدة والمشاريع المستقلة ضمن هوية ORX GENERATION.","projectsPoint1":"عرض أهداف المشاريع وتقدمها ومعلومات إصداراتها المؤكدة.","projectsPoint2":"إتاحة التعاون مع المطورين والشركاء الاستراتيجيين.","projectsPoint3":"تحديد نطاق كل مشروع وأنظمته التقنية بوضوح.","projectsNote":"هذا الموقع هو البوابة المركزية لمعلومات قطاعات ORX وتحديثات المشاريع وروابط الوصول المؤكدة.","languageOpen":"اللغة","languageTitle":"اختر لغتك","languageClose":"إغلاق","sectorAppsDesc":"بوت التعدين على تيليجرام أولاً، مع تطبيقات ORX أخرى مستقبلاً.","sectorGamesDesc":"ORX: ETERNAL DOMINION — لعبة استراتيجية قيد التطوير.","sectorTokenDesc":"حد أقصى ثابت قدره 99 مليون ORX وتوزيع محدد للعملة.","sectorTechDesc":"أنظمة البرمجيات وأبحاث الذكاء الاصطناعي والأتمتة والأمن.","sectorAcademyDesc":"المهارات الرقمية والأدلة العملية وموارد التعلم.","sectorProjectsDesc":"مبادرات مستقلة ومشاريع ORX مستقبلية.","tokenPoint4":"السيولة والأسواق: 15% — 14,850,000 ORX.","tokenPoint5":"التطوير والأمن: 10% — 9,900,000 ORX.","tokenPoint6":"التسويق والشراكات: 5% — 4,950,000 ORX.","tokenPoint7":"تصميم العملة قائم على حد أقصى ثابت قدره 99,000,000 ORX ولا يتضمن آلية لإصدار وحدات جديدة مستقبلاً.","gamePoint4":"يتضمن نظام معدات البطل ثماني خانات للتجهيز.","gamePoint5":"اعتمادات التحالف عملة مستقلة داخل اللعبة، تُستخدم حصراً في أنظمة التحالف ومتجره."},"ru":{"sectorTokenLabel":"ТОКЕН ORX","sectorGamesLabel":"ИГРЫ ORX","sectorAppsLabel":"ПРИЛОЖЕНИЯ ORX","sectorTechLabel":"ТЕХНОЛОГИИ И ИИ ORX","sectorAcademyLabel":"АКАДЕМИЯ ORX","sectorProjectsLabel":"ПРОЕКТЫ ORX","backHome":"← На главную","openMiningBot":"Открыть Telegram-бот майнинга ORX →","tokenIntro":"ORX — основной цифровой актив для использования в подходящих продуктах и сервисах ORX.","tokenPoint1":"Фиксированный максимальный объём: 99 000 000 ORX.","tokenPoint2":"Доля Community Mining: 70% максимального объёма.","tokenPoint3":"Предназначен для использования в приложениях, играх и сервисах экосистемы.","tokenNote":"ORX создаётся для полезного применения в экосистеме. Цена, доходность и листинг не гарантируются.","gameIntro":"ORX: ETERNAL DOMINION — ключевой стратегический игровой проект ORX Games.","gamePoint1":"Создание и развитие империи, управление ресурсами и стратегическое развитие.","gamePoint2":"В проект входят герои, экипировка, альянсы и масштабный стратегический игровой процесс.","gamePoint3":"Игра разрабатывается как независимый проект со своей технической инфраструктурой.","gameNote":"Разработка продолжается. Публичная игровая версия пока недоступна.","appsIntro":"ORX Apps объединяет практичные цифровые продукты для повседневных задач и доступа к экосистеме.","appsPoint1":"Полезные приложения и цифровые инструменты.","appsPoint2":"Единый удобный интерфейс на телефонах и компьютерах.","appsPoint3":"Интеграция с сервисами ORX там, где это приносит пользу.","appsNote":"Приложения появятся здесь после подтверждения готовности к выпуску.","techIntro":"ORX Technology & AI исследует техническую основу будущих продуктов ORX.","techPoint1":"Разработка ПО и модульная архитектура систем.","techPoint2":"Ответственная автоматизация и прикладной искусственный интеллект.","techPoint3":"Безопасность, надёжность и удобство сопровождения.","techNote":"Это направления разработки, а не утверждение, что все функции уже запущены.","academyIntro":"ORX Academy стремится сделать практические знания и цифровые навыки доступнее.","academyPoint1":"Учебные направления в технологиях и цифровом творчестве.","academyPoint2":"Руководства, объяснения и обучение на основе проектов.","academyPoint3":"Обмен знаниями в сообществе по мере появления материалов.","academyNote":"О курсах и учебных материалах будет объявлено после подготовки.","projectsIntro":"ORX Projects — портфель новых инициатив и независимых проектов под брендом ORX GENERATION.","projectsPoint1":"Публикация целей, хода работы и подтверждённой информации о выпуске.","projectsPoint2":"Сотрудничество с разработчиками и стратегическими партнёрами.","projectsPoint3":"Чёткое определение масштаба и технических систем каждого проекта.","projectsNote":"Сайт служит центральным источником информации о направлениях ORX, проектах и подтверждённых ссылках.","languageOpen":"Язык","languageTitle":"Выберите язык","languageClose":"Закрыть","sectorAppsDesc":"Сначала бот майнинга в Telegram; другие приложения ORX появятся позже.","sectorGamesDesc":"ORX: ETERNAL DOMINION — стратегическая игра в разработке.","sectorTokenDesc":"Фиксированный максимум 99 млн ORX и определённое распределение.","sectorTechDesc":"Программные системы, исследования ИИ, автоматизация и безопасность.","sectorAcademyDesc":"Цифровые навыки, практические руководства и учебные материалы.","sectorProjectsDesc":"Независимые инициативы и будущие проекты ORX.","tokenPoint4":"Ликвидность и рынки: 15% — 14 850 000 ORX.","tokenPoint5":"Разработка и безопасность: 10% — 9 900 000 ORX.","tokenPoint6":"Маркетинг и партнёрства: 5% — 4 950 000 ORX.","tokenPoint7":"Дизайн токена предусматривает фиксированный максимум 99 000 000 ORX и не включает механизм будущей дополнительной эмиссии.","gamePoint4":"Система экипировки героя включает восемь слотов.","gamePoint5":"Alliance Credits — отдельная игровая валюта только для систем альянса и его магазина."},"es":{"sectorTokenLabel":"TOKEN ORX","sectorGamesLabel":"JUEGOS ORX","sectorAppsLabel":"APLICACIONES ORX","sectorTechLabel":"TECNOLOGÍA E IA ORX","sectorAcademyLabel":"ACADEMIA ORX","sectorProjectsLabel":"PROYECTOS ORX","backHome":"← Volver al inicio","openMiningBot":"Abrir el bot de minería ORX en Telegram →","tokenIntro":"ORX es el activo digital principal diseñado para ofrecer utilidad y participación en los productos y servicios compatibles de ORX.","tokenPoint1":"Suministro máximo fijo: 99.000.000 ORX.","tokenPoint2":"Asignación a minería comunitaria: 70% del suministro máximo.","tokenPoint3":"Previsto para aplicaciones, juegos y servicios elegibles del ecosistema.","tokenNote":"ORX está diseñado para aportar utilidad al ecosistema. No se promete precio, rentabilidad ni cotización.","gameIntro":"ORX: ETERNAL DOMINION es el principal proyecto de estrategia del sector ORX Games.","gamePoint1":"Construir y desarrollar un imperio, gestionar recursos y avanzar mediante sistemas estratégicos.","gamePoint2":"El proyecto contempla héroes, equipamiento, alianzas y estrategia a gran escala.","gamePoint3":"El juego se desarrolla como proyecto independiente con infraestructura propia.","gameNote":"El desarrollo continúa. Todavía no hay una versión pública jugable.","appsIntro":"ORX Apps reúne productos digitales prácticos para resolver necesidades cotidianas y facilitar el acceso al ecosistema.","appsPoint1":"Aplicaciones y herramientas digitales útiles.","appsPoint2":"Experiencia coherente en móviles y ordenadores.","appsPoint3":"Conexiones con servicios ORX cuando aporten valor real.","appsNote":"Las aplicaciones se presentarán cuando su lanzamiento esté confirmado.","techIntro":"ORX Technology & AI explora las bases técnicas que podrán respaldar futuros productos ORX.","techPoint1":"Ingeniería de software y arquitectura modular.","techPoint2":"Automatización responsable e inteligencia artificial aplicada.","techPoint3":"Seguridad, fiabilidad y facilidad de mantenimiento.","techNote":"Son líneas de desarrollo, no afirmaciones de que todas las capacidades estén desplegadas.","academyIntro":"ORX Academy busca facilitar el acceso al conocimiento práctico y las competencias digitales.","academyPoint1":"Itinerarios de aprendizaje tecnológico y creación digital.","academyPoint2":"Guías, explicaciones y recursos de aprendizaje basados en proyectos.","academyPoint3":"Intercambio de conocimientos cuando haya contenido disponible.","academyNote":"Los cursos y materiales se anunciarán cuando estén preparados.","projectsIntro":"ORX Projects reúne nuevas iniciativas y proyectos independientes bajo la identidad ORX GENERATION.","projectsPoint1":"Presentar objetivos, avances e información de lanzamientos verificada.","projectsPoint2":"Facilitar la colaboración con creadores y socios estratégicos.","projectsPoint3":"Definir claramente el alcance y los sistemas técnicos de cada proyecto.","projectsNote":"Este sitio es el punto central de información sobre los sectores ORX, sus avances y enlaces confirmados.","languageOpen":"Idioma","languageTitle":"Elige tu idioma","languageClose":"Cerrar","sectorAppsDesc":"Primero, el bot de minería de Telegram; después, más apps ORX.","sectorGamesDesc":"ORX: ETERNAL DOMINION — juego de estrategia en desarrollo.","sectorTokenDesc":"Máximo fijo de 99 millones de ORX y distribución definida.","sectorTechDesc":"Sistemas de software, investigación en IA, automatización y seguridad.","sectorAcademyDesc":"Competencias digitales, guías prácticas y recursos de aprendizaje.","sectorProjectsDesc":"Iniciativas independientes y futuros proyectos ORX.","tokenPoint4":"Liquidez y mercados: 15% — 14.850.000 ORX.","tokenPoint5":"Desarrollo y seguridad: 10% — 9.900.000 ORX.","tokenPoint6":"Marketing y alianzas: 5% — 4.950.000 ORX.","tokenPoint7":"El diseño del token fija un máximo de 99.000.000 ORX y no incluye un mecanismo de emisión futura.","gamePoint4":"El sistema de equipo del héroe cuenta con ocho espacios.","gamePoint5":"Alliance Credits es una moneda independiente del juego, utilizada solo en los sistemas y la tienda de alianzas."},"fr":{"sectorTokenLabel":"JETON ORX","sectorGamesLabel":"JEUX ORX","sectorAppsLabel":"APPLICATIONS ORX","sectorTechLabel":"TECHNOLOGIE ET IA ORX","sectorAcademyLabel":"ACADÉMIE ORX","sectorProjectsLabel":"PROJETS ORX","backHome":"← Retour à l’accueil","openMiningBot":"Ouvrir le bot de minage ORX sur Telegram →","tokenIntro":"ORX est l’actif numérique central conçu pour soutenir l’utilité et la participation dans les produits et services ORX éligibles.","tokenPoint1":"Offre maximale fixe : 99 000 000 ORX.","tokenPoint2":"Allocation au minage communautaire : 70 % de l’offre maximale.","tokenPoint3":"Prévu pour les applications, jeux et services éligibles de l’écosystème.","tokenNote":"ORX vise une utilité au sein de l’écosystème. Aucun prix, rendement ou référencement n’est promis.","gameIntro":"ORX: ETERNAL DOMINION est le projet de stratégie phare du secteur ORX Games.","gamePoint1":"Construire et développer un empire, gérer les ressources et progresser grâce à des systèmes stratégiques.","gamePoint2":"Le projet comprend des héros, équipements, alliances et une stratégie à grande échelle.","gamePoint3":"Le jeu est développé comme un projet indépendant avec sa propre infrastructure technique.","gameNote":"Le développement est en cours. Aucune version publique jouable n’est encore disponible.","appsIntro":"ORX Apps rassemble des produits numériques pratiques pour répondre aux besoins quotidiens et faciliter l’accès à l’écosystème.","appsPoint1":"Applications et outils numériques utiles.","appsPoint2":"Expérience cohérente sur mobile et ordinateur.","appsPoint3":"Connexions aux services ORX lorsqu’elles apportent une réelle valeur.","appsNote":"Les applications seront présentées lorsque leur disponibilité sera confirmée.","techIntro":"ORX Technology & AI explore les fondations techniques susceptibles de soutenir les futurs produits ORX.","techPoint1":"Ingénierie logicielle et architecture modulaire.","techPoint2":"Automatisation responsable et intelligence artificielle appliquée.","techPoint3":"Sécurité, fiabilité et facilité de maintenance.","techNote":"Il s’agit d’axes de développement, et non d’affirmations de déploiement complet.","academyIntro":"ORX Academy souhaite rendre les connaissances pratiques et les compétences numériques plus accessibles.","academyPoint1":"Parcours d’apprentissage en technologie et création numérique.","academyPoint2":"Guides, explications et ressources pédagogiques par projet.","academyPoint3":"Partage des connaissances lorsque les contenus seront disponibles.","academyNote":"Les cours et ressources seront annoncés lorsqu’ils seront prêts.","projectsIntro":"ORX Projects rassemble de nouvelles initiatives et des projets indépendants sous l’identité ORX GENERATION.","projectsPoint1":"Présenter les objectifs, l’avancement et les informations de sortie vérifiées.","projectsPoint2":"Favoriser la collaboration avec les créateurs et partenaires stratégiques.","projectsPoint3":"Définir clairement le périmètre et les systèmes techniques de chaque projet.","projectsNote":"Ce site centralise les informations sur les secteurs ORX, les projets et les liens d’accès confirmés.","languageOpen":"Langue","languageTitle":"Choisissez votre langue","languageClose":"Fermer","sectorAppsDesc":"D’abord le bot de minage Telegram, puis d’autres applications ORX.","sectorGamesDesc":"ORX: ETERNAL DOMINION — jeu de stratégie en développement.","sectorTokenDesc":"Plafond fixe de 99 millions d’ORX et répartition définie.","sectorTechDesc":"Systèmes logiciels, recherche en IA, automatisation et sécurité.","sectorAcademyDesc":"Compétences numériques, guides pratiques et ressources pédagogiques.","sectorProjectsDesc":"Initiatives indépendantes et futurs projets ORX.","tokenPoint4":"Liquidité et marchés : 15 % — 14 850 000 ORX.","tokenPoint5":"Développement et sécurité : 10 % — 9 900 000 ORX.","tokenPoint6":"Marketing et partenariats : 5 % — 4 950 000 ORX.","tokenPoint7":"La conception du jeton fixe un maximum de 99 000 000 ORX et ne prévoit aucun mécanisme d’émission future.","gamePoint4":"Le système d’équipement du héros comprend huit emplacements.","gamePoint5":"Alliance Credits est une monnaie distincte du jeu, utilisée uniquement pour les systèmes et la boutique des alliances."},"de":{"sectorTokenLabel":"ORX-TOKEN","sectorGamesLabel":"ORX-SPIELE","sectorAppsLabel":"ORX-APPS","sectorTechLabel":"ORX-TECHNOLOGIE & KI","sectorAcademyLabel":"ORX-AKADEMIE","sectorProjectsLabel":"ORX-PROJEKTE","backHome":"← Zur Startseite","openMiningBot":"ORX-Mining-Bot auf Telegram öffnen →","tokenIntro":"ORX ist der zentrale digitale Vermögenswert für die Nutzung geeigneter ORX-Produkte und -Dienste.","tokenPoint1":"Festes maximales Angebot: 99.000.000 ORX.","tokenPoint2":"Anteil für Community Mining: 70 % des maximalen Angebots.","tokenPoint3":"Vorgesehen für geeignete Apps, Spiele und Dienste des Ökosystems.","tokenNote":"ORX dient dem Nutzen innerhalb des Ökosystems. Preis, Rendite oder Börsenlisting werden nicht versprochen.","gameIntro":"ORX: ETERNAL DOMINION ist das führende Strategiespielprojekt im Bereich ORX Games.","gamePoint1":"Ein Imperium aufbauen und entwickeln, Ressourcen verwalten und strategisch vorankommen.","gamePoint2":"Das Projekt umfasst Helden, Ausrüstung, Allianzen und groß angelegtes Strategiespiel.","gamePoint3":"Das Spiel wird unabhängig mit eigener technischer Infrastruktur entwickelt.","gameNote":"Die Entwicklung läuft. Eine öffentliche spielbare Version ist noch nicht verfügbar.","appsIntro":"ORX Apps bündelt praktische digitale Produkte für alltägliche Aufgaben und einen leichteren Zugang zum Ökosystem.","appsPoint1":"Nützliche Anwendungen und digitale Werkzeuge.","appsPoint2":"Einheitliche Nutzung auf Mobilgeräten und Desktop.","appsPoint3":"Anbindung an ORX-Dienste, wenn sie echten Mehrwert bietet.","appsNote":"Apps werden hier vorgestellt, sobald ihre Veröffentlichung bestätigt ist.","techIntro":"ORX Technology & AI erforscht technische Grundlagen für zukünftige ORX-Produkte.","techPoint1":"Softwareentwicklung und modulare Systemarchitektur.","techPoint2":"Verantwortungsvolle Automatisierung und angewandte KI.","techPoint3":"Sicherheit, Zuverlässigkeit und Wartbarkeit als Grundprinzipien.","techNote":"Dies sind Entwicklungsrichtungen, keine Behauptung bereits bereitgestellter Funktionen.","academyIntro":"ORX Academy möchte praktisches Wissen und digitale Fähigkeiten zugänglicher machen.","academyPoint1":"Lernpfade für Technologie und digitale Gestaltung.","academyPoint2":"Anleitungen, Erklärungen und projektbasiertes Lernen.","academyPoint3":"Wissensaustausch in der Community, sobald Inhalte verfügbar sind.","academyNote":"Kurse und Lernmaterialien werden angekündigt, sobald sie bereit sind.","projectsIntro":"ORX Projects bündelt neue Vorhaben und unabhängige Projekte unter der Marke ORX GENERATION.","projectsPoint1":"Projektziele, Fortschritte und bestätigte Veröffentlichungsinformationen darstellen.","projectsPoint2":"Zusammenarbeit mit Entwicklern und strategischen Partnern ermöglichen.","projectsPoint3":"Umfang und technische Systeme jedes Projekts klar definieren.","projectsNote":"Diese Website ist die zentrale Informationsstelle für ORX-Bereiche, Projektupdates und bestätigte Links.","languageOpen":"Sprache","languageTitle":"Sprache auswählen","languageClose":"Schließen","sectorAppsDesc":"Zuerst der Telegram-Mining-Bot, später weitere ORX-Apps.","sectorGamesDesc":"ORX: ETERNAL DOMINION — Strategiespiel in Entwicklung.","sectorTokenDesc":"Festes Maximum von 99 Millionen ORX und definierte Verteilung.","sectorTechDesc":"Softwaresysteme, KI-Forschung, Automatisierung und Sicherheit.","sectorAcademyDesc":"Digitale Kompetenzen, praktische Leitfäden und Lernressourcen.","sectorProjectsDesc":"Unabhängige Initiativen und zukünftige ORX-Projekte.","tokenPoint4":"Liquidität und Märkte: 15 % — 14.850.000 ORX.","tokenPoint5":"Entwicklung und Sicherheit: 10 % — 9.900.000 ORX.","tokenPoint6":"Marketing und Partnerschaften: 5 % — 4.950.000 ORX.","tokenPoint7":"Das Token-Design legt ein festes Maximum von 99.000.000 ORX fest und enthält keinen Mechanismus für zukünftige zusätzliche Ausgabe.","gamePoint4":"Das Heldenausrüstungssystem verfügt über acht Ausrüstungsplätze.","gamePoint5":"Alliance Credits ist eine separate Spielwährung, die nur für Allianzsysteme und den Allianzladen verwendet wird."},"tr":{"sectorTokenLabel":"ORX TOKEN","sectorGamesLabel":"ORX OYUNLARI","sectorAppsLabel":"ORX UYGULAMALARI","sectorTechLabel":"ORX TEKNOLOJİ VE YAPAY ZEKÂ","sectorAcademyLabel":"ORX AKADEMİ","sectorProjectsLabel":"ORX PROJELERİ","backHome":"← Ana sayfaya dön","openMiningBot":"ORX Telegram madencilik botunu aç →","tokenIntro":"ORX, uygun ORX ürün ve hizmetlerinde kullanım ve katılım sağlamak üzere tasarlanmış temel dijital varlıktır.","tokenPoint1":"Sabit maksimum arz: 99.000.000 ORX.","tokenPoint2":"Topluluk madenciliği payı: maksimum arzın %70’i.","tokenPoint3":"Ekosistemin uygun uygulama, oyun ve hizmetlerinde kullanım için tasarlanmıştır.","tokenNote":"ORX ekosistem içi fayda için tasarlanmıştır. Fiyat, getiri veya borsa listelemesi vaat edilmez.","gameIntro":"ORX: ETERNAL DOMINION, ORX Games bölümünün amiral gemisi strateji oyunudur.","gamePoint1":"Bir imparatorluk kurup geliştirmek, kaynakları yönetmek ve stratejik sistemlerde ilerlemek.","gamePoint2":"Proje kahramanlar, ekipmanlar, ittifaklar ve geniş ölçekli stratejik oynanış içerir.","gamePoint3":"Oyun kendi teknik altyapısına sahip bağımsız bir proje olarak geliştirilmektedir.","gameNote":"Geliştirme sürüyor. Henüz herkese açık oynanabilir sürüm yok.","appsIntro":"ORX Apps, günlük ihtiyaçları karşılayan ve ekosisteme erişimi kolaylaştıran dijital ürünleri bir araya getirir.","appsPoint1":"Yararlı uygulamalar ve dijital araçlar.","appsPoint2":"Mobil ve masaüstünde tutarlı kullanım deneyimi.","appsPoint3":"Gerçek değer sağladığında ORX hizmetleriyle bağlantı.","appsNote":"Uygulamalar, yayın durumları doğrulandığında burada tanıtılacaktır.","techIntro":"ORX Technology & AI, gelecekteki ORX ürünlerini destekleyebilecek teknik temelleri araştırır.","techPoint1":"Yazılım mühendisliği ve modüler sistem mimarisi.","techPoint2":"Sorumlu otomasyon ve uygulamalı yapay zekâ.","techPoint3":"Güvenlik, güvenilirlik ve sürdürülebilir bakım temel ilkelerdir.","techNote":"Bunlar geliştirme alanlarıdır; tüm özelliklerin kullanıma sunulduğu iddiası değildir.","academyIntro":"ORX Academy, pratik bilgi ve dijital becerilere erişimi kolaylaştırmayı amaçlar.","academyPoint1":"Teknoloji ve dijital üretim öğrenme yolları.","academyPoint2":"Kılavuzlar, açıklamalar ve proje tabanlı öğrenme kaynakları.","academyPoint3":"Eğitim içerikleri hazır oldukça topluluk içinde bilgi paylaşımı.","academyNote":"Kurslar ve eğitim materyalleri hazır olduğunda duyurulacaktır.","projectsIntro":"ORX Projects, ORX GENERATION kimliği altındaki yeni girişimleri ve bağımsız projeleri bir araya getirir.","projectsPoint1":"Proje hedeflerini, ilerlemeyi ve doğrulanmış yayın bilgilerini sunmak.","projectsPoint2":"Geliştiriciler ve stratejik ortaklarla iş birliğini desteklemek.","projectsPoint3":"Her projenin kapsamını ve teknik sistemlerini açıkça tanımlamak.","projectsNote":"Bu site ORX alanları, proje güncellemeleri ve doğrulanmış erişim bağlantıları için merkezi bilgi noktasıdır.","languageOpen":"Dil","languageTitle":"Dilini seç","languageClose":"Kapat","sectorAppsDesc":"Önce Telegram madencilik botu; ileride başka ORX uygulamaları.","sectorGamesDesc":"ORX: ETERNAL DOMINION — geliştirilmekte olan strateji oyunu.","sectorTokenDesc":"99 milyon sabit üst arz ve tanımlı token dağılımı.","sectorTechDesc":"Yazılım sistemleri, yapay zekâ araştırması, otomasyon ve güvenlik.","sectorAcademyDesc":"Dijital beceriler, pratik rehberler ve öğrenme kaynakları.","sectorProjectsDesc":"Bağımsız girişimler ve gelecekteki ORX projeleri.","tokenPoint4":"Likidite ve Piyasalar: %15 — 14.850.000 ORX.","tokenPoint5":"Geliştirme ve Güvenlik: %10 — 9.900.000 ORX.","tokenPoint6":"Pazarlama ve Ortaklıklar: %5 — 4.950.000 ORX.","tokenPoint7":"Token tasarımı 99.000.000 ORX sabit üst arzını esas alır ve gelecekte ek basım mekanizması içermez.","gamePoint4":"Kahraman ekipman sistemi sekiz ekipman yuvasına sahiptir.","gamePoint5":"Alliance Credits, yalnızca ittifak sistemleri ve ittifak mağazasında kullanılan ayrı bir oyun içi para birimidir."},"fa":{"sectorTokenLabel":"توکن ORX","sectorGamesLabel":"بازی‌های ORX","sectorAppsLabel":"برنامه‌های ORX","sectorTechLabel":"فناوری و هوش مصنوعی ORX","sectorAcademyLabel":"آکادمی ORX","sectorProjectsLabel":"پروژه‌های ORX","backHome":"→ بازگشت به صفحه اصلی","openMiningBot":"باز کردن ربات استخراج ORX در تلگرام ←","tokenIntro":"ORX دارایی دیجیتال اصلی است که برای کاربرد و مشارکت در محصولات و خدمات واجد شرایط ORX طراحی شده است.","tokenPoint1":"حداکثر عرضه ثابت: ۹۹٬۰۰۰٬۰۰۰ ORX.","tokenPoint2":"سهم استخراج جامعه: ۷۰٪ از حداکثر عرضه.","tokenPoint3":"برای استفاده در برنامه‌ها، بازی‌ها و خدمات واجد شرایط اکوسیستم در نظر گرفته شده است.","tokenNote":"ORX برای کاربرد در اکوسیستم طراحی شده است؛ قیمت، بازده یا فهرست‌شدن در صرافی تضمین نمی‌شود.","gameIntro":"ORX: ETERNAL DOMINION پروژه شاخص بازی راهبردی در بخش ORX Games است.","gamePoint1":"ساخت و توسعه امپراتوری، مدیریت منابع و پیشرفت در سامانه‌های راهبردی.","gamePoint2":"این پروژه شامل قهرمانان، تجهیزات، اتحادها و بازی راهبردی گسترده است.","gamePoint3":"بازی به‌صورت پروژه‌ای مستقل با زیرساخت فنی اختصاصی توسعه می‌یابد.","gameNote":"توسعه ادامه دارد و هنوز نسخه عمومی قابل بازی منتشر نشده است.","appsIntro":"ORX Apps محصولات دیجیتال کاربردی را برای نیازهای روزمره و دسترسی آسان‌تر به اکوسیستم گرد هم می‌آورد.","appsPoint1":"برنامه‌ها و ابزارهای دیجیتال مفید.","appsPoint2":"تجربه‌ای یکپارچه در تلفن همراه و رایانه.","appsPoint3":"اتصال به خدمات ORX در صورت ایجاد ارزش واقعی.","appsNote":"برنامه‌ها پس از تأیید وضعیت انتشار در اینجا معرفی می‌شوند.","techIntro":"ORX Technology & AI زیرساخت‌های فنی پشتیبان محصولات آینده ORX را بررسی می‌کند.","techPoint1":"مهندسی نرم‌افزار و معماری ماژولار سامانه‌ها.","techPoint2":"خودکارسازی مسئولانه و هوش مصنوعی کاربردی.","techPoint3":"امنیت، قابلیت اطمینان و نگهداری‌پذیری به‌عنوان اصول بنیادین.","techNote":"این‌ها مسیرهای توسعه‌اند، نه ادعای فعال‌بودن همه قابلیت‌ها.","academyIntro":"ORX Academy قصد دارد دسترسی به دانش عملی و مهارت‌های دیجیتال را آسان‌تر کند.","academyPoint1":"مسیرهای یادگیری فناوری و آفرینش دیجیتال.","academyPoint2":"راهنماها، توضیحات و منابع آموزشی مبتنی بر پروژه.","academyPoint3":"اشتراک دانش در جامعه با آماده‌شدن محتوای آموزشی.","academyNote":"دوره‌ها و منابع آموزشی پس از آماده‌شدن اعلام می‌شوند.","projectsIntro":"ORX Projects مجموعه‌ای از ابتکارها و پروژه‌های مستقل با هویت ORX GENERATION است.","projectsPoint1":"ارائه اهداف پروژه، پیشرفت و اطلاعات تأییدشده انتشار.","projectsPoint2":"فراهم‌کردن همکاری با سازندگان و شرکای راهبردی.","projectsPoint3":"تعریف روشن دامنه و سامانه‌های فنی هر پروژه.","projectsNote":"این وب‌سایت درگاه مرکزی اطلاعات بخش‌های ORX، به‌روزرسانی پروژه‌ها و پیوندهای تأییدشده است.","languageOpen":"زبان","languageTitle":"زبان را انتخاب کنید","languageClose":"بستن","sectorAppsDesc":"ابتدا ربات استخراج تلگرام؛ سپس برنامه‌های بیشتر ORX.","sectorGamesDesc":"ORX: ETERNAL DOMINION — بازی راهبردی در حال توسعه.","sectorTokenDesc":"حداکثر ثابت ۹۹ میلیون ORX و تخصیص مشخص توکن.","sectorTechDesc":"سامانه‌های نرم‌افزاری، پژوهش هوش مصنوعی، خودکارسازی و امنیت.","sectorAcademyDesc":"مهارت‌های دیجیتال، راهنماهای عملی و منابع آموزشی.","sectorProjectsDesc":"ابتکارهای مستقل و پروژه‌های آینده ORX.","tokenPoint4":"نقدینگی و بازارها: ۱۵٪ — ۱۴٬۸۵۰٬۰۰۰ ORX.","tokenPoint5":"توسعه و امنیت: ۱۰٪ — ۹٬۹۰۰٬۰۰۰ ORX.","tokenPoint6":"بازاریابی و مشارکت‌ها: ۵٪ — ۴٬۹۵۰٬۰۰۰ ORX.","tokenPoint7":"طراحی توکن حداکثر ثابت ۹۹٬۰۰۰٬۰۰۰ ORX را تعیین می‌کند و سازوکار صدور اضافی در آینده ندارد.","gamePoint4":"سامانه تجهیزات قهرمان دارای هشت جایگاه تجهیزات است.","gamePoint5":"Alliance Credits ارزی مستقل درون بازی است که فقط برای سامانه‌ها و فروشگاه اتحاد استفاده می‌شود."},"hi":{"sectorTokenLabel":"ORX टोकन","sectorGamesLabel":"ORX गेम्स","sectorAppsLabel":"ORX ऐप्स","sectorTechLabel":"ORX तकनीक और AI","sectorAcademyLabel":"ORX अकादमी","sectorProjectsLabel":"ORX परियोजनाएँ","backHome":"← मुख्य पृष्ठ पर लौटें","openMiningBot":"ORX Telegram माइनिंग बॉट खोलें →","tokenIntro":"ORX एक मुख्य डिजिटल परिसंपत्ति है, जिसे उपयुक्त ORX उत्पादों और सेवाओं में उपयोगिता और भागीदारी के लिए बनाया गया है।","tokenPoint1":"निश्चित अधिकतम आपूर्ति: 99,000,000 ORX।","tokenPoint2":"कम्युनिटी माइनिंग आवंटन: अधिकतम आपूर्ति का 70%।","tokenPoint3":"इकोसिस्टम के उपयुक्त ऐप्स, गेम और सेवाओं में उपयोग के लिए निर्धारित।","tokenNote":"ORX इकोसिस्टम में उपयोगिता के लिए बनाया गया है। कीमत, लाभ या एक्सचेंज लिस्टिंग का वादा नहीं है।","gameIntro":"ORX: ETERNAL DOMINION, ORX Games क्षेत्र का प्रमुख रणनीति गेम प्रोजेक्ट है।","gamePoint1":"साम्राज्य बनाना और विकसित करना, संसाधनों का प्रबंधन और रणनीतिक प्रणालियों में आगे बढ़ना।","gamePoint2":"इस परियोजना में हीरो, उपकरण, गठबंधन और बड़े स्तर का रणनीतिक गेमप्ले शामिल है।","gamePoint3":"गेम अपनी तकनीकी संरचना के साथ स्वतंत्र परियोजना के रूप में विकसित हो रहा है।","gameNote":"विकास जारी है। अभी कोई सार्वजनिक रूप से खेलने योग्य संस्करण उपलब्ध नहीं है।","appsIntro":"ORX Apps रोज़मर्रा की ज़रूरतों और इकोसिस्टम तक आसान पहुँच के लिए उपयोगी डिजिटल उत्पाद एकत्र करता है।","appsPoint1":"उपयोगी ऐप्स और डिजिटल टूल।","appsPoint2":"मोबाइल और डेस्कटॉप पर एकसमान अनुभव।","appsPoint3":"जहाँ वास्तविक लाभ हो, वहाँ ORX सेवाओं से जुड़ाव।","appsNote":"रिलीज़ की पुष्टि होने पर ऐप्स यहाँ प्रस्तुत किए जाएँगे।","techIntro":"ORX Technology & AI भविष्य के ORX उत्पादों को सहारा देने वाली तकनीकी नींव का अन्वेषण करता है।","techPoint1":"सॉफ़्टवेयर इंजीनियरिंग और मॉड्यूलर सिस्टम आर्किटेक्चर।","techPoint2":"ज़िम्मेदार ऑटोमेशन और अनुप्रयुक्त कृत्रिम बुद्धिमत्ता।","techPoint3":"सुरक्षा, विश्वसनीयता और रखरखाव को मूल सिद्धांत बनाना।","techNote":"ये विकास की दिशाएँ हैं, सभी क्षमताओं के पहले से लागू होने का दावा नहीं।","academyIntro":"ORX Academy व्यावहारिक ज्ञान और डिजिटल कौशल को अधिक सुलभ बनाना चाहता है।","academyPoint1":"तकनीक और डिजिटल निर्माण के सीखने के मार्ग।","academyPoint2":"गाइड, व्याख्याएँ और परियोजना-आधारित शिक्षण सामग्री।","academyPoint3":"शैक्षिक सामग्री उपलब्ध होने पर समुदाय में ज्ञान साझा करना।","academyNote":"पाठ्यक्रम और शिक्षण सामग्री तैयार होने पर घोषित की जाएगी।","projectsIntro":"ORX Projects, ORX GENERATION पहचान के अंतर्गत नई पहलों और स्वतंत्र परियोजनाओं का पोर्टफोलियो है।","projectsPoint1":"परियोजना के लक्ष्य, प्रगति और सत्यापित रिलीज़ जानकारी प्रस्तुत करना।","projectsPoint2":"निर्माताओं और रणनीतिक साझेदारों के साथ सहयोग को सक्षम करना।","projectsPoint3":"हर परियोजना के दायरे और तकनीकी प्रणालियों को स्पष्ट रखना।","projectsNote":"यह वेबसाइट ORX क्षेत्रों, परियोजना अपडेट और सत्यापित लिंक की केंद्रीय जानकारी का माध्यम है।","languageOpen":"भाषा","languageTitle":"अपनी भाषा चुनें","languageClose":"बंद करें","sectorAppsDesc":"पहले Telegram माइनिंग बॉट; आगे और ORX ऐप्स।","sectorGamesDesc":"ORX: ETERNAL DOMINION — विकासाधीन रणनीति गेम।","sectorTokenDesc":"99 मिलियन की निश्चित अधिकतम आपूर्ति और निर्धारित आवंटन।","sectorTechDesc":"सॉफ़्टवेयर सिस्टम, AI अनुसंधान, ऑटोमेशन और सुरक्षा।","sectorAcademyDesc":"डिजिटल कौशल, व्यावहारिक मार्गदर्शिकाएँ और सीखने के संसाधन।","sectorProjectsDesc":"स्वतंत्र पहल और भविष्य की ORX परियोजनाएँ।","tokenPoint4":"लिक्विडिटी और मार्केट: 15% — 14,850,000 ORX।","tokenPoint5":"विकास और सुरक्षा: 10% — 9,900,000 ORX।","tokenPoint6":"मार्केटिंग और साझेदारियाँ: 5% — 4,950,000 ORX।","tokenPoint7":"टोकन डिज़ाइन में 99,000,000 ORX की निश्चित अधिकतम आपूर्ति है और भविष्य में अतिरिक्त मिंटिंग की व्यवस्था नहीं है।","gamePoint4":"हीरो उपकरण प्रणाली में आठ उपकरण स्लॉट हैं।","gamePoint5":"Alliance Credits एक अलग इन-गेम मुद्रा है, जिसका उपयोग केवल गठबंधन प्रणालियों और स्टोर में होता है।"},"id":{"sectorTokenLabel":"TOKEN ORX","sectorGamesLabel":"GAME ORX","sectorAppsLabel":"APLIKASI ORX","sectorTechLabel":"TEKNOLOGI & AI ORX","sectorAcademyLabel":"AKADEMI ORX","sectorProjectsLabel":"PROYEK ORX","backHome":"← Kembali ke Beranda","openMiningBot":"Buka bot mining ORX di Telegram →","tokenIntro":"ORX adalah aset digital utama yang dirancang untuk mendukung kegunaan dan partisipasi pada produk serta layanan ORX yang sesuai.","tokenPoint1":"Pasokan maksimum tetap: 99.000.000 ORX.","tokenPoint2":"Alokasi Community Mining: 70% dari pasokan maksimum.","tokenPoint3":"Ditujukan untuk aplikasi, game, dan layanan ekosistem yang memenuhi syarat.","tokenNote":"ORX dirancang untuk kegunaan dalam ekosistem. Tidak ada janji harga, keuntungan, atau pencatatan bursa.","gameIntro":"ORX: ETERNAL DOMINION adalah proyek game strategi unggulan di sektor ORX Games.","gamePoint1":"Membangun dan mengembangkan imperium, mengelola sumber daya, serta maju melalui sistem strategi.","gamePoint2":"Proyek ini mencakup hero, perlengkapan, aliansi, dan permainan strategi berskala besar.","gamePoint3":"Game dikembangkan secara independen dengan infrastruktur teknisnya sendiri.","gameNote":"Pengembangan sedang berlangsung. Versi publik yang dapat dimainkan belum tersedia.","appsIntro":"ORX Apps mengumpulkan produk digital praktis untuk kebutuhan sehari-hari dan akses ekosistem yang lebih mudah.","appsPoint1":"Aplikasi dan alat digital yang berguna.","appsPoint2":"Pengalaman konsisten di ponsel dan desktop.","appsPoint3":"Terhubung ke layanan ORX jika memberikan nilai nyata.","appsNote":"Aplikasi akan ditampilkan setelah status rilisnya dikonfirmasi.","techIntro":"ORX Technology & AI mengeksplorasi fondasi teknis untuk mendukung produk ORX mendatang.","techPoint1":"Rekayasa perangkat lunak dan arsitektur sistem modular.","techPoint2":"Otomatisasi yang bertanggung jawab dan kecerdasan buatan terapan.","techPoint3":"Keamanan, keandalan, dan kemudahan pemeliharaan sebagai prinsip utama.","techNote":"Ini adalah arah pengembangan, bukan klaim bahwa semua kemampuan sudah diterapkan.","academyIntro":"ORX Academy bertujuan membuat pengetahuan praktis dan keterampilan digital lebih mudah diakses.","academyPoint1":"Jalur belajar teknologi dan kreasi digital.","academyPoint2":"Panduan, penjelasan, dan sumber belajar berbasis proyek.","academyPoint3":"Berbagi pengetahuan komunitas saat materi tersedia.","academyNote":"Kursus dan materi belajar akan diumumkan saat siap.","projectsIntro":"ORX Projects adalah portofolio usaha baru dan proyek independen di bawah identitas ORX GENERATION.","projectsPoint1":"Menyajikan tujuan proyek, kemajuan, dan informasi rilis terverifikasi.","projectsPoint2":"Mendukung kolaborasi dengan pembangun dan mitra strategis.","projectsPoint3":"Menjelaskan cakupan dan sistem teknis setiap proyek.","projectsNote":"Situs ini menjadi pusat informasi sektor ORX, pembaruan proyek, dan tautan akses terverifikasi.","languageOpen":"Bahasa","languageTitle":"Pilih bahasa","languageClose":"Tutup","sectorAppsDesc":"Pertama bot penambangan Telegram; berikutnya aplikasi ORX lainnya.","sectorGamesDesc":"ORX: ETERNAL DOMINION — game strategi yang sedang dikembangkan.","sectorTokenDesc":"Batas maksimum tetap 99 juta ORX dengan alokasi yang ditentukan.","sectorTechDesc":"Sistem perangkat lunak, riset AI, otomatisasi, dan keamanan.","sectorAcademyDesc":"Keterampilan digital, panduan praktis, dan sumber belajar.","sectorProjectsDesc":"Inisiatif independen dan proyek ORX mendatang.","tokenPoint4":"Likuiditas & Pasar: 15% — 14.850.000 ORX.","tokenPoint5":"Pengembangan & Keamanan: 10% — 9.900.000 ORX.","tokenPoint6":"Pemasaran & Kemitraan: 5% — 4.950.000 ORX.","tokenPoint7":"Desain token menetapkan batas maksimum tetap 99.000.000 ORX dan tidak mencakup mekanisme pencetakan tambahan di masa depan.","gamePoint4":"Sistem perlengkapan pahlawan memiliki delapan slot perlengkapan.","gamePoint5":"Alliance Credits adalah mata uang game terpisah yang hanya digunakan untuk sistem dan toko aliansi."},"zh":{"sectorTokenLabel":"ORX 代币","sectorGamesLabel":"ORX 游戏","sectorAppsLabel":"ORX 应用","sectorTechLabel":"ORX 技术与人工智能","sectorAcademyLabel":"ORX 学院","sectorProjectsLabel":"ORX 项目","backHome":"← 返回首页","openMiningBot":"打开 ORX Telegram 挖矿机器人 →","tokenIntro":"ORX 是核心数字资产，旨在支持符合条件的 ORX 产品和服务中的使用与参与。","tokenPoint1":"固定最大供应量：99,000,000 ORX。","tokenPoint2":"社区挖矿分配：最大供应量的 70%。","tokenPoint3":"计划用于生态系统内符合条件的应用、游戏和服务。","tokenNote":"ORX 旨在为生态系统提供实用价值，不承诺市场价格、收益或交易所上市。","gameIntro":"ORX: ETERNAL DOMINION 是 ORX Games 板块的旗舰策略游戏项目。","gamePoint1":"建立并发展帝国、管理资源，并通过策略系统不断推进。","gamePoint2":"项目方向包括英雄、装备、联盟和大型策略玩法。","gamePoint3":"游戏作为独立项目开发，拥有自己的技术基础设施。","gameNote":"项目仍在开发中，暂未提供公开可玩的版本。","appsIntro":"ORX Apps 汇集实用数字产品，满足日常需求并简化生态系统访问。","appsPoint1":"实用应用和数字工具。","appsPoint2":"在手机和桌面设备上保持一致的体验。","appsPoint3":"在确有价值时连接 ORX 服务。","appsNote":"应用将在确认发布状态后在此介绍。","techIntro":"ORX Technology & AI 探索可支持未来 ORX 产品的技术基础。","techPoint1":"软件工程与模块化系统架构。","techPoint2":"负责任的自动化与人工智能应用。","techPoint3":"将安全、可靠性和可维护性作为核心原则。","techNote":"这些是开发方向，并不表示所有能力均已部署。","academyIntro":"ORX Academy 致力于让实用知识和数字技能更容易获取。","academyPoint1":"技术与数字创作学习路径。","academyPoint2":"指南、讲解和项目式学习资源。","academyPoint3":"随着教育内容推出，在社区中分享知识。","academyNote":"课程和学习资料准备就绪后将公布。","projectsIntro":"ORX Projects 是 ORX GENERATION 品牌下新业务和独立项目的组合平台。","projectsPoint1":"展示项目目标、进展和经过确认的发布信息。","projectsPoint2":"促进与建设者及战略合作伙伴的协作。","projectsPoint3":"清晰界定每个项目的范围和技术系统。","projectsNote":"本网站是 ORX 板块信息、项目动态和已确认访问链接的中心入口。","languageOpen":"语言","languageTitle":"选择语言","languageClose":"关闭","sectorAppsDesc":"首先推出 Telegram 挖矿机器人，未来增加更多 ORX 应用。","sectorGamesDesc":"ORX: ETERNAL DOMINION — 正在开发中的策略游戏。","sectorTokenDesc":"固定 9900 万 ORX 最大供应量及明确分配方案。","sectorTechDesc":"软件系统、人工智能研究、自动化与安全。","sectorAcademyDesc":"数字技能、实用指南与学习资源。","sectorProjectsDesc":"独立计划与未来 ORX 项目。","tokenPoint4":"流动性与市场：15% — 14,850,000 ORX。","tokenPoint5":"开发与安全：10% — 9,900,000 ORX。","tokenPoint6":"营销与合作伙伴：5% — 4,950,000 ORX。","tokenPoint7":"代币设计设定固定的 99,000,000 ORX 最大供应量，不包含未来追加铸造机制。","gamePoint4":"英雄装备系统设有八个装备栏。","gamePoint5":"Alliance Credits 是独立的游戏内货币，仅用于联盟系统和联盟商店。"},"pt":{"sectorTokenLabel":"TOKEN ORX","sectorGamesLabel":"JOGOS ORX","sectorAppsLabel":"APLICATIVOS ORX","sectorTechLabel":"TECNOLOGIA E IA ORX","sectorAcademyLabel":"ACADEMIA ORX","sectorProjectsLabel":"PROJETOS ORX","backHome":"← Voltar ao início","openMiningBot":"Abrir o bot de mineração ORX no Telegram →","tokenIntro":"ORX é o ativo digital central concebido para apoiar a utilidade e a participação nos produtos e serviços ORX elegíveis.","tokenPoint1":"Oferta máxima fixa: 99.000.000 ORX.","tokenPoint2":"Alocação para mineração comunitária: 70% da oferta máxima.","tokenPoint3":"Destinado a aplicações, jogos e serviços elegíveis do ecossistema.","tokenNote":"ORX foi concebido para utilidade no ecossistema. Não há promessa de preço, retorno ou listagem.","gameIntro":"ORX: ETERNAL DOMINION é o principal projeto de estratégia do setor ORX Games.","gamePoint1":"Construir e desenvolver um império, gerir recursos e avançar por sistemas estratégicos.","gamePoint2":"O projeto inclui heróis, equipamentos, alianças e jogabilidade estratégica em grande escala.","gamePoint3":"O jogo está a ser desenvolvido como projeto independente, com infraestrutura própria.","gameNote":"O desenvolvimento continua. Ainda não existe uma versão pública jogável.","appsIntro":"ORX Apps reúne produtos digitais práticos para necessidades diárias e acesso mais simples ao ecossistema.","appsPoint1":"Aplicações e ferramentas digitais úteis.","appsPoint2":"Experiência consistente em telemóveis e computadores.","appsPoint3":"Ligações aos serviços ORX quando acrescentam valor real.","appsNote":"As aplicações serão apresentadas quando o lançamento estiver confirmado.","techIntro":"ORX Technology & AI explora as bases técnicas que poderão apoiar futuros produtos ORX.","techPoint1":"Engenharia de software e arquitetura modular.","techPoint2":"Automação responsável e inteligência artificial aplicada.","techPoint3":"Segurança, fiabilidade e facilidade de manutenção como princípios essenciais.","techNote":"São orientações de desenvolvimento, não uma afirmação de que todas as capacidades já estão implementadas.","academyIntro":"ORX Academy pretende tornar o conhecimento prático e as competências digitais mais acessíveis.","academyPoint1":"Percursos de aprendizagem em tecnologia e criação digital.","academyPoint2":"Guias, explicações e recursos de aprendizagem baseados em projetos.","academyPoint3":"Partilha de conhecimento na comunidade à medida que o conteúdo fica disponível.","academyNote":"Os cursos e materiais serão anunciados quando estiverem prontos.","projectsIntro":"ORX Projects reúne novas iniciativas e projetos independentes sob a identidade ORX GENERATION.","projectsPoint1":"Apresentar objetivos, progresso e informações de lançamento verificadas.","projectsPoint2":"Promover a colaboração com criadores e parceiros estratégicos.","projectsPoint3":"Definir claramente o âmbito e os sistemas técnicos de cada projeto.","projectsNote":"Este site é o ponto central de informação dos setores ORX, atualizações e ligações confirmadas.","languageOpen":"Idioma","languageTitle":"Escolha o seu idioma","languageClose":"Fechar","sectorAppsDesc":"Primeiro, o bot de mineração Telegram; depois, mais aplicações ORX.","sectorGamesDesc":"ORX: ETERNAL DOMINION — jogo de estratégia em desenvolvimento.","sectorTokenDesc":"Oferta máxima fixa de 99 milhões de ORX e distribuição definida.","sectorTechDesc":"Sistemas de software, investigação em IA, automação e segurança.","sectorAcademyDesc":"Competências digitais, guias práticos e recursos de aprendizagem.","sectorProjectsDesc":"Iniciativas independentes e futuros projetos ORX.","tokenPoint4":"Liquidez e mercados: 15% — 14.850.000 ORX.","tokenPoint5":"Desenvolvimento e segurança: 10% — 9.900.000 ORX.","tokenPoint6":"Marketing e parcerias: 5% — 4.950.000 ORX.","tokenPoint7":"O desenho do token define uma oferta máxima fixa de 99.000.000 ORX e não inclui um mecanismo de emissão futura.","gamePoint4":"O sistema de equipamento do herói inclui oito espaços de equipamento.","gamePoint5":"Alliance Credits é uma moeda independente do jogo, utilizada apenas nos sistemas e na loja das alianças."},"ko":{"sectorTokenLabel":"ORX 토큰","sectorGamesLabel":"ORX 게임","sectorAppsLabel":"ORX 앱","sectorTechLabel":"ORX 기술 및 AI","sectorAcademyLabel":"ORX 아카데미","sectorProjectsLabel":"ORX 프로젝트","backHome":"← 홈으로 돌아가기","openMiningBot":"ORX 텔레그램 채굴 봇 열기 →","tokenIntro":"ORX는 적합한 ORX 제품과 서비스에서 활용과 참여를 지원하도록 설계된 핵심 디지털 자산입니다.","tokenPoint1":"고정 최대 공급량: 99,000,000 ORX.","tokenPoint2":"커뮤니티 채굴 할당량: 최대 공급량의 70%.","tokenPoint3":"생태계의 적합한 앱, 게임 및 서비스에서 사용하도록 설계되었습니다.","tokenNote":"ORX는 생태계 내 활용을 위해 설계되었습니다. 가격, 수익 또는 거래소 상장을 약속하지 않습니다.","gameIntro":"ORX: ETERNAL DOMINION은 ORX Games 부문의 대표 전략 게임 프로젝트입니다.","gamePoint1":"제국을 건설하고 발전시키며 자원을 관리하고 전략 시스템을 통해 성장합니다.","gamePoint2":"영웅, 장비, 동맹 및 대규모 전략 플레이가 프로젝트 방향에 포함됩니다.","gamePoint3":"게임은 자체 기술 인프라를 갖춘 독립 프로젝트로 개발 중입니다.","gameNote":"개발이 진행 중이며 아직 공개 플레이 버전은 없습니다.","appsIntro":"ORX Apps는 일상적인 필요를 해결하고 생태계 접근을 쉽게 하는 실용적인 디지털 제품을 모읍니다.","appsPoint1":"유용한 앱과 디지털 도구.","appsPoint2":"모바일과 데스크톱에서 일관된 사용자 경험.","appsPoint3":"실질적인 가치가 있을 때 ORX 서비스와 연결.","appsNote":"출시 상태가 확인되면 앱을 이곳에 소개합니다.","techIntro":"ORX Technology & AI는 미래 ORX 제품을 지원할 기술 기반을 탐구합니다.","techPoint1":"소프트웨어 엔지니어링 및 모듈형 시스템 아키텍처.","techPoint2":"책임 있는 자동화와 응용 인공지능.","techPoint3":"보안, 신뢰성 및 유지보수성을 핵심 원칙으로 삼습니다.","techNote":"이는 개발 방향이며 모든 기능이 이미 배포되었다는 의미는 아닙니다.","academyIntro":"ORX Academy는 실용 지식과 디지털 기술에 더 쉽게 접근할 수 있도록 합니다.","academyPoint1":"기술 및 디지털 창작 학습 과정.","academyPoint2":"가이드, 설명 자료 및 프로젝트 기반 학습 리소스.","academyPoint3":"교육 콘텐츠가 준비되는 대로 커뮤니티 지식 공유.","academyNote":"강좌와 학습 자료는 준비되면 발표합니다.","projectsIntro":"ORX Projects는 ORX GENERATION 정체성 아래의 신규 사업과 독립 프로젝트 포트폴리오입니다.","projectsPoint1":"프로젝트 목표, 진행 상황 및 검증된 출시 정보를 제시합니다.","projectsPoint2":"개발자 및 전략적 파트너와의 협업을 지원합니다.","projectsPoint3":"각 프로젝트의 범위와 기술 시스템을 명확히 정의합니다.","projectsNote":"이 사이트는 ORX 부문 정보, 프로젝트 업데이트 및 확인된 접근 링크의 중심 창구입니다.","languageOpen":"언어","languageTitle":"언어 선택","languageClose":"닫기","sectorAppsDesc":"먼저 텔레그램 채굴 봇을 제공하고, 향후 ORX 앱을 추가합니다.","sectorGamesDesc":"ORX: ETERNAL DOMINION — 개발 중인 전략 게임.","sectorTokenDesc":"고정 최대 공급량 9,900만 ORX 및 명확한 배분.","sectorTechDesc":"소프트웨어 시스템, AI 연구, 자동화 및 보안.","sectorAcademyDesc":"디지털 역량, 실용 가이드 및 학습 자료.","sectorProjectsDesc":"독립 이니셔티브와 향후 ORX 프로젝트.","tokenPoint4":"유동성 및 시장: 15% — 14,850,000 ORX.","tokenPoint5":"개발 및 보안: 10% — 9,900,000 ORX.","tokenPoint6":"마케팅 및 파트너십: 5% — 4,950,000 ORX.","tokenPoint7":"토큰 설계는 99,000,000 ORX의 고정 최대 공급량을 기준으로 하며 향후 추가 발행 메커니즘을 포함하지 않습니다.","gamePoint4":"영웅 장비 시스템에는 여덟 개의 장비 슬롯이 있습니다.","gamePoint5":"Alliance Credits는 동맹 시스템과 동맹 상점에서만 사용하는 별도의 게임 내 화폐입니다."},"uk":{"sectorTokenLabel":"ТОКЕН ORX","sectorGamesLabel":"ІГРИ ORX","sectorAppsLabel":"ЗАСТОСУНКИ ORX","sectorTechLabel":"ТЕХНОЛОГІЇ ТА ШІ ORX","sectorAcademyLabel":"АКАДЕМІЯ ORX","sectorProjectsLabel":"ПРОЄКТИ ORX","backHome":"← На головну","openMiningBot":"Відкрити Telegram-бот майнінгу ORX →","tokenIntro":"ORX — основний цифровий актив, створений для використання та участі в придатних продуктах і сервісах ORX.","tokenPoint1":"Фіксована максимальна пропозиція: 99 000 000 ORX.","tokenPoint2":"Частка Community Mining: 70% максимальної пропозиції.","tokenPoint3":"Призначений для використання у відповідних застосунках, іграх і сервісах екосистеми.","tokenNote":"ORX створено для користі в екосистемі. Ціна, прибутковість або лістинг не гарантуються.","gameIntro":"ORX: ETERNAL DOMINION — головний стратегічний ігровий проєкт напряму ORX Games.","gamePoint1":"Створення й розвиток імперії, управління ресурсами та стратегічний поступ.","gamePoint2":"Проєкт передбачає героїв, спорядження, альянси та масштабний стратегічний ігровий процес.","gamePoint3":"Гра розробляється як незалежний проєкт із власною технічною інфраструктурою.","gameNote":"Розробка триває. Публічна ігрова версія поки недоступна.","appsIntro":"ORX Apps об’єднує практичні цифрові продукти для щоденних потреб і зручного доступу до екосистеми.","appsPoint1":"Корисні застосунки та цифрові інструменти.","appsPoint2":"Послідовний досвід на мобільних пристроях і комп’ютерах.","appsPoint3":"Інтеграція із сервісами ORX, коли це дає реальну користь.","appsNote":"Застосунки будуть представлені після підтвердження готовності до випуску.","techIntro":"ORX Technology & AI досліджує технічні основи майбутніх продуктів ORX.","techPoint1":"Розробка програмного забезпечення та модульна архітектура.","techPoint2":"Відповідальна автоматизація та прикладний штучний інтелект.","techPoint3":"Безпека, надійність і зручність обслуговування як основні принципи.","techNote":"Це напрями розробки, а не твердження, що всі можливості вже впроваджені.","academyIntro":"ORX Academy прагне зробити практичні знання й цифрові навички доступнішими.","academyPoint1":"Навчальні напрями з технологій і цифрової творчості.","academyPoint2":"Посібники, пояснення та навчальні ресурси на основі проєктів.","academyPoint3":"Обмін знаннями в спільноті в міру появи навчальних матеріалів.","academyNote":"Про курси й навчальні матеріали повідомимо після їх підготовки.","projectsIntro":"ORX Projects — портфель нових ініціатив і незалежних проєктів під ідентичністю ORX GENERATION.","projectsPoint1":"Представляти цілі, прогрес і підтверджену інформацію про випуски.","projectsPoint2":"Сприяти співпраці з розробниками та стратегічними партнерами.","projectsPoint3":"Чітко визначати межі й технічні системи кожного проєкту.","projectsNote":"Цей сайт є центральним джерелом інформації про напрями ORX, оновлення та підтверджені посилання.","languageOpen":"Мова","languageTitle":"Оберіть мову","languageClose":"Закрити","sectorAppsDesc":"Спочатку бот майнінгу в Telegram, згодом — інші застосунки ORX.","sectorGamesDesc":"ORX: ETERNAL DOMINION — стратегічна гра в розробці.","sectorTokenDesc":"Фіксований максимум 99 млн ORX і визначений розподіл.","sectorTechDesc":"Програмні системи, дослідження ШІ, автоматизація та безпека.","sectorAcademyDesc":"Цифрові навички, практичні посібники та навчальні матеріали.","sectorProjectsDesc":"Незалежні ініціативи та майбутні проєкти ORX.","tokenPoint4":"Ліквідність і ринки: 15% — 14 850 000 ORX.","tokenPoint5":"Розробка та безпека: 10% — 9 900 000 ORX.","tokenPoint6":"Маркетинг і партнерства: 5% — 4 950 000 ORX.","tokenPoint7":"Дизайн токена передбачає фіксований максимум 99 000 000 ORX і не містить механізму майбутньої додаткової емісії.","gamePoint4":"Система спорядження героя має вісім слотів.","gamePoint5":"Alliance Credits — окрема внутрішньоігрова валюта лише для систем альянсу та його крамниці."}}
     function setLang(lang) {
       const target = dict[lang] ? lang : "en";
       document.documentElement.lang = target;
