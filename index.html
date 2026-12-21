@@ -383,20 +383,11 @@
     .nav-toggle { display:none; border:1px solid var(--royal-gold-border); background:var(--obsidian-surface); border-radius:10px; padding:9px; cursor:pointer; }
     .nav-toggle span { display:block; width:21px; height:2px; margin:4px 0; background:var(--royal-gold); }
     .nav-controls { display:flex; align-items:center; justify-content:flex-end; gap:16px; flex:1; min-width:0; }
-    .live-hero { max-width:900px; margin:0 auto; padding:24px 0 34px; }
-    .ecosystem-panel { position:relative; max-width:760px; margin:0 auto; padding:24px 22px 18px; border:1px solid rgba(216,177,92,.8); outline:1px solid rgba(216,177,92,.28); outline-offset:6px; background:linear-gradient(145deg,rgba(22,29,39,.97),rgba(8,11,17,.98)); box-shadow:0 0 28px rgba(216,177,92,.12),inset 0 0 24px rgba(216,177,92,.05); text-align:center; }
-    .ecosystem-panel h1 { margin:0 0 2px; color:var(--platinum-white); font-size:clamp(1.55rem,4vw,2.25rem); letter-spacing:.04em; }
-    .panel-subtitle { margin:0 auto 13px; color:#cbbd98; font-size:.65rem; letter-spacing:.045em; }
-    .panel-ribbon { display:table; margin:0 auto 17px; padding:4px 18px; border:1px solid rgba(216,177,92,.65); color:var(--royal-gold); font-size:.64rem; letter-spacing:.09em; }
-    .reference-sector-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; text-align:left; }
-    .reference-sector-button { min-width:0; min-height:88px; display:flex; align-items:center; gap:12px; padding:10px 12px; border:1px solid rgba(191,195,202,.55); border-radius:9px; background:linear-gradient(110deg,rgba(38,48,60,.96),rgba(23,29,38,.96)); color:var(--platinum-white); text-decoration:none; box-shadow:inset 0 0 12px rgba(255,255,255,.025); transition:border-color .15s,background .15s; }
-    .reference-sector-button:hover,.reference-sector-button:focus-visible { border-color:var(--royal-gold); background:linear-gradient(110deg,rgba(48,55,64,.98),rgba(28,33,42,.98)); outline:1px solid rgba(216,177,92,.4); }
-    .reference-sector-button svg { width:52px; height:52px; flex:0 0 52px; color:var(--royal-gold); }
-    .reference-sector-copy { display:flex; flex-direction:column; gap:4px; min-width:0; }
-    .reference-sector-copy strong { color:var(--royal-gold); font-size:.78rem; line-height:1.25; }
-    .reference-sector-copy small { color:var(--platinum-white); font-size:.68rem; line-height:1.25; }
-    .panel-mantra { margin:16px auto 0; padding:6px 10px; border:1px solid rgba(216,177,92,.55); border-radius:20px; color:var(--platinum-white); font-size:.62rem; letter-spacing:.02em; }
-    .panel-footer { margin:9px 0 0; color:#b9ad91; font-size:.52rem; letter-spacing:.035em; }
+    .live-hero { max-width:756px; margin:0 auto; padding:0 0 34px; }
+    .reference-image-wrap { position:relative; width:100%; max-width:756px; margin:0 auto; line-height:0; }
+    .reference-image-wrap > img { display:block; width:100%; height:auto; }
+    .reference-image-hotspot { position:absolute; display:block; z-index:2; border:0; background:transparent; border-radius:8px; }
+    .reference-image-hotspot:focus-visible { outline:3px solid #D8B15C; outline-offset:2px; background:rgba(216,177,92,.08); }
     .sector-detail { max-width:900px; margin:0 auto; }
     .sector-detail .card { min-height:190px; }
     .sector-back { display:inline-block; margin-top:18px; color:var(--royal-gold); text-decoration:none; font-weight:800; }
@@ -474,21 +465,15 @@
     </div>
   </header>
   <main class="container">
-    <section class="hero live-hero" id="home">
-      <div class="ecosystem-panel">
-        <h1>ORX GENERATION</h1>
-        <p class="panel-subtitle">THE PARENT ECOSYSTEM FOR INNOVATION, TECHNOLOGY &amp; FUTURE VENTURES</p>
-        <div class="panel-ribbon">GLOBAL TECHNOLOGY &amp; INNOVATION ECOSYSTEM</div>
-        <div class="reference-sector-grid">
-          <a class="reference-sector-button" href="#sector-token"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="20" fill="none" stroke="currentColor"/><path d="M32 13 38 26 51 32 38 38 32 51 26 38 13 32 26 26Z M32 22 42 32 32 42 22 32Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="reference-sector-copy"><strong>01. ORX TOKEN</strong><small>The Digital Currency of<br/>the ORX Ecosystem</small></span></a>
-          <a class="reference-sector-button" href="#sector-games"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M15 27h34c5 0 8 4 9 10l2 11c1 6-5 9-9 5L41 43H23L13 53c-4 4-10 1-9-5l2-11c1-6 4-10 9-10Z M18 32v12M12 38h12M43 35h.1M51 42h.1M24 24 27 16h10l3 8M20 16h24l-4-7H24Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="reference-sector-copy"><strong>02. ORX GAMES</strong><small>Gaming &amp; Strategic<br/>Entertainment</small></span></a>
-          <a class="reference-sector-button" href="#sector-apps"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m32 5 10 6v12l-10 6-10-6V11ZM12 17l10 6v12l-10 6-10-6V23ZM52 17l10 6v12l-10 6-10-6V23ZM32 29l10 6v12l-10 6-10-6V35ZM12 41l10 6v12l-10 6-10-6V47ZM52 41l10 6v12l-10 6-10-6V47Z" transform="translate(0 -5)" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="reference-sector-copy"><strong>03. ORX APPS</strong><small>Digital Platforms &amp;<br/>Ecosystem</small></span></a>
-          <a class="reference-sector-button" href="#sector-tech"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="17" y="17" width="30" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M26 27h12v10H26zM32 8v9M24 10v7M40 10v7M32 47v9M24 47v7M40 47v7M8 26h9M8 38h9M47 26h9M47 38h9M27 32h10M32 27v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="reference-sector-copy"><strong>04. ORX TECHNOLOGY<br/>&amp; AI</strong><small>Advanced Systems &amp;<br/>Intelligence</small></span></a>
-          <a class="reference-sector-button" href="#sector-academy"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m8 22 18-9 8 5v31l-8-5-18 9ZM56 22l-18-9-8 5v31l8-5 18 9ZM19 27h10M19 33h10M19 39h10M37 27h10M37 33h10M37 39h10M32 9l8 3-8 3-8-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="reference-sector-copy"><strong>05. ORX ACADEMY</strong><small>Knowledge &amp; Digital<br/>Learning</small></span></a>
-          <a class="reference-sector-button" href="#sector-projects"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M36 8c9-5 18-4 20-3 1 2 2 11-3 20L40 38 26 24Z M26 24l-12 3-6 10 18-2M40 38l-3 12-10 6 2-18M37 14h.1M10 47l7-7 7 7-7 7ZM38 52l6-6 6 6-6 6Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="reference-sector-copy"><strong>06. ORX PROJECTS</strong><small>Future Ventures &amp;<br/>Incubation</small></span></a>
-        </div>
-        <div class="panel-mantra">ONE ECOSYSTEM &nbsp;·&nbsp; ONE CONNECTED DIGITAL ECONOMY &nbsp;·&nbsp; POWERED BY ORX</div>
-        <p class="panel-footer">ORX GENERATION © 2026 &nbsp;·&nbsp; GLOBAL TECHNOLOGY &amp; INNOVATION ECOSYSTEM</p>
+    <section class="hero live-hero" id="home" aria-label="ORX GENERATION ecosystem">
+      <div class="reference-image-wrap">
+        <img src="orx-brand.png.jpg" alt="ORX GENERATION — six ecosystem sectors" width="756" height="1344" />
+        <a class="reference-image-hotspot" href="#sector-token" aria-label="01. ORX TOKEN" style="left:7.7%;top:67.4%;width:41.3%;height:7.8%;"></a>
+        <a class="reference-image-hotspot" href="#sector-games" aria-label="02. ORX GAMES" style="left:51.2%;top:67.4%;width:41.3%;height:7.8%;"></a>
+        <a class="reference-image-hotspot" href="#sector-apps" aria-label="03. ORX APPS" style="left:7.7%;top:76.5%;width:41.3%;height:7.9%;"></a>
+        <a class="reference-image-hotspot" href="#sector-tech" aria-label="04. ORX TECHNOLOGY &amp; AI" style="left:51.2%;top:76.5%;width:41.3%;height:7.9%;"></a>
+        <a class="reference-image-hotspot" href="#sector-academy" aria-label="05. ORX ACADEMY" style="left:7.7%;top:85.6%;width:41.3%;height:7.9%;"></a>
+        <a class="reference-image-hotspot" href="#sector-projects" aria-label="06. ORX PROJECTS" style="left:51.2%;top:85.6%;width:41.3%;height:7.9%;"></a>
       </div>
     </section>
 
