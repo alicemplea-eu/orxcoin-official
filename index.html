@@ -2014,6 +2014,147 @@
       html body .hero.live-hero .ecosystem-sector-card small { font-size: .68rem !important; }
     }
 
+  
+    /* Final artwork integration: use the three approved repository images as separate assets. */
+    body::before {
+      background-image: url("assets/images/orx-hero-background.png") !important;
+      background-position: center top !important;
+      background-size: cover !important;
+      transform: none !important;
+      opacity: .24 !important;
+      filter: saturate(.78) !important;
+    }
+    html body .hero.live-hero::before {
+      background:
+        linear-gradient(180deg, rgba(9,10,14,.18), rgba(9,10,14,.54) 64%, rgba(9,10,14,.94)),
+        url("assets/images/orx-hero-background.png") center 24% / cover no-repeat !important;
+      opacity: 1 !important;
+    }
+    html body .hero-griffin-art {
+      display:flex !important;
+      align-items:center !important;
+      justify-content:center !important;
+      width:clamp(116px,17vw,184px) !important;
+      height:clamp(116px,17vw,184px) !important;
+      margin:0 auto 18px !important;
+      border:0 !important;
+      border-radius:0 !important;
+      background:transparent !important;
+      box-shadow:none !important;
+    }
+    html body .hero-griffin-art img {
+      display:block !important;
+      width:100% !important;
+      height:100% !important;
+      object-fit:contain !important;
+      filter:drop-shadow(0 10px 24px rgba(216,177,92,.30)) !important;
+    }
+    html body .ecosystem-sector-grid {
+      display:grid !important;
+      grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+      grid-template-rows:repeat(2,minmax(150px,auto)) !important;
+      gap:18px !important;
+      margin-top:32px !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card {
+      grid-column:auto !important;
+      grid-row:auto !important;
+      min-height:150px !important;
+      padding:20px 16px !important;
+      display:flex !important;
+      flex-direction:column !important;
+      align-items:center !important;
+      justify-content:center !important;
+      gap:12px !important;
+      position:relative !important;
+      overflow:hidden !important;
+      border:1px solid rgba(216,177,92,.82) !important;
+      border-radius:15px !important;
+      background:linear-gradient(145deg,rgba(30,29,25,.96),rgba(9,10,14,.98) 62%) !important;
+      box-shadow:inset 0 0 0 3px rgba(216,177,92,.10),inset 0 0 0 6px rgba(216,177,92,.035),0 12px 28px rgba(0,0,0,.38) !important;
+      text-align:center !important;
+      text-decoration:none !important;
+      transform:none !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card::before {
+      content:"" !important;
+      position:absolute !important;
+      inset:6px !important;
+      border:1px solid rgba(216,177,92,.28) !important;
+      border-radius:10px !important;
+      pointer-events:none !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card::after {
+      content:none !important;
+      display:none !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card .sector-card-sigil {
+      display:flex !important;
+      align-items:center !important;
+      justify-content:center !important;
+      width:46px !important;
+      height:46px !important;
+      flex:0 0 46px !important;
+      border:1px solid rgba(216,177,92,.65) !important;
+      border-radius:12px !important;
+      background:rgba(216,177,92,.08) !important;
+      color:#D8B15C !important;
+      font-size:1.55rem !important;
+      line-height:1 !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card strong {
+      display:block !important;
+      color:#F4F1E8 !important;
+      font-size:clamp(.88rem,1.35vw,1.08rem) !important;
+      line-height:1.35 !important;
+      overflow-wrap:anywhere !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card small {
+      display:block !important;
+      color:#BFC3CA !important;
+      font-size:.78rem !important;
+      line-height:1.5 !important;
+      max-width:32ch !important;
+    }
+    html body .ecosystem-sector-grid > .ecosystem-sector-card:hover,
+    html body .ecosystem-sector-grid > .ecosystem-sector-card:focus-visible {
+      border-color:#F4D58C !important;
+      background:linear-gradient(145deg,rgba(48,39,23,.98),rgba(9,10,14,.98) 68%) !important;
+      box-shadow:inset 0 0 0 3px rgba(216,177,92,.16),0 16px 34px rgba(0,0,0,.48),0 0 22px rgba(216,177,92,.13) !important;
+      transform:translateY(-3px) !important;
+      outline:none !important;
+    }
+    .orx-welcome-art {
+      display:block;
+      width:min(100%,920px);
+      max-height:460px;
+      object-fit:contain;
+      margin:0 auto 34px;
+      border:1px solid rgba(216,177,92,.28);
+      border-radius:18px;
+      box-shadow:0 18px 48px rgba(0,0,0,.32);
+    }
+    @media(max-width:760px) {
+      html body .ecosystem-sector-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+        grid-template-rows:repeat(3,minmax(128px,auto)) !important;
+        gap:11px !important;
+      }
+      html body .ecosystem-sector-grid > .ecosystem-sector-card {
+        min-height:128px !important;
+        padding:15px 9px !important;
+      }
+      html body .ecosystem-sector-grid > .ecosystem-sector-card .sector-card-sigil {
+        width:38px !important;height:38px !important;flex-basis:38px !important;font-size:1.25rem !important;
+      }
+      html body .ecosystem-sector-grid > .ecosystem-sector-card strong {font-size:.78rem !important;}
+      html body .ecosystem-sector-grid > .ecosystem-sector-card small {font-size:.68rem !important;}
+    }
+    @media(max-width:380px) {
+      html body .ecosystem-sector-grid {grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;}
+      html body .ecosystem-sector-grid > .ecosystem-sector-card {min-height:120px !important;padding:13px 6px !important;}
+    }
+
   </style>
 </head>
 <body>
@@ -2046,7 +2187,7 @@
   <main class="container">
     <section class="hero live-hero" id="home" aria-label="ORX GENERATION ecosystem">
       <div class="ecosystem-home">
-        <div class="hero-griffin-art" aria-hidden="true"></div>
+        <div class="hero-griffin-art" aria-hidden="true"><img src="assets/images/orx-griffin-crest.png" alt="" /></div>
         <h1>ORX GENERATION</h1>
         <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
         <p class="home-intro" data-i18n="homeIntro">ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.</p>
@@ -2064,7 +2205,7 @@
  
     <section class="section sector-detail" id="sector-token">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
-      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
+      <img class="sector-profile-image" src="assets/images/orx-griffin-crest.png" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">03 · ORX TOKEN</span><h2 class="section-title" data-i18n="sec1Title">THE DIGITAL CURRENCY OF THE ORX ECOSYSTEM</h2>
       <div class="card">
         
@@ -2076,7 +2217,7 @@
     </section>
     <section class="section sector-detail" id="sector-games">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
-      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
+      <img class="sector-profile-image" src="assets/images/orx-griffin-crest.png" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">02 · ORX GAMES</span><h2 class="section-title" data-i18n="gameTitle">ORX: ETERNAL DOMINION</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagDev">IN DEVELOPMENT</span>
         <p class="detail-copy" data-i18n="gameIntro"><strong>ORX: ETERNAL DOMINION</strong> is the flagship strategy game project in the ORX Games sector.</p>
@@ -2085,7 +2226,7 @@
     </section>
     <section class="section sector-detail" id="sector-apps">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
-      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
+      <img class="sector-profile-image" src="assets/images/orx-griffin-crest.png" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">01 · ORX APPS</span><h2 class="section-title" data-i18n="sec3Title">DIGITAL PLATFORMS &amp; ECOSYSTEM</h2>
       <div class="card"><div class="detail-actions"><a class="btn-primary bot-link" href="https://t.me/ORXcoin_mine_bot" target="_blank" rel="noopener" data-i18n="openMiningBot">Open the ORX Telegram mining bot →</a></div><span class="card-tag tag-live" data-i18n="tagLive">ACTIVE</span>
         <p class="detail-copy"><span data-i18n="appsIntro">ORX Apps is the home for practical digital products that solve everyday needs and make the ecosystem easier to access.</span></p>
@@ -2094,7 +2235,7 @@
     </section>
     <section class="section sector-detail" id="sector-tech">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
-      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
+      <img class="sector-profile-image" src="assets/images/orx-griffin-crest.png" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">04 · ORX TECHNOLOGY &amp; AI</span><h2 class="section-title" data-i18n="sec4Title">ADVANCED SYSTEMS &amp; INTELLIGENCE</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
         <p class="detail-copy"><span data-i18n="techIntro">ORX Technology &amp; AI explores the technical foundations that may support future ORX products.</span></p>
@@ -2103,7 +2244,7 @@
     </section>
     <section class="section sector-detail" id="sector-academy">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
-      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
+      <img class="sector-profile-image" src="assets/images/orx-griffin-crest.png" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">05 · ORX ACADEMY</span><h2 class="section-title" data-i18n="sec5Title">KNOWLEDGE &amp; DIGITAL LEARNING</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
         <p class="detail-copy"><span data-i18n="academyIntro">ORX Academy aims to make practical knowledge and digital skills more accessible to learners and builders.</span></p>
@@ -2112,7 +2253,7 @@
     </section>
     <section class="section sector-detail" id="sector-projects">
       <a class="sector-back sector-back-top" href="#home" aria-label="Return to homepage" data-i18n="backHome">← Back to Home</a>
-      <img class="sector-profile-image" src="photo_profile.jpg" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
+      <img class="sector-profile-image" src="assets/images/orx-griffin-crest.png" alt="ORX GENERATION — ORXcoin royal griffin emblem" />
       <span class="section-kicker">06 · ORX PROJECTS</span><h2 class="section-title" data-i18n="sec6Title">FUTURE VENTURES &amp; INCUBATION</h2>
       <div class="card"><span class="card-tag tag-dev" data-i18n="tagPlan">ROADMAP</span>
         <p class="detail-copy"><span data-i18n="projectsIntro">ORX Projects is the portfolio space for new ventures and independent initiatives developed under the wider ORX GENERATION identity.</span></p>
@@ -2121,6 +2262,7 @@
     </section>
 
     <section class="section" id="about">
+      <img class="orx-welcome-art" src="assets/images/Photo.d%27accueil.png" alt="ORX GENERATION official welcome artwork" loading="lazy" />
       <span class="section-kicker" data-i18n="aboutKicker">ABOUT ORX</span>
       <h2 class="section-title" data-i18n="aboutTitle">OPEN RENAISSANCE XPANSE</h2>
       <p class="section-sub" data-i18n="aboutSub">
