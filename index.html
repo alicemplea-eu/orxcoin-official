@@ -1655,7 +1655,16 @@
     html body .hero.live-hero .ecosystem-home h1 { margin:0 0 8px; color:var(--platinum-white); text-shadow:0 3px 20px rgba(0,0,0,.7); }
     html body .hero.live-hero .ecosystem-home .hero-slogan { margin:0 auto 16px; color:var(--royal-gold); letter-spacing:clamp(1px,.24vw,2.5px); }
     html body .hero.live-hero .ecosystem-home .home-intro { max-width:760px; margin:0 auto 26px; color:var(--titanium-silver); line-height:1.75; }
-    .home-sector-artwork { width:min(100%,920px); margin:0 auto 28px; padding:0; line-height:0; background:transparent; border:0; box-shadow:none; }
+    .home-sector-artwork { position:relative; width:min(100%,920px); margin:0 auto 28px; padding:0; line-height:0; background:transparent; border:0; box-shadow:none; }
+    .home-sector-artwork .reference-image-hotspot { position:absolute; z-index:3; display:block; background:transparent; border:0; border-radius:5%; cursor:pointer; }
+    .home-sector-artwork .reference-image-hotspot:focus-visible { outline:3px solid #F4F1E8; outline-offset:3px; background:rgba(216,177,92,.10); }
+    .home-sector-artwork .reference-image-hotspot:nth-of-type(1) { left:5.2%; top:45.3%; width:29%; height:18.9%; }
+    .home-sector-artwork .reference-image-hotspot:nth-of-type(2) { left:36%; top:45.3%; width:28.7%; height:18.9%; }
+    .home-sector-artwork .reference-image-hotspot:nth-of-type(3) { left:66.2%; top:45.3%; width:29%; height:18.9%; }
+    .home-sector-artwork .reference-image-hotspot:nth-of-type(4) { left:5.2%; top:65.1%; width:29%; height:18.8%; }
+    .home-sector-artwork .reference-image-hotspot:nth-of-type(5) { left:36%; top:65.1%; width:28.7%; height:18.8%; }
+    .home-sector-artwork .reference-image-hotspot:nth-of-type(6) { left:66.2%; top:65.1%; width:29%; height:18.8%; }
+    html body .hero.live-hero .ecosystem-sector-grid { display:none !important; }
     .home-sector-artwork img { display:block; width:100%; height:auto; max-height:none; object-fit:contain; margin:0 auto; border:1px solid rgba(216,177,92,.32); border-radius:16px; box-shadow:0 16px 42px rgba(0,0,0,.38); }
     html body .ecosystem-sector-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-rows:repeat(2,minmax(132px,auto)); grid-auto-flow:row; gap:16px; width:100%; margin:26px auto 0; align-items:stretch; }
     html body .ecosystem-sector-grid > .ecosystem-sector-card { display:flex; min-width:0; min-height:132px; flex-direction:column; align-items:center; justify-content:center; gap:10px; position:relative; overflow:hidden; padding:18px 14px; color:var(--platinum-white); text-align:center; text-decoration:none; border:1px solid rgba(216,177,92,.76); border-radius:14px; background:linear-gradient(145deg,rgba(30,29,25,.96),rgba(9,10,14,.98) 68%); box-shadow:inset 0 0 0 3px rgba(216,177,92,.09),inset 0 0 0 6px rgba(216,177,92,.035),0 12px 26px rgba(0,0,0,.36); transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease; }
@@ -1721,7 +1730,15 @@
         <h1>ORX GENERATION</h1>
         <p class="hero-slogan">BUILD THE NEXT GENERATION</p>
         <p class="home-intro" data-i18n="homeIntro">ORX GENERATION is a connected digital ecosystem bringing together technology, games, applications, learning and independent projects under one vision.</p>
-        <figure class="home-sector-artwork"><img src="/assets/images/Photo.d'accueil.png" alt="The six ORX GENERATION ecosystem sectors" /></figure>
+        <figure class="home-sector-artwork" aria-label="Choose an ORX GENERATION sector">
+          <img src="/assets/images/Photo.d'accueil.png" alt="ORX GENERATION with six sector panels" />
+          <a class="reference-image-hotspot" href="#sector-token" aria-label="Open ORX Token section"></a>
+          <a class="reference-image-hotspot" href="#sector-games" aria-label="Open ORX Games section"></a>
+          <a class="reference-image-hotspot" href="#sector-apps" aria-label="Open ORX Apps section"></a>
+          <a class="reference-image-hotspot" href="#sector-tech" aria-label="Open ORX Technology and AI section"></a>
+          <a class="reference-image-hotspot" href="#sector-academy" aria-label="Open ORX Academy section"></a>
+          <a class="reference-image-hotspot" href="#sector-projects" aria-label="Open ORX Projects section"></a>
+        </figure>
         <div class="ecosystem-sector-grid" aria-label="Six ORX ecosystem sectors">
         <a class="ecosystem-sector-card" href="#sector-apps"><span class="sector-card-sigil" aria-hidden="true">⌘</span><strong data-i18n="sectorAppsLabel">ORX APPS</strong><small data-i18n="sectorAppsDesc">Telegram mining bot first; more ORX apps planned.</small></a>
         <a class="ecosystem-sector-card" href="#sector-games"><span class="sector-card-sigil" aria-hidden="true">♜</span><strong data-i18n="sectorGamesLabel">ORX GAMES</strong><small data-i18n="sectorGamesDesc">ORX: ETERNAL DOMINION — strategy game in development.</small></a>
